@@ -7,7 +7,7 @@ summary: "鋭舞、流浪與地雷——當白人踏入撒哈拉沙漠，他們�
 ---
 
 <div style="margin: 24px 0 36px;">
-  <iframe width="100%" height="400" src="https://youtube.com" title="SIRĀT - Official Teaser Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <iframe width="100%" height="400" src="https://youtube.com"/embed/GgVefL0dpkY title="SIRĀT - Official Teaser Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 **鋭舞、流浪與地雷：《穿越地獄之門》（Sirat）**
