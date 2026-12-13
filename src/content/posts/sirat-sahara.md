@@ -6,6 +6,10 @@ badge: "坎城評審團大獎"
 summary: "鋭舞、流浪與地雷——當白人踏入撒哈拉沙漠，他們只關心狂歡與享樂，西撒哈拉人五十年來的殖民血淚與地雷日常，在鏡頭裡成了漠不關心的背景。"
 ---
 
+<div style="margin: 24px 0 36px;">
+  <iframe width="100%" height="400" src="https://youtube.com" title="SIRĀT - Official Teaser Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 **鋭舞、流浪與地雷：《穿越地獄之門》（Sirat）**
 
 Sirat 是阿拉伯語，意思是橫跨在地獄之上細如髮絲、鋒利如刀的橋，根據你生前的善行，決定你走這橋的速度，作惡多端者還會跌落地獄深淵。所以當電影開場稍微註解了片名後，我以為這部片會有更多關於善惡到頭終有報的闡釋；不過，最後我得到的結論卻是，天地不仁，萬物皆為芻狗，誰生誰死，根本和善惡因果無關，還可能大家都會死光⋯⋯而當白人踏入撒哈拉沙漠，你也別期待他們企圖理解沙漠民族被殖民的血淚史或可歌可泣的獨立運動，西方人只是到此一遊而已。
