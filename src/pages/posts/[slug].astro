@@ -1,0 +1,48 @@
+---
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  return posts.map(post => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{post.data.title}｜影像與世界的足跡</title>
+  <style>
+    :root { --bg: #F9F8F6; --text: #1C1C1A; --muted: #666560; --accent: #2B4C3F; --border: #E5E2DC; }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; line-height: 1.95; margin: 0; }
+    .serif { font-family: "Noto Serif TC", Georgia, serif; }
+    .nav { max-width: 1180px; margin: 0 auto; padding: 28px 32px; border-bottom: 1px solid var(--border); }
+    .article { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+    .meta { color: var(--accent); font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 12px; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.35; margin: 0 0 16px; }
+    .summary { color: var(--muted); font-size: 1.05rem; padding-bottom: 28px; border-bottom: 1px solid var(--border); margin-bottom: 36px; }
+    .content img { max-width: 100%; height: auto; margin: 28px 0; display: block; }
+    .content p { margin-bottom: 22px; font-size: 1.05rem; }
+    .content h2 { font-family: "Noto Serif TC", Georgia, serif; font-size: 1.45rem; margin: 44px 0 16px; color: var(--text); }
+    .content ul { margin: 16px 0 24px 20px; }
+    .content li { margin-bottom: 8px; }
+    .back { display: inline-block; margin-top: 48px; color: var(--accent); font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="/" class="serif" style="font-weight:700; text-decoration:none; color:inherit;">← 影像與世界的足跡</a></div>
+  <main class="article">
+    <div class="meta">{post.data.date} · {post.data.badge || '專欄'}</div>
+    <h1 class="serif">{post.data.title}</h1>
+    <p class="summary">{post.data.summary}</p>
+    <div class="content"><Content /></div>
+    <a href="/" class="back">← 返回首頁目錄</a>
+  </main>
+</body>
+</html>
