@@ -1,159 +1,67 @@
----
-import { getCollection } from 'astro:content';
-
-let allPosts = [];
-try {
-  allPosts = await getCollection('posts');
-} catch (e) {
-  allPosts = [];
-}
-
-const sortByDate = (a, b) => b.data.date.localeCompare(a.data.date);
-const reviews = allPosts.filter(p => p.data.category === 'reviews').sort(sortByDate);
-const travels = allPosts.filter(p => p.data.category === 'travel').sort(sortByDate);
-const upcomings = allPosts.filter(p => p.data.category === 'upcoming').sort(sortByDate);
-
-const featuredPlan = upcomings.find(p => p.data.featured) || upcomings[0];
-const draftPlans = upcomings.filter(p => p.id !== featuredPlan?.id);
----
-
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>影像與世界的足跡｜Reviews &amp; Travel Journal</title>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
   <style>
-    :root {
-      --bg-color: #F9F8F6;
-      --text-main: #1C1C1A;
-      --text-muted: #666560;
-      --accent-color: #2B4C3F;
-      --border-color: #E5E2DC;
-      --card-bg: #FFFFFF;
-    }
-
+    :root { --bg: #F9F8F6; --text: #1C1C1A; --muted: #666560; --accent: #2B4C3F; --border: #E5E2DC; --card: #FFFFFF; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-
-    body {
-      background-color: var(--bg-color);
-      color: var(--text-main);
-      font-family: 'Noto Sans TC', sans-serif;
-      line-height: 1.75;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; transition: opacity 0.25s ease; }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; line-height: 1.75; }
+    a { color: inherit; text-decoration: none; transition: opacity 0.2s; }
     a:hover { opacity: 0.65; }
-
-    .serif { font-family: 'Noto Serif TC', 'Playfair Display', serif; }
-
-    .en-label {
-      font-family: 'Playfair Display', 'Noto Sans TC', serif;
-      letter-spacing: 0.14em;
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      color: var(--accent-color);
-      font-weight: 500;
-    }
-
-    header {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 28px 32px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .brand-group { display: flex; flex-direction: column; }
-    .site-brand { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.04em; }
-    .site-sub { font-size: 0.66rem; letter-spacing: 0.16em; color: var(--text-muted); margin-top: 2px; }
-
-    nav { display: flex; gap: 32px; font-size: 0.9rem; color: var(--text-muted); }
-
-    .hero { max-width: 1180px; margin: 0 auto; padding: 64px 32px 48px; }
+    .serif { font-family: "Noto Serif TC", Georgia, serif; }
+    .en-label { font-family: Georgia, serif; letter-spacing: 0.14em; font-size: 0.74rem; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-top: 28px; padding-bottom: 28px; }
+    .site-brand { font-size: 1.15rem; font-weight: 700; display: block; }
+    .site-sub { font-size: 0.66rem; letter-spacing: 0.16em; color: var(--muted); }
+    nav { display: flex; gap: 28px; font-size: 0.9rem; color: var(--muted); }
+    .hero { padding-top: 56px; padding-bottom: 48px; }
     .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: end; margin-top: 14px; }
-    .hero h1 { font-size: clamp(2.4rem, 4.8vw, 3.6rem); font-weight: 700; line-height: 1.25; letter-spacing: 0.03em; }
-    .hero-desc { padding-bottom: 6px; }
-    .hero-desc p { color: var(--text-muted); font-size: 0.98rem; line-height: 1.85; margin-bottom: 18px; }
-    .hero-link { display: inline-flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 500; color: var(--text-main); }
-
-    .feature-banner { max-width: 1180px; margin: 0 auto 88px; padding: 0 32px; }
-    .banner-box { position: relative; overflow: hidden; height: 460px; background-color: #2A2E2B; display: flex; align-items: flex-end; }
-    .banner-box img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-    .banner-overlay {
-      position: relative; z-index: 2; width: 100%; padding: 48px 44px 36px;
-      background: linear-gradient(to top, rgba(18, 20, 18, 0.82) 0%, rgba(18, 20, 18, 0.35) 60%, transparent 100%);
-      color: #FFFFFF; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px;
-    }
-    .banner-text .en-label { color: #DCDAD3; }
-    .banner-text h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 600; margin: 8px 0 10px; letter-spacing: 0.02em; }
-    .banner-text p { font-size: 0.95rem; color: rgba(255, 255, 255, 0.88); max-width: 540px; margin-bottom: 18px; }
-    .banner-cta { display: inline-block; font-size: 0.9rem; padding-bottom: 3px; border-bottom: 1px solid rgba(255, 255, 255, 0.7); }
-    .photo-credit { font-size: 0.75rem; background: rgba(0, 0, 0, 0.45); padding: 5px 10px; color: rgba(255, 255, 255, 0.85); white-space: nowrap; }
-
-    .section-wrap { max-width: 1180px; margin: 0 auto 96px; padding: 0 32px; }
-    .section-header {
-      border-top: 1px solid var(--border-color); padding-top: 36px; margin-bottom: 40px;
-      display: flex; justify-content: space-between; align-items: flex-end; gap: 24px;
-    }
-    .section-header h2 { font-size: 1.85rem; font-weight: 700; margin-top: 6px; }
-    .section-header p { color: var(--text-muted); font-size: 0.95rem; max-width: 440px; }
-
-    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-    .review-card {
-      background: var(--card-bg); border: 1px solid var(--border-color); padding: 32px 28px;
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .card-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 16px; }
-    .badge { background: #EFECE6; color: var(--text-main); padding: 2px 8px; font-size: 0.74rem; }
-    .review-card h3 { font-size: 1.25rem; margin-bottom: 12px; line-height: 1.45; }
-    .review-card p { font-size: 0.92rem; color: var(--text-muted); }
-
-    .travel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-    .travel-card { border-top: 1px solid var(--border-color); padding-top: 20px; }
-    .travel-num { font-family: 'Playfair Display', serif; font-size: 0.85rem; color: var(--accent-color); margin-bottom: 10px; display: flex; justify-content: space-between; }
-    .travel-card h3 { font-size: 1.25rem; margin-bottom: 10px; }
-    .travel-card p { font-size: 0.92rem; color: var(--text-muted); }
-
-    .plans-box { background: var(--card-bg); border: 1px solid var(--border-color); padding: 40px; }
-    .plan-featured { padding-bottom: 28px; border-bottom: 1px solid var(--border-color); margin-bottom: 24px; }
-    .plan-tags { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
-    .plan-featured h3 { font-size: 1.5rem; margin-bottom: 8px; }
-    .plan-featured p { color: var(--text-muted); font-size: 0.95rem; }
-    .plan-draft { display: flex; justify-content: space-between; align-items: center; color: var(--text-muted); font-size: 0.92rem; padding: 8px 0; }
-
-    .about-section {
-      max-width: 1180px; margin: 0 auto; padding: 48px 32px 72px;
-      border-top: 1px solid var(--border-color); display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px;
-    }
-    .about-section h2 { font-size: 1.5rem; margin: 8px 0 14px; }
-    .about-section p { color: var(--text-muted); font-size: 0.95rem; max-width: 520px; }
-    .social-links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 14px; font-size: 0.95rem; font-weight: 500; }
-
-    footer {
-      max-width: 1180px; margin: 0 auto; padding: 24px 32px 48px;
-      border-top: 1px solid var(--border-color); font-size: 0.82rem; color: var(--text-muted);
-      display: flex; justify-content: space-between;
-    }
-
+    .hero h1 { font-size: clamp(2.3rem, 4.5vw, 3.5rem); font-weight: 700; line-height: 1.25; }
+    .hero p { color: var(--muted); font-size: 0.98rem; margin-bottom: 16px; }
+    .banner { margin-bottom: 84px; }
+    .banner-box { background: linear-gradient(135deg, #1E352C 0%, #2B4C3F 55%, #162620 100%); color: #FFF; padding: 64px 48px; display: flex; flex-direction: column; justify-content: flex-end; min-height: 360px; }
+    .banner-box .en-label { color: #DCDAD3; }
+    .banner-box h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 8px 0 12px; }
+    .banner-box p { color: rgba(255,255,255,0.88); max-width: 540px; margin-bottom: 20px; }
+    .banner-cta { display: inline-block; width: fit-content; font-size: 0.9rem; padding-bottom: 3px; border-bottom: 1px solid rgba(255,255,255,0.7); }
+    .sec { margin-bottom: 88px; }
+    .sec-head { border-top: 1px solid var(--border); padding-top: 32px; margin-bottom: 36px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+    .sec-head h2 { font-size: 1.8rem; margin-top: 6px; }
+    .sec-head p { color: var(--muted); font-size: 0.95rem; max-width: 420px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .card { background: var(--card); border: 1px solid var(--border); padding: 28px 24px; }
+    .card-top { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); margin-bottom: 14px; }
+    .badge { background: #EFECE6; color: var(--text); padding: 2px 8px; font-size: 0.74rem; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 10px; line-height: 1.45; }
+    .card p, .t-card p { font-size: 0.92rem; color: var(--muted); }
+    .t-card { border-top: 1px solid var(--border); padding-top: 18px; }
+    .t-num { font-family: Georgia, serif; font-size: 0.85rem; color: var(--accent); margin-bottom: 8px; display: flex; justify-content: space-between; }
+    .t-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .plan-box { background: var(--card); border: 1px solid var(--border); padding: 36px; }
+    .plan-main { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+    .plan-main h3 { font-size: 1.45rem; margin: 10px 0 8px; }
+    .plan-main p, .plan-row { color: var(--muted); font-size: 0.94rem; }
+    .plan-row { display: flex; justify-content: space-between; padding: 6px 0; }
+    .about { border-top: 1px solid var(--border); padding: 48px 0 64px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; }
+    .about h2 { font-size: 1.45rem; margin: 8px 0 12px; }
+    .about p { color: var(--muted); font-size: 0.95rem; }
+    .links { display: flex; gap: 24px; margin-top: 14px; font-weight: 500; font-size: 0.95rem; }
+    footer { border-top: 1px solid var(--border); padding: 24px 0 48px; font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; }
     @media (max-width: 860px) {
-      header, .section-header, .banner-overlay, .plan-draft, footer { flex-direction: column; align-items: flex-start; gap: 16px; }
-      .hero-grid, .reviews-grid, .travel-grid, .about-section { grid-template-columns: 1fr; gap: 28px; }
-      .banner-box { height: 420px; }
+      header, .sec-head, .plan-row, footer { flex-direction: column; align-items: flex-start; gap: 14px; }
+      .hero-grid, .grid-3, .about { grid-template-columns: 1fr; gap: 24px; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <a href="/" class="brand-group">
+  <header class="wrap">
+    <a href="/">
       <span class="site-brand serif">影像與世界的足跡</span>
-      <span class="site-sub en-label">REVIEWS &amp; TRAVEL JOURNAL</span>
+      <span class="site-sub">REVIEWS &amp; TRAVEL JOURNAL</span>
     </a>
     <nav>
       <a href="#reviews">光影評論</a>
@@ -163,55 +71,110 @@ const draftPlans = upcomings.filter(p => p.id !== featuredPlan?.id);
     </nav>
   </header>
 
-  <section class="hero">
+  <section class="wrap hero">
     <span class="en-label">A JOURNAL OF FILMS &amp; PLACES</span>
     <div class="hero-grid">
       <h1 class="serif">在光影之間，<br />走向世界。</h1>
-      <div class="hero-desc">
-        <p>資深媒體人與影評人的私人檔案庫。收錄看過的電影與劇集、走過的世界角落，以及正在醞釀中的下一趟遠行。</p>
-        <a href="#reviews" class="hero-link">開始探索 ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="feature-banner">
-    <div class="banner-box">
-      <img src="https://pexels.com" alt="向南，走進太平洋深處" />
-      <div class="banner-overlay">
-        <div class="banner-text">
-          <span class="en-label">NEXT JOURNEY · 17 DAYS</span>
-          <h2 class="serif">向南，走進太平洋深處</h2>
-          <p>厄瓜多、加拉巴哥與復活節島：從赤道山城，到海島生態與摩艾日出。</p>
-          <a href="#upcoming" class="banner-cta">看看旅行計畫 →</a>
-        </div>
-        <span class="photo-credit">示意照片：Lachcim Kejarko / Pexels ↗</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="reviews" class="section-wrap">
-    <div class="section-header">
       <div>
-        <span class="en-label">01 / REVIEWS</span>
-        <h2 class="serif">光影評論與觀影筆記</h2>
+        <p>資深媒體人與影評人的私人檔案庫。收錄看過的電影與劇集、走過的世界角落，以及正在醞釀中的下一趟遠行。</p>
+        <a href="#reviews" style="font-weight:500;">開始探索 ↗</a>
       </div>
+    </div>
+  </section>
+
+  <section class="wrap banner">
+    <div class="banner-box">
+      <span class="en-label">NEXT JOURNEY · 17 DAYS</span>
+      <h2 class="serif">向南，走進太平洋深處</h2>
+      <p>厄瓜多、加拉巴哥與復活節島：從赤道山城，到海島生態與摩艾日出。</p>
+      <a href="#upcoming" class="banner-cta">看看旅行計畫 →</a>
+    </div>
+  </section>
+
+  <section id="reviews" class="wrap sec">
+    <div class="sec-head">
+      <div><span class="en-label">01 / REVIEWS</span><h2 class="serif">光影評論與觀影筆記</h2></div>
       <p>深度影評、影展觀察，還有想與你分享的私房片單。</p>
     </div>
-    <div class="reviews-grid">
-      {reviews.length > 0 ? reviews.map((post) => (
-        <a href={`/posts/${post.id}`} class="review-card">
-          <div>
-            <div class="card-top">
-              <span>{post.data.date}</span>
-              {post.data.badge && <span class="badge">{post.data.badge}</span>}
-            </div>
-            <h3 class="serif">{post.data.title}</h3>
-            <p>{post.data.summary}</p>
-          </div>
-        </a>
-      )) : (
-        <div class="review-card">
-          <div>
-            <div class="card-top"><span>2026.12</span><span class="badge">精選置頂</span></div>
-            <h3 class="serif">第一篇影評準備中</h3>
-            <p>只要在 src/content/posts/ 新增文章，卡片就會自動出現在這裡。</p>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-top"><span>2026.12</span><span class="badge">精選置頂</span></div>
+        <h3 class="serif">第一篇影評範例</h3>
+        <p>這裡放置你對電影敘事、鏡頭語言與時代背景的深度觀察。</p>
+      </div>
+      <div class="card">
+        <div class="card-top"><span>2026.11</span><span class="badge">影展筆記</span></div>
+        <h3 class="serif">第二篇影評範例</h3>
+        <p>紀錄影展選片趨勢與值得反覆咀嚼的獨立製片作品。</p>
+      </div>
+      <div class="card">
+        <div class="card-top"><span>2026.10</span><span class="badge">私房片單</span></div>
+        <h3 class="serif">第三篇影評範例</h3>
+        <p>跨越國界的紀錄片與劇情長片整理。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="travel" class="wrap sec">
+    <div class="sec-head">
+      <div><span class="en-label">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div>
+      <p>慢節奏獨旅、在地文化觀察，以及沿途的照片與短影音紀錄。</p>
+    </div>
+    <div class="grid-3">
+      <div class="t-card">
+        <div class="t-num"><span>01 · 精選遊記</span><span>2026.11</span></div>
+        <h3 class="serif">秘魯與安第斯山脈紀行</h3>
+        <p>從庫斯科古城到聖谷小鎮，在海拔三千公尺的慢步調生活觀察。</p>
+      </div>
+      <div class="t-card">
+        <div class="t-num"><span>02 · 城市漫遊</span><span>2026.09</span></div>
+        <h3 class="serif">安地瓜的午後與火山</h3>
+        <p>石板路、殖民時期修道院遺跡，以及每天三小時的語言學習日常。</p>
+      </div>
+      <div class="t-card">
+        <div class="t-num"><span>03 · 文化隨筆</span><span>2026.04</span></div>
+        <h3 class="serif">喜馬拉雅山麓的靜謐</h3>
+        <p>走過不丹與尼泊爾山徑，記錄旅途中最純粹的人情與風景。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="upcoming" class="wrap sec">
+    <div class="sec-head">
+      <div><span class="en-label">03 / UPCOMING JOURNEYS</span><h2 class="serif">下一站，正在醞釀</h2></div>
+      <p>規劃中的路線草案、行程表與靈感清單。歡迎同行討論。</p>
+    </div>
+    <div class="plan-box">
+      <div class="plan-main">
+        <span class="en-label">FEATURED ITINERARY</span> <span class="badge">籌備中</span>
+        <h3 class="serif">厄瓜多、加拉巴哥 與復活節島 17 日深度探索</h3>
+        <p>赤道山城、無人島生態遊艇與摩艾日出。</p>
+      </div>
+      <div class="plan-row"><span><strong>美索不達米亞古文明巡禮</strong>　兩河流域歷史遺跡與在地人文深度走訪</span><span>2027.03 規劃中 →</span></div>
+      <div class="plan-row"><span><strong>南美大縱走與巴西嘉年華</strong>　里約熱內盧、伊瓜蘇瀑布與巴塔哥尼亞冰川</span><span>2028.02 草案 →</span></div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap about">
+    <div>
+      <span class="en-label">ABOUT THIS SPACE</span>
+      <h2 class="serif">關於這個空間</h2>
+      <p>一個收藏影像與旅行的私人檔案庫。在電影裡觀察世界，也在旅途中重新觀看生活。</p>
+    </div>
+    <div>
+      <span class="en-label">CONTACT &amp; SOCIAL</span>
+      <h2 class="serif">聯絡與社群</h2>
+      <div class="links">
+        <a href="https://facebook.com" target="_blank">Facebook ↗</a>
+        <a href="https://vocus.cc" target="_blank">Vocus 方格子 ↗</a>
+        <a href="https://youtube.com" target="_blank">YouTube 頻道 ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <span>影像與世界的足跡 · Reviews &amp; Travel Journal</span>
+    <span>© 2026 All Rights Reserved.</span>
+  </footer>
+</body>
+</html>
