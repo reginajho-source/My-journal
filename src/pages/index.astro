@@ -8,13 +8,12 @@ try {
   allPosts = [];
 }
 
-const sortByDate = (a, b) => b.data.date.localeCompare(a.data.date);
-const reviews = allPosts.filter(p => p.data.category === 'reviews').sort(sortByDate);
-const travels = allPosts.filter(p => p.data.category === 'travel').sort(sortByDate);
-const upcomings = allPosts.filter(p => p.data.category === 'upcoming').sort(sortByDate);
-
-const featuredPlan = upcomings.find(p => p.data.featured) || upcomings[0];
-const draftPlans = upcomings.filter(p => p.id !== featuredPlan?.id);
+const byDate = (a, b) => b.data.date.localeCompare(a.data.date);
+const reviews = allPosts.filter(p => p.data.category === 'reviews').sort(byDate);
+const travels = allPosts.filter(p => p.data.category === 'travel').sort(byDate);
+const upcomings = allPosts.filter(p => p.data.category === 'upcoming').sort(byDate);
+const mainPlan = upcomings.find(p => p.data.featured) || upcomings[0];
+const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
 ---
 
 <!DOCTYPE html>
@@ -22,189 +21,90 @@ const draftPlans = upcomings.filter(p => p.id !== featuredPlan?.id);
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>影像與世界的足跡｜Reviews &amp; Travel Journal</title>
+  <title>影像與世界的足跡</title>
   <style>
-    :root { --bg: #F9F8F6; --text: #1C1C1A; --muted: #666560; --accent: #2B4C3F; --border: #E5E2DC; --card: #FFFFFF; }
+    :root { --bg: #F9F8F6; --ink: #1C1C1A; --sub: #666560; --green: #2B4C3F; --line: #E5E2DC; --white: #FFF; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; line-height: 1.75; }
-    a { color: inherit; text-decoration: none; transition: opacity 0.2s; }
-    a:hover { opacity: 0.65; }
+    body { background: var(--bg); color: var(--ink); font-family: -apple-system, "Noto Sans TC", sans-serif; line-height: 1.75; }
+    a { color: inherit; text-decoration: none; }
     .serif { font-family: "Noto Serif TC", Georgia, serif; }
-    .en-label { font-family: Georgia, serif; letter-spacing: 0.14em; font-size: 0.74rem; text-transform: uppercase; color: var(--accent); font-weight: 600; }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
-    header { display: flex; justify-content: space-between; align-items: center; padding-top: 28px; padding-bottom: 28px; }
-    .site-brand { font-size: 1.15rem; font-weight: 700; display: block; }
-    .site-sub { font-size: 0.66rem; letter-spacing: 0.16em; color: var(--muted); }
-    nav { display: flex; gap: 28px; font-size: 0.9rem; color: var(--muted); }
-    .hero { padding-top: 56px; padding-bottom: 48px; }
-    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: end; margin-top: 14px; }
-    .hero h1 { font-size: clamp(2.3rem, 4.5vw, 3.5rem); font-weight: 700; line-height: 1.25; }
-    .hero p { color: var(--muted); font-size: 0.98rem; margin-bottom: 16px; }
-    .banner { margin-bottom: 84px; }
-    .banner-box {
-      position: relative;
-      overflow: hidden;
-      min-height: 440px;
-      background-color: #1E352C;
-      background-image: linear-gradient(to top, rgba(18, 20, 18, 0.85) 0%, rgba(18, 20, 18, 0.3) 55%, rgba(18, 20, 18, 0.1) 100%), url('https://postimg.cc');
-      background-size: cover;
-      background-position: center;
-      color: #FFF;
-      padding: 48px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-    }
-    .banner-box .en-label { color: #DCDAD3; }
-    .banner-box h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 8px 0 12px; }
-    .banner-box p { color: rgba(255,255,255,0.9); max-width: 540px; margin-bottom: 20px; }
-    .banner-cta { display: inline-block; width: fit-content; font-size: 0.9rem; padding-bottom: 3px; border-bottom: 1px solid rgba(255,255,255,0.75); }
-    .sec { margin-bottom: 88px; }
-    .sec-head { border-top: 1px solid var(--border); padding-top: 32px; margin-bottom: 36px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
-    .sec-head h2 { font-size: 1.8rem; margin-top: 6px; }
-    .sec-head p { color: var(--muted); font-size: 0.95rem; max-width: 420px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-    .card { background: var(--card); border: 1px solid var(--border); padding: 28px 24px; display: block; }
-    .card-top { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); margin-bottom: 14px; }
-    .badge { background: #EFECE6; color: var(--text); padding: 2px 8px; font-size: 0.74rem; }
-    .card h3 { font-size: 1.2rem; margin-bottom: 10px; line-height: 1.45; }
-    .card p, .t-card p { font-size: 0.92rem; color: var(--muted); }
-    .t-card { border-top: 1px solid var(--border); padding-top: 18px; display: block; }
-    .t-num { font-family: Georgia, serif; font-size: 0.85rem; color: var(--accent); margin-bottom: 8px; display: flex; justify-content: space-between; }
-    .t-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
-    .plan-box { background: var(--card); border: 1px solid var(--border); padding: 36px; }
-    .plan-main { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; display: block; }
-    .plan-main h3 { font-size: 1.45rem; margin: 10px 0 8px; }
-    .plan-main p, .plan-row { color: var(--muted); font-size: 0.94rem; }
-    .plan-row { display: flex; justify-content: space-between; padding: 8px 0; }
-    .about { border-top: 1px solid var(--border); padding: 48px 0 64px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; }
-    .about h2 { font-size: 1.45rem; margin: 8px 0 12px; }
-    .about p { color: var(--muted); font-size: 0.95rem; }
-    .links { display: flex; gap: 24px; margin-top: 14px; font-weight: 500; font-size: 0.95rem; }
-    footer { border-top: 1px solid var(--border); padding: 24px 0 48px; font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; }
-    @media (max-width: 860px) {
-      header, .sec-head, .plan-row, footer { flex-direction: column; align-items: flex-start; gap: 14px; }
-      .hero-grid, .grid-3, .about { grid-template-columns: 1fr; gap: 24px; }
-      .banner-box { min-height: 360px; padding: 32px 24px; }
-    }
+    .tag { font-family: Georgia, serif; letter-spacing: 0.14em; font-size: 0.74rem; color: var(--green); font-weight: 600; }
+    .box { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 28px 32px; max-width: 1180px; margin: 0 auto; }
+    nav { display: flex; gap: 24px; font-size: 0.9rem; color: var(--sub); }
+    .hero { padding: 48px 32px; max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: end; }
+    .hero h1 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); line-height: 1.25; margin-top: 12px; }
+    .hero p { color: var(--sub); margin-bottom: 16px; }
+    .banner { position: relative; height: 440px; background: #1E352C; overflow: hidden; display: flex; align-items: flex-end; margin-bottom: 80px; }
+    .banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .banner-info { position: relative; z-index: 2; width: 100%; padding: 44px; color: var(--white); background: linear-gradient(to top, rgba(0,0,0,0.82), rgba(0,0,0,0.2) 65%, transparent); }
+    .banner-info h2 { font-size: 2rem; margin: 8px 0 10px; }
+    .sec { margin-bottom: 80px; }
+    .head { border-top: 1px solid var(--line); padding-top: 28px; margin-bottom: 32px; display: flex; justify-content: space-between; align-items: flex-end; }
+    .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .card { background: var(--white); border: 1px solid var(--line); padding: 26px; display: block; }
+    .t-item { border-top: 1px solid var(--line); padding-top: 16px; display: block; }
+    .plan { background: var(--white); border: 1px solid var(--line); padding: 32px; }
+    footer { border-top: 1px solid var(--line); padding: 28px 32px 48px; max-width: 1180px; margin: 0 auto; color: var(--sub); font-size: 0.85rem; display: flex; justify-content: space-between; }
+    @media (max-width: 820px) { .hero, .cols, header, .head, footer { grid-template-columns: 1fr; flex-direction: column; align-items: flex-start; gap: 16px; } }
   </style>
 </head>
 <body>
-  <header class="wrap">
-    <a href="/">
-      <span class="site-brand serif">影像與世界的足跡</span>
-      <span class="site-sub">REVIEWS &amp; TRAVEL JOURNAL</span>
-    </a>
-    <nav>
-      <a href="#reviews">光影評論</a>
-      <a href="#travel">旅遊日誌</a>
-      <a href="#upcoming">未來旅行</a>
-      <a href="#about">關於這裡</a>
-    </nav>
+  <header>
+    <a href="/"><strong class="serif" style="font-size:1.15rem;">影像與世界的足跡</strong><div class="tag" style="font-size:0.65rem;">REVIEWS &amp; TRAVEL JOURNAL</div></a>
+    <nav><a href="#reviews">光影評論</a><a href="#travel">旅遊日誌</a><a href="#upcoming">未來旅行</a><a href="#about">關於這裡</a></nav>
   </header>
 
-  <section class="wrap hero">
-    <span class="en-label">A JOURNAL OF FILMS &amp; PLACES</span>
-    <div class="hero-grid">
-      <h1 class="serif">在光影之間，<br />走向世界。</h1>
-      <div>
-        <p>資深媒體人與影評人的私人檔案庫。收錄看過的電影與劇集、走過的世界角落，以及正在醞釀中的下一趟遠行。</p>
-        <a href="#reviews" style="font-weight:500;">開始探索 ↗</a>
+  <section class="hero">
+    <div><span class="tag">A JOURNAL OF FILMS &amp; PLACES</span><h1 class="serif">在光影之間，<br />走向世界。</h1></div>
+    <div><p>資深媒體人與影評人的私人檔案庫。收錄看過的電影與劇集、走過的世界角落，以及正在醞釀中的下一趟遠行。</p><a href="#reviews"><strong>開始探索 ↗</strong></a></div>
+  </section>
+
+  <div class="box">
+    <div class="banner">
+      <img src="https://postimg.cc" alt="加拉巴哥群島" />
+      <div class="banner-info">
+        <span class="tag" style="color:#DCDAD3;">NEXT JOURNEY · 17 DAYS</span>
+        <h2 class="serif">向南，走進太平洋深處</h2>
+        <p style="margin-bottom:16px; opacity:0.9;">厄瓜多、加拉巴哥與復活節島：從赤道山城，到海島生態與摩艾日出。</p>
+        <a href="#upcoming" style="border-bottom:1px solid #FFF; padding-bottom:2px;">看看旅行計畫 →</a>
       </div>
     </div>
-  </section>
+  </div>
 
-  <section class="wrap banner">
-    <div class="banner-box">
-      <span class="en-label">NEXT JOURNEY · 17 DAYS</span>
-      <h2 class="serif">向南，走進太平洋深處</h2>
-      <p>厄瓜多、加拉巴哥與復活節島：從赤道山城，到海島生態與摩艾日出。</p>
-      <a href="#upcoming" class="banner-cta">看看旅行計畫 →</a>
-    </div>
-  </section>
-
-  <section id="reviews" class="wrap sec">
-    <div class="sec-head">
-      <div><span class="en-label">01 / REVIEWS</span><h2 class="serif">光影評論與觀影筆記</h2></div>
-      <p>深度影評、影展觀察，還有想與你分享的私房片單。</p>
-    </div>
-    <div class="grid-3">
-      {reviews.length > 0 ? reviews.map((post) => (
-        <a href={`/posts/${post.id}`} class="card">
-          <div class="card-top"><span>{post.data.date}</span>{post.data.badge && <span class="badge">{post.data.badge}</span>}</div>
-          <h3 class="serif">{post.data.title}</h3>
-          <p>{post.data.summary}</p>
-        </a>
-      )) : (
-        <div class="card">
-          <div class="card-top"><span>2026.12</span><span class="badge">精選置頂</span></div>
-          <h3 class="serif">第一篇影評範例</h3>
-          <p>在 src/content/posts/ 新增文章後，這裡就會自動顯示你的影評卡片。</p>
-        </div>
-      )}
+  <section id="reviews" class="box sec">
+    <div class="head"><div><span class="tag">01 / REVIEWS</span><h2 class="serif">光影評論與觀影筆記</h2></div><p style="color:var(--sub);">深度影評、影展觀察與私房片單。</p></div>
+    <div class="cols">
+      {reviews.length > 0 ? reviews.map(p => (
+        <a href={`/posts/${p.id}`} class="card"><div style="font-size:0.8rem; color:var(--sub); margin-bottom:10px;">{p.data.date}</div><h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3><p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p></a>
+      )) : <div class="card"><h3 class="serif">第一篇影評準備中</h3><p style="color:var(--sub); font-size:0.92rem;">新增文章後自動顯示。</p></div>}
     </div>
   </section>
 
-  <section id="travel" class="wrap sec">
-    <div class="sec-head">
-      <div><span class="en-label">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div>
-      <p>慢節奏獨旅、在地文化觀察，以及沿途的照片與短影音紀錄。</p>
-    </div>
-    <div class="grid-3">
-      {travels.length > 0 ? travels.map((post, idx) => (
-        <a href={`/posts/${post.id}`} class="t-card">
-          <div class="t-num"><span>{String(idx + 1).padStart(2, '0')}{post.data.badge ? ` · ${post.data.badge}` : ''}</span><span>{post.data.date}</span></div>
-          <h3 class="serif">{post.data.title}</h3>
-          <p>{post.data.summary}</p>
-        </a>
-      )) : (
-        <div class="t-card">
-          <div class="t-num"><span>01 · 精選遊記</span><span>2026.11</span></div>
-          <h3 class="serif">第一篇遊記範例</h3>
-          <p>在 src/content/posts/ 新增遊記後，這裡就會自動排入你的旅行故事。</p>
-        </div>
-      )}
+  <section id="travel" class="box sec">
+    <div class="head"><div><span class="tag">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div><p style="color:var(--sub);">慢節奏獨旅與在地文化觀察。</p></div>
+    <div class="cols">
+      {travels.length > 0 ? travels.map((p, i) => (
+        <a href={`/posts/${p.id}`} class="t-item"><div class="tag" style="margin-bottom:6px;">0{i + 1} · {p.data.date}</div><h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3><p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p></a>
+      )) : <div class="t-item"><h3 class="serif">第一篇遊記準備中</h3><p style="color:var(--sub); font-size:0.92rem;">新增遊記後自動顯示。</p></div>}
     </div>
   </section>
 
-  <section id="upcoming" class="wrap sec">
-    <div class="sec-head">
-      <div><span class="en-label">03 / UPCOMING JOURNEYS</span><h2 class="serif">下一站，正在醞釀</h2></div>
-      <p>規劃中的路線草案、行程表與靈感清單。歡迎同行討論。</p>
-    </div>
-    <div class="plan-box">
-      {featuredPlan ? (
-        <a href={`/posts/${featuredPlan.id}`} class="plan-main">
-          <span class="en-label">FEATURED ITINERARY</span> {featuredPlan.data.badge && <span class="badge">{featuredPlan.data.badge}</span>}
-          <h3 class="serif">{featuredPlan.data.title}</h3>
-          <p>{featuredPlan.data.summary}</p>
-        </a>
+  <section id="upcoming" class="box sec">
+    <div class="head"><div><span class="tag">03 / UPCOMING JOURNEYS</span><h2 class="serif">下一站，正在醞釀</h2></div><p style="color:var(--sub);">規劃中的路線草案與行程靈感。</p></div>
+    <div class="plan">
+      {mainPlan ? (
+        <a href={`/posts/${mainPlan.id}`}><span class="tag">FEATURED ITINERARY</span><h3 class="serif" style="font-size:1.4rem; margin:8px 0;">{mainPlan.data.title}</h3><p style="color:var(--sub);">{mainPlan.data.summary}</p></a>
       ) : (
-        <div class="plan-main">
-          <span class="en-label">FEATURED ITINERARY</span> <span class="badge">籌備中</span>
-          <h3 class="serif">厄瓜多、加拉巴哥 與復活節島 17 日深度探索</h3>
-          <p>赤道山城、無人島生態遊艇與摩艾日出。</p>
-        </div>
+        <div><span class="tag">FEATURED ITINERARY</span><h3 class="serif" style="font-size:1.4rem; margin:8px 0;">厄瓜多、加拉巴哥 與復活節島 17 日深度探索</h3><p style="color:var(--sub);">赤道山城、無人島生態遊艇與摩艾日出。</p></div>
       )}
-      {draftPlans.map((plan) => (
-        <a href={`/posts/${plan.id}`} class="plan-row">
-          <span><strong>{plan.data.title}</strong>　{plan.data.summary}</span>
-          <span>{plan.data.badge || '草稿'} →</span>
-        </a>
-      ))}
+      {otherPlans.map(p => <a href={`/posts/${p.id}`} style="display:block; margin-top:16px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub);"><strong>{p.data.title}</strong> — {p.data.summary}</a>)}
     </div>
   </section>
 
-  <section id="about" class="wrap about">
-    <div>
-      <span class="en-label">ABOUT THIS SPACE</span>
-      <h2 class="serif">關於這個空間</h2>
-      <p>一個收藏影像與旅行的私人檔案庫。在電影裡觀察世界，也在旅途中重新觀看生活。</p>
-    </div>
-    <div>
-      <span class="en-label">CONTACT &amp; SOCIAL</span>
-      <h2 class="serif">聯絡與社群</h2>
-      <div class="links">
-        <a href="https://facebook.com" target="_blank">Facebook ↗</a>
-        <a href="https://vocus.cc" target="_blank">Vocus 方格子 ↗</a>
+  <footer id="about">
+    <div><strong class="serif" style="color:var(--ink);">影像與世界的足跡</strong> · 在電影裡觀察世界，也在旅途中重新觀看生活。</div>
+    <div style="display:flex; gap:20px;"><a href="https://facebook.com" target="_blank">Facebook ↗</a><a href="https://vocus.cc" target="_blank">Vocus ↗</a><a href="https://youtube.com" target="_blank">YouTube ↗</a></div>
+  </footer>
+</body>
+</html>
