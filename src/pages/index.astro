@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 
+const bannerImg = "https://" + "i.postimg.cc/NMnYwYbd/jia-la-ba-ge-qun-dao-de-tu.png";
+
 let allPosts = [];
 try {
   allPosts = await getCollection('posts');
@@ -62,7 +64,7 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
 
   <div class="box">
     <div class="banner">
-      <img src="https://postimg.cc" alt="加拉巴哥群島" />
+      <img src={bannerImg} alt="加拉巴哥群島" />
       <div class="banner-info">
         <span class="tag" style="color:#DCDAD3;">NEXT JOURNEY · 17 DAYS</span>
         <h2 class="serif">向南，走進太平洋深處</h2>
