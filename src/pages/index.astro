@@ -1,3 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+
+let allPosts = [];
+try {
+  allPosts = await getCollection('posts');
+} catch (e) {
+  allPosts = [];
+}
+
+const sortByDate = (a, b) => b.data.date.localeCompare(a.data.date);
+const reviews = allPosts.filter(p => p.data.category === 'reviews').sort(sortByDate);
+const travels = allPosts.filter(p => p.data.category === 'travel').sort(sortByDate);
+const upcomings = allPosts.filter(p => p.data.category === 'upcoming').sort(sortByDate);
+
+const featuredPlan = upcomings.find(p => p.data.featured) || upcomings[0];
+const draftPlans = upcomings.filter(p => p.id !== featuredPlan?.id);
+---
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -23,29 +42,42 @@
     .hero h1 { font-size: clamp(2.3rem, 4.5vw, 3.5rem); font-weight: 700; line-height: 1.25; }
     .hero p { color: var(--muted); font-size: 0.98rem; margin-bottom: 16px; }
     .banner { margin-bottom: 84px; }
-    .banner-box { background: linear-gradient(135deg, #1E352C 0%, #2B4C3F 55%, #162620 100%); color: #FFF; padding: 64px 48px; display: flex; flex-direction: column; justify-content: flex-end; min-height: 360px; }
+    .banner-box {
+      position: relative;
+      overflow: hidden;
+      min-height: 440px;
+      background-color: #1E352C;
+      background-image: linear-gradient(to top, rgba(18, 20, 18, 0.85) 0%, rgba(18, 20, 18, 0.3) 55%, rgba(18, 20, 18, 0.1) 100%), url('https://postimg.cc');
+      background-size: cover;
+      background-position: center;
+      color: #FFF;
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
     .banner-box .en-label { color: #DCDAD3; }
     .banner-box h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 8px 0 12px; }
-    .banner-box p { color: rgba(255,255,255,0.88); max-width: 540px; margin-bottom: 20px; }
-    .banner-cta { display: inline-block; width: fit-content; font-size: 0.9rem; padding-bottom: 3px; border-bottom: 1px solid rgba(255,255,255,0.7); }
+    .banner-box p { color: rgba(255,255,255,0.9); max-width: 540px; margin-bottom: 20px; }
+    .banner-cta { display: inline-block; width: fit-content; font-size: 0.9rem; padding-bottom: 3px; border-bottom: 1px solid rgba(255,255,255,0.75); }
     .sec { margin-bottom: 88px; }
     .sec-head { border-top: 1px solid var(--border); padding-top: 32px; margin-bottom: 36px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
     .sec-head h2 { font-size: 1.8rem; margin-top: 6px; }
     .sec-head p { color: var(--muted); font-size: 0.95rem; max-width: 420px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-    .card { background: var(--card); border: 1px solid var(--border); padding: 28px 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); padding: 28px 24px; display: block; }
     .card-top { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); margin-bottom: 14px; }
     .badge { background: #EFECE6; color: var(--text); padding: 2px 8px; font-size: 0.74rem; }
     .card h3 { font-size: 1.2rem; margin-bottom: 10px; line-height: 1.45; }
     .card p, .t-card p { font-size: 0.92rem; color: var(--muted); }
-    .t-card { border-top: 1px solid var(--border); padding-top: 18px; }
+    .t-card { border-top: 1px solid var(--border); padding-top: 18px; display: block; }
     .t-num { font-family: Georgia, serif; font-size: 0.85rem; color: var(--accent); margin-bottom: 8px; display: flex; justify-content: space-between; }
     .t-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
     .plan-box { background: var(--card); border: 1px solid var(--border); padding: 36px; }
-    .plan-main { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+    .plan-main { padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; display: block; }
     .plan-main h3 { font-size: 1.45rem; margin: 10px 0 8px; }
     .plan-main p, .plan-row { color: var(--muted); font-size: 0.94rem; }
-    .plan-row { display: flex; justify-content: space-between; padding: 6px 0; }
+    .plan-row { display: flex; justify-content: space-between; padding: 8px 0; }
     .about { border-top: 1px solid var(--border); padding: 48px 0 64px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; }
     .about h2 { font-size: 1.45rem; margin: 8px 0 12px; }
     .about p { color: var(--muted); font-size: 0.95rem; }
@@ -54,6 +86,7 @@
     @media (max-width: 860px) {
       header, .sec-head, .plan-row, footer { flex-direction: column; align-items: flex-start; gap: 14px; }
       .hero-grid, .grid-3, .about { grid-template-columns: 1fr; gap: 24px; }
+      .banner-box { min-height: 360px; padding: 32px 24px; }
     }
   </style>
 </head>
@@ -97,21 +130,19 @@
       <p>深度影評、影展觀察，還有想與你分享的私房片單。</p>
     </div>
     <div class="grid-3">
-      <div class="card">
-        <div class="card-top"><span>2026.12</span><span class="badge">精選置頂</span></div>
-        <h3 class="serif">第一篇影評範例</h3>
-        <p>這裡放置你對電影敘事、鏡頭語言與時代背景的深度觀察。</p>
-      </div>
-      <div class="card">
-        <div class="card-top"><span>2026.11</span><span class="badge">影展筆記</span></div>
-        <h3 class="serif">第二篇影評範例</h3>
-        <p>紀錄影展選片趨勢與值得反覆咀嚼的獨立製片作品。</p>
-      </div>
-      <div class="card">
-        <div class="card-top"><span>2026.10</span><span class="badge">私房片單</span></div>
-        <h3 class="serif">第三篇影評範例</h3>
-        <p>跨越國界的紀錄片與劇情長片整理。</p>
-      </div>
+      {reviews.length > 0 ? reviews.map((post) => (
+        <a href={`/posts/${post.id}`} class="card">
+          <div class="card-top"><span>{post.data.date}</span>{post.data.badge && <span class="badge">{post.data.badge}</span>}</div>
+          <h3 class="serif">{post.data.title}</h3>
+          <p>{post.data.summary}</p>
+        </a>
+      )) : (
+        <div class="card">
+          <div class="card-top"><span>2026.12</span><span class="badge">精選置頂</span></div>
+          <h3 class="serif">第一篇影評範例</h3>
+          <p>在 src/content/posts/ 新增文章後，這裡就會自動顯示你的影評卡片。</p>
+        </div>
+      )}
     </div>
   </section>
 
@@ -121,21 +152,19 @@
       <p>慢節奏獨旅、在地文化觀察，以及沿途的照片與短影音紀錄。</p>
     </div>
     <div class="grid-3">
-      <div class="t-card">
-        <div class="t-num"><span>01 · 精選遊記</span><span>2026.11</span></div>
-        <h3 class="serif">秘魯與安第斯山脈紀行</h3>
-        <p>從庫斯科古城到聖谷小鎮，在海拔三千公尺的慢步調生活觀察。</p>
-      </div>
-      <div class="t-card">
-        <div class="t-num"><span>02 · 城市漫遊</span><span>2026.09</span></div>
-        <h3 class="serif">安地瓜的午後與火山</h3>
-        <p>石板路、殖民時期修道院遺跡，以及每天三小時的語言學習日常。</p>
-      </div>
-      <div class="t-card">
-        <div class="t-num"><span>03 · 文化隨筆</span><span>2026.04</span></div>
-        <h3 class="serif">喜馬拉雅山麓的靜謐</h3>
-        <p>走過不丹與尼泊爾山徑，記錄旅途中最純粹的人情與風景。</p>
-      </div>
+      {travels.length > 0 ? travels.map((post, idx) => (
+        <a href={`/posts/${post.id}`} class="t-card">
+          <div class="t-num"><span>{String(idx + 1).padStart(2, '0')}{post.data.badge ? ` · ${post.data.badge}` : ''}</span><span>{post.data.date}</span></div>
+          <h3 class="serif">{post.data.title}</h3>
+          <p>{post.data.summary}</p>
+        </a>
+      )) : (
+        <div class="t-card">
+          <div class="t-num"><span>01 · 精選遊記</span><span>2026.11</span></div>
+          <h3 class="serif">第一篇遊記範例</h3>
+          <p>在 src/content/posts/ 新增遊記後，這裡就會自動排入你的旅行故事。</p>
+        </div>
+      )}
     </div>
   </section>
 
@@ -145,13 +174,25 @@
       <p>規劃中的路線草案、行程表與靈感清單。歡迎同行討論。</p>
     </div>
     <div class="plan-box">
-      <div class="plan-main">
-        <span class="en-label">FEATURED ITINERARY</span> <span class="badge">籌備中</span>
-        <h3 class="serif">厄瓜多、加拉巴哥 與復活節島 17 日深度探索</h3>
-        <p>赤道山城、無人島生態遊艇與摩艾日出。</p>
-      </div>
-      <div class="plan-row"><span><strong>美索不達米亞古文明巡禮</strong>　兩河流域歷史遺跡與在地人文深度走訪</span><span>2027.03 規劃中 →</span></div>
-      <div class="plan-row"><span><strong>南美大縱走與巴西嘉年華</strong>　里約熱內盧、伊瓜蘇瀑布與巴塔哥尼亞冰川</span><span>2028.02 草案 →</span></div>
+      {featuredPlan ? (
+        <a href={`/posts/${featuredPlan.id}`} class="plan-main">
+          <span class="en-label">FEATURED ITINERARY</span> {featuredPlan.data.badge && <span class="badge">{featuredPlan.data.badge}</span>}
+          <h3 class="serif">{featuredPlan.data.title}</h3>
+          <p>{featuredPlan.data.summary}</p>
+        </a>
+      ) : (
+        <div class="plan-main">
+          <span class="en-label">FEATURED ITINERARY</span> <span class="badge">籌備中</span>
+          <h3 class="serif">厄瓜多、加拉巴哥 與復活節島 17 日深度探索</h3>
+          <p>赤道山城、無人島生態遊艇與摩艾日出。</p>
+        </div>
+      )}
+      {draftPlans.map((plan) => (
+        <a href={`/posts/${plan.id}`} class="plan-row">
+          <span><strong>{plan.data.title}</strong>　{plan.data.summary}</span>
+          <span>{plan.data.badge || '草稿'} →</span>
+        </a>
+      ))}
     </div>
   </section>
 
@@ -167,14 +208,3 @@
       <div class="links">
         <a href="https://facebook.com" target="_blank">Facebook ↗</a>
         <a href="https://vocus.cc" target="_blank">Vocus 方格子 ↗</a>
-        <a href="https://youtube.com" target="_blank">YouTube 頻道 ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="wrap">
-    <span>影像與世界的足跡 · Reviews &amp; Travel Journal</span>
-    <span>© 2026 All Rights Reserved.</span>
-  </footer>
-</body>
-</html>
