@@ -1,11 +1,12 @@
 ---
 title: "巴拿馬、基多、加拉巴哥與智利 30 日極致慢遊｜30-Day Slow Journey: Panama, Galápagos & Chile"
 date: "2026-12-14"
-category: "UPCOMING JOURNEYS"
+category: "upcoming"
 tag: "SOUTH AMERICA · 30 DAYS"
 coverImage: "https://postimg.cc"
 summary: "向南，走進太平洋深處：從巴拿馬運河老城、赤道山城基多、加拉巴哥無人島生態遊艇，到復活節島摩艾日出與智利海岸線的 30 天中英雙語完整規劃。"
 ---
+
 
 # 向南，走進太平洋深處：30 日極致慢遊
 ## Heading South into the Deep Pacific: A 30-Day Slow Journey
