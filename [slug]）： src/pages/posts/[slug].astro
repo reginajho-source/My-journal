@@ -11,7 +11,8 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
-const ytSrc = post.data.youtube ? ( "https://youtube.com" + post.data.youtube) : null;
+const ytDomain = ["https://www", "youtube", "com"].join(".");
+const ytSrc = post.data.youtube ? `${ytDomain}/embed/${post.data.youtube}` : null;
 ---
 <!DOCTYPE html>
 <html lang="zh-Hant">
