@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 
-const bannerImg = "https://" + "i.postimg.cc/NMnYwYbd/jia-la-ba-ge-qun-dao-de-tu.png";
+const bannerImg = ["https://i", "postimg", "cc/NMnYwYbd/jia-la-ba-ge-qun-dao-de-tu.png"].join(".");
 
 let allPosts = [];
 try {
@@ -14,6 +14,8 @@ const byDate = (a, b) => b.data.date.localeCompare(a.data.date);
 const reviews = allPosts.filter(p => p.data.category === 'reviews').sort(byDate);
 const travels = allPosts.filter(p => p.data.category === 'travel').sort(byDate);
 const upcomings = allPosts.filter(p => p.data.category === 'upcoming').sort(byDate);
+const englishPosts = allPosts.filter(p => p.data.category === 'en-reviews' || p.data.category === 'en-travel').sort(byDate);
+
 const mainPlan = upcomings.find(p => p.data.featured) || upcomings[0];
 const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
 ---
@@ -23,14 +25,14 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>影像與世界的足跡</title>
+  <title>影像與世界的足跡｜Reviews &amp; Travel Journal</title>
   <style>
     :root { --bg: #F9F8F6; --ink: #1C1C1A; --sub: #666560; --green: #2B4C3F; --line: #E5E2DC; --white: #FFF; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { background: var(--bg); color: var(--ink); font-family: -apple-system, "Noto Sans TC", sans-serif; line-height: 1.75; }
     a { color: inherit; text-decoration: none; }
     .serif { font-family: "Noto Serif TC", Georgia, serif; }
-    .tag { font-family: Georgia, serif; letter-spacing: 0.14em; font-size: 0.74rem; color: var(--green); font-weight: 600; }
+    .tag { font-family: Georgia, serif; letter-spacing: 0.14em; font-size: 0.74rem; color: var(--green); font-weight: 600; text-transform: uppercase; }
     .box { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
     header { display: flex; justify-content: space-between; align-items: center; padding: 28px 32px; max-width: 1180px; margin: 0 auto; }
     nav { display: flex; gap: 24px; font-size: 0.9rem; color: var(--sub); }
@@ -45,6 +47,8 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
     .head { border-top: 1px solid var(--line); padding-top: 28px; margin-bottom: 32px; display: flex; justify-content: space-between; align-items: flex-end; }
     .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
     .card { background: var(--white); border: 1px solid var(--line); padding: 26px; display: block; }
+    .card-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--sub); margin-bottom: 12px; }
+    .badge { background: #EFECE6; color: var(--ink); padding: 2px 8px; font-size: 0.72rem; }
     .t-item { border-top: 1px solid var(--line); padding-top: 16px; display: block; }
     .plan { background: var(--white); border: 1px solid var(--line); padding: 32px; }
     footer { border-top: 1px solid var(--line); padding: 28px 32px 48px; max-width: 1180px; margin: 0 auto; color: var(--sub); font-size: 0.85rem; display: flex; justify-content: space-between; }
@@ -54,7 +58,7 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
 <body>
   <header>
     <a href="/"><strong class="serif" style="font-size:1.15rem;">影像與世界的足跡</strong><div class="tag" style="font-size:0.65rem;">REVIEWS &amp; TRAVEL JOURNAL</div></a>
-    <nav><a href="#reviews">光影評論</a><a href="#travel">旅遊日誌</a><a href="#upcoming">未來旅行</a><a href="#about">關於這裡</a></nav>
+    <nav><a href="#reviews">光影評論</a><a href="#travel">旅遊日誌</a><a href="#upcoming">未來旅行</a><a href="#english">English</a><a href="#about">關於這裡</a></nav>
   </header>
 
   <section class="hero">
@@ -78,7 +82,11 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
     <div class="head"><div><span class="tag">01 / REVIEWS</span><h2 class="serif">光影評論與觀影筆記</h2></div><p style="color:var(--sub);">深度影評、影展觀察與私房片單。</p></div>
     <div class="cols">
       {reviews.length > 0 ? reviews.map(p => (
-        <a href={`/posts/${p.id}`} class="card"><div style="font-size:0.8rem; color:var(--sub); margin-bottom:10px;">{p.data.date}</div><h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3><p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p></a>
+        <a href={`/posts/${p.id}`} class="card">
+          <div class="card-meta"><span>{p.data.date}</span>{p.data.badge && <span class="badge">{p.data.badge}</span>}</div>
+          <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
+          <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
+        </a>
       )) : <div class="card"><h3 class="serif">第一篇影評準備中</h3><p style="color:var(--sub); font-size:0.92rem;">新增文章後自動顯示。</p></div>}
     </div>
   </section>
@@ -87,7 +95,11 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
     <div class="head"><div><span class="tag">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div><p style="color:var(--sub);">慢節奏獨旅與在地文化觀察。</p></div>
     <div class="cols">
       {travels.length > 0 ? travels.map((p, i) => (
-        <a href={`/posts/${p.id}`} class="t-item"><div class="tag" style="margin-bottom:6px;">0{i + 1} · {p.data.date}</div><h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3><p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p></a>
+        <a href={`/posts/${p.id}`} class="t-item">
+          <div class="tag" style="margin-bottom:6px;">0{i + 1} · {p.data.date}</div>
+          <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
+          <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
+        </a>
       )) : <div class="t-item"><h3 class="serif">第一篇遊記準備中</h3><p style="color:var(--sub); font-size:0.92rem;">新增遊記後自動顯示。</p></div>}
     </div>
   </section>
@@ -101,6 +113,28 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
         <div><span class="tag">FEATURED ITINERARY</span><h3 class="serif" style="font-size:1.4rem; margin:8px 0;">厄瓜多、加拉巴哥 與復活節島 17 日深度探索</h3><p style="color:var(--sub);">赤道山城、無人島生態遊艇與摩艾日出。</p></div>
       )}
       {otherPlans.map(p => <a href={`/posts/${p.id}`} style="display:block; margin-top:16px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub);"><strong>{p.data.title}</strong> — {p.data.summary}</a>)}
+    </div>
+  </section>
+
+  <section id="english" class="box sec">
+    <div class="head"><div><span class="tag">04 / ENGLISH · ESSAYS &amp; TRAVELOGUES</span><h2 class="serif">English Archive</h2></div><p style="color:var(--sub);">Selected film reviews and travel notes written in English.</p></div>
+    <div class="cols">
+      {englishPosts.length > 0 ? englishPosts.map(p => (
+        <a href={`/posts/${p.id}`} class="card">
+          <div class="card-meta">
+            <span>{p.data.date}</span>
+            <span class="badge">{p.data.badge || (p.data.category === 'en-reviews' ? 'Film Review' : 'Travel Log')}</span>
+          </div>
+          <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
+          <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
+        </a>
+      )) : (
+        <div class="card">
+          <div class="card-meta"><span>2026</span><span class="badge">Travel Log</span></div>
+          <h3 class="serif" style="margin-bottom:8px;">Tamsui Travelogue Coming Soon</h3>
+          <p style="color:var(--sub); font-size:0.92rem;">Add an article with category "en-travel" to display it here.</p>
+        </div>
+      )}
     </div>
   </section>
 
