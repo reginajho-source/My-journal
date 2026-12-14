@@ -3,12 +3,10 @@ title: "西方視角下的撒哈拉：我看《穿越地獄之門》"
 category: "reviews"
 date: "2026.01"
 badge: "坎城評審團大獎"
+youtube: "GgVefL0dpkY"
 summary: "鋭舞、流浪與地雷——當白人踏入撒哈拉沙漠，他們只關心狂歡與享樂，西撒哈拉人五十年來的殖民血淚與地雷日常，在鏡頭裡成了漠不關心的背景。"
 ---
 
-<div style="margin: 24px 0 36px;">
-  <iframe width="100%" height="400" src="https://youtube.com"/embed/GgVefL0dpkY title="SIRĀT - Official Teaser Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
 
 **鋭舞、流浪與地雷：《穿越地獄之門》（Sirat）**
 
