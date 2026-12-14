@@ -110,14 +110,23 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
     </div>
   </section>
 
-
   <section id="travel" class="box sec">
-    <div class="head"><div><span class="tag">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div><p style="color:var(--sub);">慢節奏旅行與在地文化觀察。</p></div>
+    <div class="head">
+      <div><span class="tag">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div>
+      <div style="display:flex; align-items:center; gap:16px;">
+        <p style="color:var(--sub);">慢節奏獨旅與在地文化觀察。</p>
+        {travels.length > 3 && (
+          <button id="toggle-travel" onclick="toggleMore('travel', this)" style="background:none; border:none; border-bottom:1px solid var(--green); color:var(--green); font-size:0.85rem; cursor:pointer; padding-bottom:2px; font-weight:600;">
+            查看全部（{travels.length} 篇）↓
+          </button>
+        )}
+      </div>
+    </div>
     <div class="cols">
-      {travels.length > 0 ? travels.map((p, i) => (
-        <a href={`/posts/${p.id}`} class="card">
+      {travels.length > 0 ? travels.map((p, idx) => (
+        <a href={`/posts/${p.id}`} class={`card ${idx >= 3 ? 'more-travel' : ''}`} style={idx >= 3 ? 'display:none;' : ''}>
           <div class="card-meta">
-            <span class="tag">0{i + 1} · {p.data.date}</span>
+            <span class="tag">0{idx + 1} · {p.data.date}</span>
             {p.data.badge && <span class="badge">{p.data.badge}</span>}
           </div>
           <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
@@ -126,6 +135,7 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
       )) : <div class="card"><h3 class="serif">第一篇遊記準備中</h3><p style="color:var(--sub); font-size:0.92rem;">新增遊記後自動顯示。</p></div>}
     </div>
   </section>
+
 
   <section id="upcoming" class="box sec">
     <div class="head"><div><span class="tag">03 / UPCOMING JOURNEYS</span><h2 class="serif">下一站，正在醞釀</h2></div><p style="color:var(--sub);">規劃中的路線草案與行程靈感。</p></div>
