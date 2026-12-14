@@ -40,7 +40,7 @@ const ytSrc = post.data.youtube ? `${ytDomain}/embed/${post.data.youtube}` : nul
 <body>
   <div class="nav"><a href="/" class="serif" style="font-weight:700; text-decoration:none; color:inherit;">← 影像與世界的足跡</a></div>
   <main class="article">
-    <div class="meta">{post.data.date} · {post.data.badge || '專欄'}</div>
+    <div class="meta">{post.data.date} · {post.data.badge || 'UPCOMING JOURNEYS'}</div>
     <h1 class="serif">{post.data.title}</h1>
     <p class="summary">{post.data.summary}</p>
     {ytSrc && (
