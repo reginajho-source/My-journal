@@ -1,150 +1,3 @@
-<!-- 引入字體與 Tailwind CSS（若你的首頁 <head> 已經有引入，可省略這三行） -->
-<script src="https://tailwindcss.com"></script>
-<link href="https://googleapis.com" rel="stylesheet">
-
-<section id="upcoming" class="bg-[#FAF8F5] text-[#1E293B] py-16 px-6 md:px-12 border-t border-slate-200" style="font-family: 'Noto Sans TC', sans-serif;">
-  <div class="max-w-5xl mx-auto space-y-12">
-
-    <!-- 區塊標題 Header -->
-    <div class="border-b border-slate-300/80 pb-8">
-      <div class="flex flex-wrap items-center gap-3 mb-3">
-        <span class="text-xs font-bold tracking-widest uppercase text-[#C86D51]">03 / UPCOMING TRAVEL PLAN</span>
-        <span class="text-xs px-3 py-0.5 rounded-full bg-[#0F2C3F] text-white">2027.11.10 出發 · 30 Days</span>
-      </div>
-      <h2 class="text-3xl md:text-4xl font-bold text-[#0F2C3F] leading-snug" style="font-family: 'Noto Serif TC', serif;">
-        巴拿馬、基多、加拉巴哥與智利 30 日極致慢遊
-      </h2>
-      <p class="text-base md:text-lg text-slate-600 mt-2">
-        30-Day Slow Travel Expedition: Panama Canal, Quito, Galapagos Islands & Chile (Santiago & Easter Island)
-      </p>
-      <p class="text-sm text-slate-500 mt-3">
-        路線 Route：台北 TPE ➔ 舊金山/洛杉磯 ➔ 巴拿馬 PTY ➔ 基多 UIO ➔ 加拉巴哥 GPS ➔ 聖地牙哥 SCL ➔ 復活節島 IPC ➔ 洛杉磯 LAX ➔ 台北 TPE
-      </p>
-    </div>
-
-    <!-- 預算估計表 Budget Estimation Table -->
-    <div class="bg-white rounded-2xl shadow-sm border border-slate-200/90 p-6 md:p-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 pb-4 border-b border-slate-100">
-        <div>
-          <span class="text-xs font-bold tracking-wider uppercase text-[#C86D51]">ESTIMATED BUDGET</span>
-          <h3 class="text-2xl font-bold text-[#0F2C3F] mt-1" style="font-family: 'Noto Serif TC', serif;">
-            30 天行程預算估計表｜Estimated Trip Budget (USD)
-          </h3>
-        </div>
-        <span class="text-xs text-slate-500 mt-2 md:mt-0">* 金額以美金 (USD) 計價，機票與住宿依實際預訂浮動</span>
-      </div>
-
-      <div class="overflow-x-auto">
-        <table class="w-full text-left border-collapse text-sm">
-          <thead>
-            <tr class="bg-[#FAF8F5] text-[#0F2C3F] border-b-2 border-[#0F2C3F]/15">
-              <th class="py-3.5 px-4 font-bold">階段與項目 / Phase & Item</th>
-              <th class="py-3.5 px-4 font-bold">費用明細 / Cost Breakdown</th>
-              <th class="py-3.5 px-4 font-bold text-right">預估金額 / Est. Cost</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-slate-100">
-            <tr>
-              <td class="py-4 px-4 font-semibold text-[#0F2C3F]">
-                第一階段：巴拿馬 (Days 1–5)
-                <div class="text-xs font-normal text-slate-500">Phase 1: Panama City & Canal</div>
-              </td>
-              <td class="py-4 px-4">
-                運河 Miraflores 船閘與 IMAX 門票、兩洋運河博物館、Biomuseo、Uber 與餐飲（Guruwalk 導覽採自由小費制）
-                <div class="text-xs text-slate-500 mt-0.5">Canal locks & IMAX, Canal Museum, Biomuseo, Uber & meals (Guruwalk tip-based)</div>
-              </td>
-              <td class="py-4 px-4 text-right font-semibold whitespace-nowrap">$200 – $300</td>
-            </tr>
-            <tr>
-              <td class="py-4 px-4 font-semibold text-[#0F2C3F]">
-                第二階段：基多一日遊 (Days 6–7)
-                <div class="text-xs font-normal text-slate-500">Phase 2: Quito Guided Day Tours</div>
-              </td>
-              <td class="py-4 px-4">
-                世界中心＋纜車＋舊城區一日遊 ($95) ＋ 明多雲霧森林賞蜂鳥一日遊 ($125)
-                <div class="text-xs text-slate-500 mt-0.5">Middle of the World & Cable Car ($95) + Mindo Cloud Forest & Hummingbirds ($125)</div>
-              </td>
-              <td class="py-4 px-4 text-right font-semibold whitespace-nowrap">$220</td>
-            </tr>
-            <tr class="bg-[#C86D51]/5">
-              <td class="py-4 px-4 font-semibold text-[#0F2C3F]">
-                第二階段：加拉巴哥 6 天 5 夜 (Days 8–13)
-                <div class="text-xs font-normal text-slate-500">Phase 2: Galapagos 6D5N Package</div>
-              </td>
-              <td class="py-4 px-4">
-                Nature Galapagos 6D5N 套裝 ($1,767) ＋ 國家公園門票 ($200) ＋ 過境卡 ($20) ＋ 機場接駁 ($10+)
-                <div class="text-xs text-slate-500 mt-0.5">6D5N Tour ($1,767) + National Park Fee ($200) + Transit Card ($20) + Bus ($10+)</div>
-              </td>
-              <td class="py-4 px-4 text-right font-bold text-[#C86D51] whitespace-nowrap">$1,997</td>
-            </tr>
-            <tr>
-              <td class="py-4 px-4 font-semibold text-[#0F2C3F]">
-                第三階段：智利與復活節島 (Days 15–27)
-                <div class="text-xs font-normal text-slate-500">Phase 3: Santiago & Easter Island</div>
-              </td>
-              <td class="py-4 px-4">
-                復活節島兩日全日遊＋Tongariki 日出、鳥人村半日遊、瓦爾帕萊索、邁波峽谷、黑島一日團與國家公園門票
-                <div class="text-xs text-slate-500 mt-0.5">Rapa Nui 2-day & sunrise tour, Orongo half-day, Valparaíso, Cajón del Maipo, Isla Negra</div>
-              </td>
-              <td class="py-4 px-4 text-right font-semibold whitespace-nowrap">$750 – $950</td>
-            </tr>
-            <tr>
-              <td class="py-4 px-4 font-semibold text-[#0F2C3F]">
-                跨洲與南美內陸多段機票
-                <div class="text-xs font-normal text-slate-500">International & Regional Flights</div>
-              </td>
-              <td class="py-4 px-4">
-                台北-美國-巴拿馬 / 聖地牙哥-洛杉磯-台北聯程票 ＋ CM714 巴拿馬-基多、加拉巴哥、LATAM 聖地牙哥與復活節島航段
-                <div class="text-xs text-slate-500 mt-0.5">TPE-US-PTY / SCL-LAX-TPE multi-city + PTY-UIO, Galapagos & LATAM flights</div>
-              </td>
-              <td class="py-4 px-4 text-right font-semibold whitespace-nowrap">$3,200 – $4,000</td>
-            </tr>
-            <tr>
-              <td class="py-4 px-4 font-semibold text-[#0F2C3F]">
-                其餘 24 晚住宿與日常餐飲
-                <div class="text-xs font-normal text-slate-500">Hotels (24 Nights) & Daily Meals</div>
-              </td>
-              <td class="py-4 px-4">
-                巴拿馬 (4晚)、基多 (4晚)、聖地牙哥 (9晚)、復活節島 (7晚) 住宿與三餐（已扣除加拉巴哥套裝含之 5 晚）
-                <div class="text-xs text-slate-500 mt-0.5">Hotels in Panama, Quito, Santiago & Easter Island (excl. 5N Galapagos) + meals</div>
-              </td>
-              <td class="py-4 px-4 text-right font-semibold whitespace-nowrap">$2,400 – $3,200</td>
-            </tr>
-          </tbody>
-          <tfoot>
-            <tr class="bg-[#0F2C3F] text-white">
-              <td colspan="2" class="py-4 px-4 font-bold">
-                30 天總預算估計區間｜Total Estimated Budget (Per Person)
-              </td>
-              <td class="py-4 px-4 text-right font-bold text-lg text-amber-300 whitespace-nowrap">
-                ~$8,767 – $10,667 USD
-              </td>
-            </tr>
-          </tfoot>
-        </table>
-      </div>
-    </div>
-
-    <!-- 每日行程總表 Daily Itinerary -->
-    <div class="space-y-6">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div>
-          <span class="text-xs font-bold tracking-wider uppercase text-[#C86D51]">DAY-BY-DAY ITINERARY</span>
-          <h3 class="text-2xl font-bold text-[#0F2C3F] mt-1" style="font-family: 'Noto Serif TC', serif;">
-            30 天極致慢遊每日行程總表｜Bilingual Daily Schedule
-          </h3>
-        </div>
-        <!-- 階段篩選按鈕 -->
-        <div id="utp-tabs" class="flex flex-wrap gap-2"></div>
-      </div>
-
-      <!-- 行程卡片列表 -->
-      <div id="utp-cards" class="space-y-6"></div>
-    </div>
-
-  </div>
-</section>
-
 <script>
 const travelPhases = [
   {
@@ -164,27 +17,141 @@ const travelPhases = [
         day: "Day 3",
         zhTitle: "巴拿馬老城區（Casco Viejo）安頓與免費徒步導覽",
         enTitle: "Casco Viejo Stroll & Guruwalk Colonial Walking Tour",
-        zhDesc: "搭 Uber 進老城區飯店辦理入住，下午在殖民風石板路街區喝杯巴拿馬藝伎咖啡、海濱步道散步，參加 Guruwalk 殖民老城免費徒步導覽。",
-        enDesc: "Take Uber to Casco Viejo hotel. Enjoy Panamanian Geisha coffee on cobblestone streets, stroll the waterfront, and join the Guruwalk Colonial Tour.",
-        url: "https://www.guruwalk.com/walks/64048-casco-experience-colonial-tour",
-        urlText: "Guruwalk: Casco Experience Colonial Tour ↗"
+        zhDesc: "搭 Uber 進老城區飯店入住，下午在石板路街區喝巴拿馬藝伎咖啡，參加 GuruWalk 老城區殖民歷史徒步導覽。",
+        enDesc: "Check into your Casco Viejo hotel, enjoy Panamanian Geisha coffee, and join the GuruWalk Colonial Walking Tour."
       },
       {
         day: "Day 4",
         zhTitle: "巴拿馬運河（Miraflores 船閘）＋ 兩洋運河博物館",
-        enTitle: "Panama Canal (Miraflores Locks) & Museo del Canal",
-        zhDesc: "上午搭 Uber 前往 Miraflores 觀景台看巨型貨輪通過水閘門，並觀賞 IMAX 3D 運河歷史電影（建議先確認船隻動態）；下午回到老城區內的兩洋運河博物館（Museo del Canal）深入了解運河開鑿史。",
-        enDesc: "Morning Uber to Miraflores Locks to watch giant cargo ships transit and watch the IMAX 3D film; afternoon visit to Museo del Canal in Casco Viejo."
-      },
-      {
-        day: "Day 4B (彈性日)",
-        zhTitle: "生物多樣性博物館（Biomuseo）＋ 阿馬多爾堤道（Amador Causeway）",
-        enTitle: "Biomuseo & Amador Causeway Waterfront Walk",
-        zhDesc: "上午參觀建築大師 Frank Gehry 設計的彩色幾何建築 Biomuseo（務必安排在上午前往，館方通常下午 3 點閉館，最後入館 14:00）；下午沿阿馬多爾堤道海濱步道散步，看排隊進運河的船隻與城市天際線。",
-        enDesc: "Morning visit to Frank Gehry's Biomuseo (closes at 3 PM, last entry 2 PM); afternoon walk along Amador Causeway viewing ships queuing for the canal."
+        enTitle: "Panama Canal (Miraflores Locks) & Canal Museum",
+        zhDesc: "上午前往 Miraflores 觀景台看巨型貨輪通過水閘門與 IMAX 3D 電影；下午參觀兩洋運河博物館（Museo del Canal）。",
+        enDesc: "Watch cargo ships transit Miraflores Locks and view the IMAX 3D film; visit the Interoceanic Canal Museum in the afternoon."
       },
       {
         day: "Day 5",
-        zhTitle: "中午班機飛往厄瓜多基多（Copa CM 714）",
-        enTitle: "Midday Flight to Quito, Ecuador (Copa Airlines CM 714)",
-        zhDesc: "搭乘 Copa Airlines CM 714（12:06 起飛 ➔ 14:07 抵達基多），大白天安全進城。第一天動作放慢適應 2,850 公尺高海拔，晚餐喝熱湯早點休息。",
+        zhTitle: "生物多樣性博物館（Biomuseo）➔ 飛往基多（UIO）",
+        enTitle: "Biomuseo & Amador Causeway ➔ Fly to Quito (UIO)",
+        zhDesc: "上午參觀 Frank Gehry 設計的 Biomuseo 與阿馬多爾堤道，中午搭機飛往厄瓜多基多（14:07 抵達）適應高海拔。",
+        enDesc: "Visit Biomuseo and Amador Causeway in the morning, then fly to Quito (arriving 14:07) to acclimatize to 2,850m elevation."
+      }
+    ]
+  },
+  {
+    id: "p2",
+    tabLabel: "Phase 2 · 基多與加拉巴哥 (Day 6–14)",
+    titleZh: "第二階段：基多會合 ＋ 加拉巴哥群島深度跳島（Day 6–14）",
+    titleEn: "Phase 2: Quito & Galápagos Island Hopping (Days 6–14)",
+    items: [
+      {
+        day: "Day 6–7",
+        zhTitle: "基多世界中心紀念碑、纜車與明多雲霧森林賞蜂鳥",
+        enTitle: "Quito Middle of the World, Cable Car & Mindo Cloud Forest",
+        zhDesc: "走訪太陽博物館、赤道紀念碑、麵包山全景與基多纜車；隔日深入明多雲霧森林觀賞蜂鳥與瀑布。",
+        enDesc: "Explore Intiñán Museum, Equatorial Monument, El Panecillo, and TelefériQo; visit Mindo Cloud Forest for hummingbirds."
+      },
+      {
+        day: "Day 8–13",
+        zhTitle: "加拉巴哥群島 6 天 5 夜（高地象龜、3 座無人島遊艇與 Tortuga Bay）",
+        enTitle: "Galápagos 6D5N: Giant Tortoises, 3 Island Yacht Tours & Tortuga Bay",
+        zhDesc: "飛抵巴爾特拉島入住阿約拉港，探訪高地巨龜、連三天搭乘 16 人精品遊艇跳島浮潛，並造訪 Tortuga Bay 白沙灘後返基多。",
+        enDesc: "Fly to Baltra, see Santa Cruz giant tortoises, enjoy 3 days of 16-pax yacht island hopping, visit Tortuga Bay, and return to Quito."
+      },
+      {
+        day: "Day 14",
+        zhTitle: "基多自由緩衝與藝術巡禮日",
+        enTitle: "Quito Free Buffer & Art Exploration Day",
+        zhDesc: "漫步基多現代區（La Floresta）文創街區、參觀瓜亞薩明藝術博物館（Capilla del Hombre），整理行李準備南下智利。",
+        enDesc: "Stroll La Floresta, visit Guayasamín Art Museum (Capilla del Hombre), and pack for Chile."
+      }
+    ]
+  },
+  {
+    id: "p3",
+    tabLabel: "Phase 3 · 聖地牙哥與復活節島 (Day 15–27)",
+    titleZh: "第三階段：智利聖地牙哥 ＋ 復活節島（Day 15–27）",
+    titleEn: "Phase 3: Santiago & Easter Island, Chile (Days 15–27)",
+    items: [
+      {
+        day: "Day 15",
+        zhTitle: "基多（UIO）➔ 智利聖地牙哥（SCL）市區慢遊",
+        enTitle: "Quito (UIO) ➔ Santiago, Chile (SCL) City Stroll",
+        zhDesc: "搭 LATAM 直飛聖地牙哥入住 Providencia 或 Las Condes 區，逛武器廣場、國家美術館並搭纜車上聖母山。",
+        enDesc: "Fly LATAM nonstop to Santiago, visit Plaza de Armas, Fine Arts Museum, and ride the Cerro San Cristóbal funicular."
+      },
+      {
+        day: "Day 16–23",
+        zhTitle: "復活節島 8 天 7 夜深度慢遊（兩日全島精華、Tongariki 日出與小鎮慢活）",
+        enTitle: "Easter Island 8D7N: Full-Island Tours, Tongariki Sunrise & Slow Living",
+        zhDesc: "飛抵 Hanga Roa 看 Tahai 日落，參加兩日全島導覽（15 尊站立摩艾、採石場、鳥人村、七尊面海摩艾）與日出團，並留足時間蓋郵局紀念章與沿海散步後返聖地牙哥。",
+        enDesc: "Fly to IPC, enjoy Tahai sunset, 2-day full-island guided tours, Ahu Tongariki sunrise, post office Moai stamps, and coastal walks before returning to SCL."
+      },
+      {
+        day: "Day 24–27",
+        zhTitle: "瓦爾帕萊索彩繪山城、邁波峽谷高山湖泊與黑島聶魯達故居",
+        enTitle: "Valparaíso, Cajón del Maipo & Isla Negra (Neruda's House)",
+        zhDesc: "分三日參加一日團走訪瓦爾帕萊索百年纜車與塗鴉巷弄、安地斯山蒂芬妮藍耶索水庫、詩人聶魯達海邊故居，最後一日市區採買。",
+        enDesc: "Take day trips to Valparaíso's funiculars, Embalse El Yeso in Cajón del Maipo, and Pablo Neruda's Isla Negra house, plus a free shopping day."
+      }
+    ]
+  },
+  {
+    id: "p4",
+    tabLabel: "Phase 4 · 返程 (Day 28–30)",
+    titleZh: "第四階段：各自平安返程（Day 28–30）",
+    titleEn: "Phase 4: Safe Return Journeys (Days 28–30)",
+    items: [
+      {
+        day: "Day 28–30",
+        zhTitle: "聖地牙哥（SCL）➔ 洛杉磯（LAX）轉機 ➔ 抵達台北（TPE）",
+        enTitle: "Santiago (SCL) ➔ Los Angeles (LAX) Transit ➔ Taipei (TPE)",
+        zhDesc: "搭乘 LATAM 夜班機直飛洛杉磯清關，銜接長榮／華航／星宇直飛台北（飛越國際換日線），順利返抵家門。",
+        enDesc: "Board overnight LATAM flight to LAX, clear customs, and connect nonstop to Taipei across the International Date Line."
+      }
+    ]
+  }
+];
+
+const tabsContainer = document.getElementById("utp-tabs");
+const cardsContainer = document.getElementById("utp-cards");
+let activePhase = "all";
+
+function renderTabs() {
+  const allBtn = `<button onclick="setPhase('all')" class="px-3.5 py-1.5 rounded-full text-xs font-medium transition ${activePhase === 'all' ? 'bg-[#0F2C3F] text-white' : 'bg-white text-slate-600 border border-slate-200 hover:border-[#0F2C3F]'}">全部階段 All Phases</button>`;
+  const phaseBtns = travelPhases.map(p => 
+    `<button onclick="setPhase('${p.id}')" class="px-3.5 py-1.5 rounded-full text-xs font-medium transition ${activePhase === p.id ? 'bg-[#0F2C3F] text-white' : 'bg-white text-slate-600 border border-slate-200 hover:border-[#0F2C3F]'}">${p.tabLabel}</button>`
+  ).join("");
+  tabsContainer.innerHTML = allBtn + phaseBtns;
+}
+
+function renderCards() {
+  const filtered = activePhase === "all" ? travelPhases : travelPhases.filter(p => p.id === activePhase);
+  cardsContainer.innerHTML = filtered.map(phase => `
+    <div class="bg-white rounded-2xl border border-slate-200/90 p-6 md:p-8 shadow-sm">
+      <div class="border-b border-slate-100 pb-4 mb-6">
+        <h4 class="text-xl font-bold text-[#0F2C3F]" style="font-family: 'Noto Serif TC', serif;">${phase.titleZh}</h4>
+        <p class="text-sm text-slate-500 mt-1">${phase.titleEn}</p>
+      </div>
+      <div class="space-y-6">
+        ${phase.items.map(item => `
+          <div class="relative pl-6 border-l-2 border-[#C86D51]/40">
+            <span class="inline-block text-xs font-bold tracking-wider uppercase text-[#C86D51] mb-1">${item.day}</span>
+            <h5 class="text-base md:text-lg font-bold text-[#0F2C3F]">${item.zhTitle}</h5>
+            <p class="text-xs md:text-sm font-medium text-slate-500 mb-2">${item.enTitle}</p>
+            <p class="text-sm text-slate-700 leading-relaxed">${item.zhDesc}</p>
+            <p class="text-xs text-slate-500 leading-relaxed mt-1">${item.enDesc}</p>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `).join("");
+}
+
+window.setPhase = function(id) {
+  activePhase = id;
+  renderTabs();
+  renderCards();
+};
+
+renderTabs();
+renderCards();
+</script>
