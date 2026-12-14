@@ -92,15 +92,18 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
   </section>
 
   <section id="travel" class="box sec">
-    <div class="head"><div><span class="tag">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div><p style="color:var(--sub);">慢節奏獨旅與在地文化觀察。</p></div>
+    <div class="head"><div><span class="tag">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div><p style="color:var(--sub);">慢節奏旅行與在地文化觀察。</p></div>
     <div class="cols">
       {travels.length > 0 ? travels.map((p, i) => (
         <a href={`/posts/${p.id}`} class="card">
-          <div class="tag" style="margin-bottom:6px;">0{i + 1} · {p.data.date}</div>
+          <div class="card-meta">
+            <span class="tag">0{i + 1} · {p.data.date}</span>
+            {p.data.badge && <span class="badge">{p.data.badge}</span>}
+          </div>
           <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
           <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
         </a>
-      )) : <div class="t-item"><h3 class="serif">第一篇遊記準備中</h3><p style="color:var(--sub); font-size:0.92rem;">新增遊記後自動顯示。</p></div>}
+      )) : <div class="card"><h3 class="serif">第一篇遊記準備中</h3><p style="color:var(--sub); font-size:0.92rem;">新增遊記後自動顯示。</p></div>}
     </div>
   </section>
 
