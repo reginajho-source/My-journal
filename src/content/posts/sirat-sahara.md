@@ -7,6 +7,11 @@ youtube: "GgVefL0dpkY"
 summary: "鋭舞、流浪與地雷——當白人踏入撒哈拉沙漠，他們只關心狂歡與享樂，西撒哈拉人五十年來的殖民血淚與地雷日常，在鏡頭裡成了漠不關心的背景。"
 ---
 
+<div style="margin: 24px 0 36px;">
+  <iframe width="100%" height="400" src="https://youtube.com/embed/GgVefL0dpkY" frameborder="0" allowfullscreen></iframe>
+</div>
+
+
 
 **鋭舞、流浪與地雷：《穿越地獄之門》（Sirat）**
 
