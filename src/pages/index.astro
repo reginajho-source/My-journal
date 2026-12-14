@@ -95,7 +95,7 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
     <div class="head"><div><span class="tag">02 / TRAVEL LOG</span><h2 class="serif">世界旅遊日誌</h2></div><p style="color:var(--sub);">慢節奏獨旅與在地文化觀察。</p></div>
     <div class="cols">
       {travels.length > 0 ? travels.map((p, i) => (
-        <a href={`/posts/${p.id}`} class="t-item">
+        <a href={`/posts/${p.id}`} class="card">
           <div class="tag" style="margin-bottom:6px;">0{i + 1} · {p.data.date}</div>
           <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
           <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
