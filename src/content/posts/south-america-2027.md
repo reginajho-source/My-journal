@@ -1,130 +1,181 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Regina's Travel · Free Style, Slow Travel</title>
-  <style>
-    :root { --bg: #F9F8F6; --ink: #1C1C1A; --muted: #666560; --green: #2B4C3F; --line: #E5E2DC; --card: #FFFFFF; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { background: var(--bg); color: var(--ink); font-family: -apple-system, "Noto Sans TC", sans-serif; line-height: 1.75; }
-    .serif { font-family: "Noto Serif TC", Georgia, serif; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
-    header { display: flex; justify-content: space-between; align-items: center; padding: 24px 28px; max-width: 1120px; margin: 0 auto; border-bottom: 1px solid var(--line); }
-    .brand-tag { font-size: 0.78rem; letter-spacing: 0.14em; color: var(--green); font-weight: 600; text-transform: uppercase; }
-    .regina-logo { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border: 1.5px solid var(--green); color: var(--green); text-decoration: none; border-radius: 999px; transition: all 0.2s; }
-    .regina-logo:hover { background: var(--green); color: #FFF; }
-    .logo-monogram { width: 26px; height: 26px; border-radius: 50%; background: var(--green); color: #FFF; font-family: Georgia, serif; font-size: 0.75rem; display: flex; align-items: center; justify-content: center; font-weight: 700; }
-    .regina-logo:hover .logo-monogram { background: #FFF; color: var(--green); }
-    .hero { padding: 64px 0 48px; }
-    .hero h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 12px 0 16px; line-height: 1.25; }
-    .hero p { color: var(--muted); max-width: 640px; font-size: 1.05rem; }
-    .pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-    .pill { background: #EFECE6; padding: 6px 14px; font-size: 0.84rem; color: var(--ink); }
-    .sec { padding: 48px 0; border-top: 1px solid var(--line); }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 24px; }
-    .card { background: var(--card); border: 1px solid var(--line); padding: 28px; }
-    .card h3 { margin-bottom: 8px; font-size: 1.2rem; }
-    .card p { color: var(--muted); font-size: 0.94rem; }
-    .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
-    .tab-btn { background: var(--card); border: 1px solid var(--line); padding: 8px 16px; cursor: pointer; font-size: 0.9rem; }
-    .tab-btn.active { background: var(--green); color: #FFF; border-color: var(--green); }
-    .day-item { background: var(--card); border: 1px solid var(--line); padding: 20px 24px; margin-bottom: 14px; }
-    .day-item strong { color: var(--green); display: block; font-size: 0.85rem; letter-spacing: 0.06em; }
-    .budget-box { background: var(--green); color: #FFF; padding: 36px; margin-top: 24px; }
-    .budget-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 20px; }
-    .b-card { background: rgba(255,255,255,0.1); padding: 20px; }
-    footer { border-top: 1px solid var(--line); padding: 32px 0 56px; color: var(--muted); font-size: 0.88rem; display: flex; justify-content: space-between; }
-    @media (max-width: 760px) { .grid-2, .budget-grid, header, footer { grid-template-columns: 1fr; flex-direction: column; align-items: flex-start; gap: 16px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>這就是我的團｜2027 巴拿馬、基多、加拉巴哥與智利 30 日極致慢遊</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{deepsea:'#0F2C3F',sand:'#FAF8F5',terracotta:'#C86D51',terracottaDark:'#A8563D'},fontFamily:{serif:['"Noto Serif TC"','serif'],sans:['"Noto Sans TC"','sans-serif']}}}}
+</script>
+<style>
+body{background:#FAF8F5;color:#1E293B;font-family:'Noto Sans TC',sans-serif}
+.hero-bg{background-image:linear-gradient(to bottom,rgba(15,44,63,.65),rgba(15,44,63,.92)),url('https://postimg.cc');background-size:cover;background-position:center}
+</style>
 </head>
-<body>
-  <header>
-    <div>
-      <div class="brand-tag">Regina's Travel · Free Style, Slow Travel</div>
-      <div class="serif" style="font-weight:700; font-size:1.1rem;">影像與世界的足跡 · 私人遠行企劃</div>
+<body class="antialiased">
+
+<!-- Hero Header -->
+<header class="hero-bg text-white py-16 px-6 md:px-12">
+  <div class="max-w-5xl mx-auto">
+    <div class="inline-block px-3 py-1 mb-4 text-xs tracking-widest uppercase bg-terracotta text-white rounded-full">
+      UPCOMING TRAVEL PLAN · NOV 10, 2027
     </div>
-    <a href="#contact" class="regina-logo">
-      <span class="logo-monogram">RH</span>
-      <span style="font-size:0.85rem; font-weight:600; letter-spacing:0.06em;">REGINA HO</span>
-    </a>
-  </header>
+    <h1 class="font-serif text-3xl md:text-5xl font-bold leading-tight mb-3">
+      巴拿馬、基多、加拉巴哥與智利 30 日極致慢遊
+    </h1>
+    <p class="text-lg md:text-xl text-slate-200 font-light mb-6">
+      30-Day Slow Travel: Panama, Quito, Galapagos Islands & Chile (Santiago & Easter Island)
+    </p>
+    <div class="flex flex-wrap gap-4 text-sm text-slate-300 border-t border-white/20 pt-6">
+      <span>📅 出發日期 Departure: 2027.11.10 (30 Days)</span>
+      <span>📍 路線 Route: TPE ➔ PTY ➔ UIO ➔ GPS ➔ SCL ➔ IPC</span>
+    </div>
+  </div>
+</header>
 
-  <main class="wrap">
-    <section class="hero">
-      <span class="brand-tag">NOVEMBER 2027 · SLOW JOURNEY</span>
-      <h1 class="serif">向南，走進太平洋深處：<br />巴拿馬、加拉巴哥與復活節島慢遊</h1>
-      <p>少一點趕路，多一點凝視。從巴拿馬運河老城出發，飛往赤道山城基多與加拉巴哥群島跳島，再南下智利探索聖地牙哥與復活節島。</p>
-      <div class="pills">
-        <span class="pill">2027 年 11 月上旬出發</span>
-        <span class="pill">約 27–29 天彈性節奏</span>
-        <span class="pill">16 人精品遊艇跳島</span>
-        <span class="pill">零長途健行 · 定點連住</span>
+<main class="max-w-5xl mx-auto px-6 md:px-12 py-12 space-y-14">
+
+  <!-- 預算估計表 Budget Estimation -->
+  <section id="budget-section" class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-6 md:p-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 border-b border-slate-100 pb-4">
+      <div>
+        <span class="text-xs font-bold tracking-wider text-terracotta uppercase">ESTIMATED BUDGET</span>
+        <h2 class="font-serif text-2xl font-bold text-deepsea mt-1">30 天行程預算估計表｜Estimated Trip Budget (USD)</h2>
       </div>
-    </section>
+      <p class="text-xs text-slate-500 mt-2 md:mt-0">* 金額以美金計價，實際依機票與住宿預訂浮動</p>
+    </div>
 
-    <section class="sec">
-      <span class="brand-tag">HIGHLIGHTS</span>
-      <h2 class="serif" style="margin-top:6px;">四大旅程亮點</h2>
-      <div class="grid-2">
-        <div class="card"><h3 class="serif">巴拿馬運河與老城慢活</h3><p>漫步世界遺產 Casco Viejo 殖民石板路、觀賞巨輪過船閘，走訪兩洋運河與生物多樣性博物館。</p></div>
-        <div class="card"><h3 class="serif">加拉巴哥生態方舟</h3><p>連住阿約拉港同一間飯店，搭乘 16 人精品遊艇造訪三座無人島，與海獅、藍腳鰹鳥及野生象龜近距離相遇。</p></div>
-        <div class="card"><h3 class="serif">復活節島千年謎團</h3><p>預留 4–5 天彈性慢遊，涵蓋全島摩艾採石場、鳥人村與 Ahu Tongariki 15 尊石像日出奇景。</p></div>
-        <div class="card"><h3 class="serif">智利雙城文化散步</h3><p>走訪聖地牙哥前哥倫布藝術博物館、瓦爾帕萊索彩繪山城百年纜車與安第斯高山湖泊。</p></div>
-      </div>
-    </section>
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse text-sm">
+        <thead>
+          <tr class="border-b-2 border-deepsea/10 text-deepsea bg-sand">
+            <th class="py-3 px-4 font-bold">項目 / Category</th>
+            <th class="py-3 px-4 font-bold">細項說明 / Details</th>
+            <th class="py-3 px-4 font-bold text-right">預估費用 / Est. Cost</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100">
+          <tr>
+            <td class="py-3.5 px-4 font-medium text-deepsea">1. 巴拿馬段 (Days 1–5)<br><span class="text-xs text-slate-500">Panama City & Canal</span></td>
+            <td class="py-3.5 px-4">運河 Miraflores 門票、Biomuseo、Uber 市區交通與餐飲 (4 晚住宿另計)<br><span class="text-xs text-slate-500">Canal tickets, Biomuseo, Uber & meals (excl. 4N hotel)</span></td>
+            <td class="py-3.5 px-4 text-right font-semibold">$200 – $300</td>
+          </tr>
+          <tr>
+            <td class="py-3.5 px-4 font-medium text-deepsea">2. 基多當地導覽 (Days 6–7)<br><span class="text-xs text-slate-500">Quito Day Tours</span></td>
+            <td class="py-3.5 px-4">世界中心＋纜車一日遊 ($95) ＋ 明多雲霧森林賞蜂鳥 ($125)<br><span class="text-xs text-slate-500">Middle of the World & Cable Car ($95) + Mindo Cloud Forest ($125)</span></td>
+            <td class="py-3.5 px-4 text-right font-semibold">$220</td>
+          </tr>
+          <tr class="bg-terracotta/5">
+            <td class="py-3.5 px-4 font-medium text-deepsea">3. 加拉巴哥 6 天 5 夜 (Days 8–13)<br><span class="text-xs text-slate-500">Galapagos 6D5N Package</span></td>
+            <td class="py-3.5 px-4">套裝行程 ($1,767) ＋ 國家公園門票 ($200) ＋ 過境卡 ($20) ＋ 接駁 ($10)<br><span class="text-xs text-slate-500">Nature Galapagos tour ($1,767) + Park Fee ($200) + TCT ($20) + Bus ($10)</span></td>
+            <td class="py-3.5 px-4 text-right font-bold text-terracotta">$1,997</td>
+          </tr>
+          <tr>
+            <td class="py-3.5 px-4 font-medium text-deepsea">4. 智利與復活節島 (Days 15–27)<br><span class="text-xs text-slate-500">Santiago & Easter Island</span></td>
+            <td class="py-3.5 px-4">復活節島兩日全日遊＋半日遊、瓦爾帕萊索/邁波峽谷/黑島一日團與國家公園門票<br><span class="text-xs text-slate-500">Rapa Nui 2-day & half-day tours, Valparaíso, Cajón del Maipo, Isla Negra tours</span></td>
+            <td class="py-3.5 px-4 text-right font-semibold">$750 – $950</td>
+          </tr>
+          <tr>
+            <td class="py-3.5 px-4 font-medium text-deepsea">5. 跨洲與南美內陸機票<br><span class="text-xs text-slate-500">International & Regional Flights</span></td>
+            <td class="py-3.5 px-4">台北-巴拿馬-洛杉磯-台北 聯程票 ＋ 巴拿馬-基多-加拉巴哥-聖地牙哥-復活節島航段<br><span class="text-xs text-slate-500">TPE-PTY-LAX-TPE multi-city + PTY-UIO-GPS-SCL-IPC flights</span></td>
+            <td class="py-3.5 px-4 text-right font-semibold">$3,200 – $4,000</td>
+          </tr>
+          <tr>
+            <td class="py-3.5 px-4 font-medium text-deepsea">6. 其餘住宿與日常餐飲<br><span class="text-xs text-slate-500">Hotels & Daily Meals (24 Nights)</span></td>
+            <td class="py-3.5 px-4">巴拿馬、基多、聖地牙哥與復活節島住宿（扣除加拉巴哥已含之 5 晚）與每日三餐<br><span class="text-xs text-slate-500">Accommodations outside Galapagos package (24 nights) & daily dining</span></td>
+            <td class="py-3.5 px-4 text-right font-semibold">$2,400 – $3,200</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr class="border-t-2 border-deepsea bg-deepsea text-white">
+            <td colspan="2" class="py-4 px-4 font-bold">預估 30 天總花費區間｜Total Estimated Budget (Per Person)</td>
+            <td class="py-4 px-4 text-right font-bold text-lg text-amber-300">~$8,767 – $10,667 USD</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
 
-    <section class="sec" id="itinerary">
-      <span class="brand-tag">ITINERARY</span>
-      <h2 class="serif" style="margin-top:6px;">三階段彈性路線總覽</h2>
-      <div class="tabs">
-        <button class="tab-btn active" onclick="filterDays('all', this)">全部階段</button>
-        <button class="tab-btn" onclick="filterDays('p1', this)">Part 1｜巴拿馬 (Days 1–5)</button>
-        <button class="tab-btn" onclick="filterDays('p2', this)">Part 2｜基多與加拉巴哥 (Days 6–14)</button>
-        <button class="tab-btn" onclick="filterDays('p3', this)">Part 3｜智利與復活節島 (Days 15–28)</button>
-      </div>
-      <div class="day-item" data-part="p1"><strong>DAYS 1–5｜PANAMA CITY（4 晚）</strong><h3 class="serif">巴拿馬老城徒步、運河船閘與生物多樣性博物館</h3><p>經洛杉磯轉機抵達巴拿馬城；參觀 Miraflores 船閘、兩洋運河博物館與 Biomuseo，第 5 天中午搭乘 Copa 航空大白天抵達基多。</p></div>
-      <div class="day-item" data-part="p2"><strong>DAYS 6–7｜QUITO &amp; MINDO（2 晚）</strong><h3 class="serif">赤道紀念碑、基多高空纜車與明多雲霧森林</h3><p>上午晴朗時搭纜車俯瞰安第斯雪山、下午走訪赤道太陽博物館；隔日前往低海拔明多森林賞蜂鳥與瀑布。</p></div>
-      <div class="day-item" data-part="p2"><strong>DAYS 8–14｜GALAPAGOS ISLANDS（6 天 5 夜套裝＋緩衝日）</strong><h3 class="serif">聖克魯斯島象龜保護區、三座無人島遊艇與 Tortuga Bay</h3><p>參加 Nature Galapagos 16 人小團（連住 5 晚免搬行李），出海浮潛與觀鳥，第 13 天飛回本土休息準備南下智利。</p></div>
-      <div class="day-item" data-part="p3"><strong>DAYS 15–21｜SANTIAGO &amp; EASTER ISLAND（復活節島 4–5 天彈性）</strong><h3 class="serif">聖地牙哥博物館巡禮與復活節島摩艾日出</h3><p>大件行李寄放聖地牙哥飯店，輕裝飛往復活節島完成兩日全島深度導覽與日出體驗（保留 4 或 5 天彈性空間）。</p></div>
-      <div class="day-item" data-part="p3"><strong>DAYS 22–28｜VALPARAÍSO &amp; RETURN</strong><h3 class="serif">瓦爾帕萊索彩繪山城、邁波峽谷一日遊與平安返程</h3><p>漫步海港山城與聶魯達海邊故居，採買伴手禮後經洛杉磯返回台北。</p></div>
-    </section>
+  <!-- 每日行程總表 Daily Itinerary -->
+  <section id="itinerary-section" class="space-y-8">
+    <div>
+      <span class="text-xs font-bold tracking-wider text-terracotta uppercase">DAY-BY-DAY ITINERARY</span>
+      <h2 class="font-serif text-2xl md:text-3xl font-bold text-deepsea mt-1">30 天極致慢遊每日行程總表｜30-Day Slow Travel Itinerary</h2>
+    </div>
 
-    <section class="sec">
-      <span class="brand-tag">BUDGET &amp; NOTES</span>
-      <h2 class="serif" style="margin-top:6px;">透明預算評估（單人獨旅 vs 雙人同行）</h2>
-      <div class="budget-box">
-        <p style="opacity:0.9;">以下為約 28 天全程預估（含跨國與南美 3 段機票、加拉巴哥 6 日套裝、住宿餐飲與門票）：</p>
-        <div class="budget-grid">
-          <div class="b-card">
-            <div style="font-size:0.82rem; opacity:0.8;">SOLO TRAVELER</div>
-            <h3 class="serif" style="font-size:1.5rem; margin:6px 0;">約 NT$ 265,000 – 315,000</h3>
-            <p style="font-size:0.88rem; opacity:0.9;">加拉巴哥單人套裝 $1,944 USD ＋ 全程單人房住宿評估。</p>
-          </div>
-          <div class="b-card">
-            <div style="font-size:0.82rem; opacity:0.8;">2 TRAVELERS SHARING</div>
-            <h3 class="serif" style="font-size:1.5rem; margin:6px 0;">約 NT$ 225,000 – 270,000／人</h3>
-            <p style="font-size:0.88rem; opacity:0.9;">加拉巴哥雙人套裝 $1,767 USD／人 ＋ 雙人房分攤評估。</p>
-          </div>
-        </div>
-        <p style="font-size:0.85rem; margin-top:18px; opacity:0.85;">※ 提醒：加拉巴哥國家公園門票（$200 USD）與過境卡（$20 USD）須備妥全新美金現鈔；復活節島公園門票為 $80 USD。</p>
-      </div>
-    </section>
+    <!-- Phase Tabs -->
+    <div id="phase-tabs" class="flex flex-wrap gap-2"></div>
 
-    <footer id="contact">
-      <div><strong class="serif" style="color:var(--ink);">Regina's Travel · Free Style, Slow Travel</strong> — 私人遠行檔案庫</div>
-      <div>聯絡諮詢：<strong>Regina Ho</strong>（可透過主站社群與留言聯繫）</div>
-    </footer>
-  </main>
+    <!-- Itinerary Cards Container -->
+    <div id="itinerary-list" class="space-y-4"></div>
+  </section>
 
-  <script>
-    function filterDays(part, btn) {
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('.day-item').forEach(item => {
-        item.style.display = (part === 'all' || item.dataset.part === part) ? 'block' : 'none';
-      });
-    }
-  </script>
-</body>
-</html>
+</main>
+
+<footer class="bg-deepsea text-slate-300 py-10 px-6 text-center text-sm">
+  <p class="font-serif text-white text-base mb-1">影像與世界的足跡｜Reviews & Travel Journal</p>
+  <p class="text-xs text-slate-400">2027 South America 30-Day Expedition Plan · Panama · Ecuador · Chile</p>
+</footer>
+
+<script>
+const itineraryData = [
+  {
+    phaseId: "phase1",
+    phaseZh: "第一階段：巴拿馬水陸運河與老城慢活 (Day 1–5)",
+    phaseEn: "Phase 1: Panama Canal & Casco Viejo Slow Living (Days 1–5)",
+    days: [
+      {
+        day: "Day 1–2",
+        titleZh: "台北（TPE）➔ 舊金山/洛杉磯 ➔ 巴拿馬城（PTY）",
+        titleEn: "Taipei (TPE) ➔ SFO/LAX ➔ Panama City (PTY)",
+        descZh: "搭乘跨洲多城市聯程票（經美國轉機 1 次）抵達巴拿馬城，入住飯店充分休息、調整時差。",
+        descEn: "Fly transpacific multi-city route via US transit to Panama City. Check into hotel, rest, and recover from jet lag."
+      },
+      {
+        day: "Day 3",
+        titleZh: "巴拿馬老城區（Casco Viejo）安頓與徒步導覽",
+        titleEn: "Casco Viejo Stroll & Free Walking Tour",
+        descZh: "搭 Uber 進老城區飯店入住，下午品嚐巴拿馬藝伎咖啡、海濱步道散步，參加 Guruwalk 殖民老城免費徒步導覽。",
+        descEn: "Take Uber to Casco Viejo hotel. Enjoy Panamanian Geisha coffee, stroll the waterfront, and join the Guruwalk Colonial Tour.",
+        link: "https://guruwalk.com",
+        linkText: "Guruwalk: Casco Experience Colonial Tour ↗"
+      },
+      {
+        day: "Day 4",
+        titleZh: "巴拿馬運河（Miraflores 船閘）＋ 兩洋運河博物館",
+        titleEn: "Panama Canal (Miraflores Locks) & Canal Museum",
+        descZh: "上午前往 Miraflores 觀景台看巨型貨輪通過水閘門並觀賞 IMAX 3D 電影；下午參觀老城區內的兩洋運河博物館（Museo del Canal）。",
+        descEn: "Morning at Miraflores Locks to watch vessels transit and view the IMAX 3D film; afternoon at Museo del Canal in Casco Viejo."
+      },
+      {
+        day: "Day 4B / Alt",
+        titleZh: "生物多樣性博物館（Biomuseo）＋ 阿馬多爾堤道（Amador Causeway）",
+        titleEn: "Biomuseo & Amador Causeway Walk",
+        descZh: "上午參觀建築大師 Frank Gehry 設計的彩色幾何建築 Biomuseo（15:00 閉館）；下午沿阿馬多爾堤道散步看排隊進運河的船隻與城市天際線。",
+        descEn: "Morning visit to Frank Gehry's Biomuseo (closes at 3 PM); afternoon walk along Amador Causeway overlooking ships and the skyline."
+      },
+      {
+        day: "Day 5",
+        titleZh: "中午班機飛往厄瓜多基多（CM 714）",
+        titleEn: "Midday Flight to Quito, Ecuador (Copa CM 714)",
+        descZh: "搭乘 Copa Airlines CM 714（12:06 起飛 ➔ 14:07 抵達基多），大白天安全進城。放慢動作適應 2,850 公尺高海拔，晚餐喝熱湯早點休息。",
+        descEn: "Fly Copa CM 714 (12:06 ➔ 14:07) for a safe daylight arrival in Quito. Take it slow to acclimatize to 2,850m elevation."
+      }
+    ]
+  },
+  {
+    phaseId: "phase2",
+    phaseZh: "第二階段：基多會合 ＋ 加拉巴哥群島深度跳島 (Day 6–14)",
+    phaseEn: "Phase 2: Quito & Galapagos Islands Hopping (Days 6–14)",
+    days: [
+      {
+        day: "Day 6",
+        titleZh: "基多一日遊：世界中心、纜車、舊城區（$95 USD）",
+        titleEn: "Quito Full-Day Tour: Middle of the World, Cable Car & Old Town ($95)",
+        descZh: "參觀太陽博物館（Intiñán）體驗赤道實驗與認識駱馬、世界中心紀念碑、國家誓願大教堂、搭乘基多纜車飛越安地斯山脈、麵包山 360 度全景。",
+        descEn: "Visit Intiñán Solar Museum, Mitad del Mundo Monument, Basílica del Voto Nacional, TelefériQo cable car, and El Panecillo viewpoint.",
