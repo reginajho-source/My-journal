@@ -4,6 +4,7 @@ date: "2025.04"
 category: "travel"
 badge: "亞洲 菲律賓 宿霧"
 summary: "旅伴臨時取消、出發前十天才開始找行程，卻意外發現宿霧與薄荷島當地旅行社的 Joiner Tour（湊團）便宜又充實！九天八夜 七個一日遊 總花費竟然只要台幣 6,261 元。"
+cover: "/images/cebu-1.webp"
 ---
 
 > **本文摘要**
@@ -11,6 +12,40 @@ summary: "旅伴臨時取消、出發前十天才開始找行程，卻意外發�
 > * 如何搜尋當地 Joiner Tour（湊團）
 > * 每天行程總覽與花費明細
 > * 原來獨旅超簡單
+
+![cebu-2](/images/cebu-2.webp)
+
+![cebu-3](/images/cebu-3.webp)
+
+![cebu-4](/images/cebu-4.webp)
+
+![cebu-5](/images/cebu-5.webp)
+
+![cebu-6](/images/cebu-6.webp)
+
+![cebu-7](/images/cebu-7.webp)
+
+![cebu-8](/images/cebu-8.webp)
+
+![cebu-9](/images/cebu-9.webp)
+
+![cebu-10](/images/cebu-10.webp)
+
+![cebu-11](/images/cebu-11.webp)
+
+![cebu-12](/images/cebu-12.webp)
+
+![cebu-13](/images/cebu-13.webp)
+
+![cebu-14](/images/cebu-14.webp)
+
+![cebu-15](/images/cebu-15.webp)
+
+![cebu-16](/images/cebu-16.webp)
+
+![cebu-17](/images/cebu-17.webp)
+
+![cebu-18](/images/cebu-18.webp)
 
 ---
 

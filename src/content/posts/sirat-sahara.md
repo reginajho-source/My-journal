@@ -5,13 +5,12 @@ date: "2026.01"
 badge: "坎城評審團大獎"
 youtube: "GgVefL0dpkY"
 summary: "鋭舞、流浪與地雷——當白人踏入撒哈拉沙漠，他們只關心狂歡與享樂，西撒哈拉人五十年來的殖民血淚與地雷日常，在鏡頭裡成了漠不關心的背景。"
+cover: "/images/sirat-sahara-1.webp"
 ---
 
 <div style="margin: 24px 0 36px;">
   <iframe width="100%" height="400" src="https://youtube.com/embed/GgVefL0dpkY" frameborder="0" allowfullscreen></iframe>
 </div>
-
-
 
 **鋭舞、流浪與地雷：《穿越地獄之門》（Sirat）**
 
@@ -25,6 +24,8 @@ Sirat 是阿拉伯語，意思是橫跨在地獄之上細如髮絲、鋒利如�
 
 <img src="https://i.postimg.cc/pdYD3F69/chuan-yue-de-yu-zhi-men-ju-zhao.webp" alt="《穿越地獄之門》劇照" />
 
+![sirat-sahara-2](/images/sirat-sahara-2.webp)
+
 
 ## 深入撒哈拉
 
@@ -37,6 +38,8 @@ Sirat 是阿拉伯語，意思是橫跨在地獄之上細如髮絲、鋒利如�
 > 「——西班牙狗滾出我們的土地——撒哈拉萬歲，遊擊隊萬歲，巴西里萬歲——不要摩洛哥，不要西班牙，民族自決萬歲。」
 
 早在摩洛哥還被西班牙及法國殖民時，西撒哈拉區就已開始獨立運動，至今超過五十年，當地人反對西班牙的殖民，也反對摩洛哥的佔領。如今摩洛哥政府軍併吞了西撒哈拉約八成的土地，剩下的兩成都是無法居住的沙漠區，目前被游擊隊佔據；摩洛哥政府在此建起沙牆，還埋了一大堆地雷，部分隔離牆甚至延伸到南部的茅利塔尼亞境內。
+
+![sirat-sahara-3](/images/sirat-sahara-3.webp)
 
 ## 默默無名的摩洛哥西撒哈拉獨立運動
 
