@@ -4,7 +4,7 @@ date: "2025.07"
 category: "reviews"
 badge: "影壇觀察"
 summary: "因性醜聞沈寂許久的詹姆斯・法蘭科藉由歐洲電影《拿坡里之戀》復出，戲裡飾演逃避責任、靠謊言維生的美國老兵，戲外則引發觀眾對爭議藝人「第二次機會」的道德拷問。"
-cover: "/images/hey-joe-1.webp"
+image: "/images/hey-joe-1.webp"
 ---
 
 ## I. 非關電影，但很重要

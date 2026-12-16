@@ -5,7 +5,7 @@ date: "2026.01"
 badge: "坎城評審團大獎"
 youtube: "GgVefL0dpkY"
 summary: "鋭舞、流浪與地雷——當白人踏入撒哈拉沙漠，他們只關心狂歡與享樂，西撒哈拉人五十年來的殖民血淚與地雷日常，在鏡頭裡成了漠不關心的背景。"
-cover: "/images/sirat-sahara-1.webp"
+image: "/images/sirat-sahara-1.webp"
 ---
 
 <div style="margin: 24px 0 36px;">
@@ -25,7 +25,6 @@ Sirat 是阿拉伯語，意思是橫跨在地獄之上細如髮絲、鋒利如�
 <img src="https://i.postimg.cc/pdYD3F69/chuan-yue-de-yu-zhi-men-ju-zhao.webp" alt="《穿越地獄之門》劇照" />
 
 ![sirat-sahara-2](/images/sirat-sahara-2.webp)
-
 
 ## 深入撒哈拉
 

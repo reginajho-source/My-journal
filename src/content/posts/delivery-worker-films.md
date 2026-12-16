@@ -4,7 +4,7 @@ date: "2025.12"
 category: "reviews"
 badge: "影視專題"
 summary: "從徐崢的《逆行人生》、重慶苦力紀錄片《最後的棒棒》、張震封帝之作《幸福之路》到肯洛區的《抱歉我們錯過你了》，看電影如何捕捉機械與演算法時代下的勞工困境。"
-cover: "/images/delivery-worker-films-1.webp"
+image: "/images/delivery-worker-films-1.webp"
 ---
 
 ## 《逆行人生》票房不亮眼？
