@@ -98,7 +98,7 @@ image: "/images/egypt-12-days-1.webp"
 
 這兩天在盧克索諸事不順：凌晨四點起床等搭熱氣球，五點收到簡訊因天候取消；西岸飯店經理開價計程車到東岸要 NT$240，結果用 Uber 只要 NT$60；透過 inDrive 叫包車談好 NT$422，結束時司機又想事後加收停車費 NT$180，吵了一架後他還退了我們 NT$60。埃及騙子常只騙點小錢還怕客人真生氣，離開後他甚至傳 WhatsApp 問我到家沒、安全嗎，我直接把他封鎖。
 
-![egypt-12-days-編號17](/images/egypt-12-days-編號17.webp)
+![egypt-12-days-17](/images/egypt-12-days-17.webp)
 
 因為天氣太熱又遇到小詐騙，我們決定提前搭巴士前往紅海度假村（五小時車資僅 NT$223，但冷氣完全不冷，建議還是搭最高級巴士）。
 
@@ -125,9 +125,9 @@ image: "/images/egypt-12-days-1.webp"
 
 錫瓦距離開羅 560 公里、距離利比亞邊境僅 50 公里，當地居民大多是擁有獨立語言與文化的柏柏爾少數族裔，直到 1996 年通車前幾乎過著與世隔絕的自給自足生活。
 
-![egypt-12-days-編號23](/images/egypt-12-days-編號23.webp)
+![egypt-12-days-23](/images/egypt-12-days-23.webp)
 
-![egypt-12-days-編號27](/images/egypt-12-days-編號27.webp)
+![egypt-12-days-27](/images/egypt-12-days-27.webp)
 
 ## ✈️ 第十三天｜5/25：前往摩洛哥
 
