@@ -13,41 +13,41 @@ image: "/images/cebu-1.webp"
 > * 每天行程總覽與花費明細
 > * 原來獨旅超簡單
 
-![cebu-2](/images/cebu-2.webp)
-
-![cebu-3](/images/cebu-3.webp)
-
-![cebu-4](/images/cebu-4.webp)
-
-![cebu-5](/images/cebu-5.webp)
-
-![cebu-6](/images/cebu-6.webp)
-
-![cebu-7](/images/cebu-7.webp)
-
-![cebu-8](/images/cebu-8.webp)
-
-![cebu-9](/images/cebu-9.webp)
-
-![cebu-10](/images/cebu-10.webp)
-
-![cebu-11](/images/cebu-11.webp)
-
-![cebu-12](/images/cebu-12.webp)
-
-![cebu-13](/images/cebu-13.webp)
-
-![cebu-14](/images/cebu-14.webp)
-
-![cebu-15](/images/cebu-15.webp)
-
-![cebu-16](/images/cebu-16.webp)
-
-![cebu-17](/images/cebu-17.webp)
+---
 
 ![cebu-18](/images/cebu-18.webp)
 
----
+![cebu-17](/images/cebu-17.webp)
+
+![cebu-16](/images/cebu-16.webp)
+
+![cebu-15](/images/cebu-15.webp)
+
+![cebu-14](/images/cebu-14.webp)
+
+![cebu-13](/images/cebu-13.webp)
+
+![cebu-12](/images/cebu-12.webp)
+
+![cebu-11](/images/cebu-11.webp)
+
+![cebu-10](/images/cebu-10.webp)
+
+![cebu-9](/images/cebu-9.webp)
+
+![cebu-8](/images/cebu-8.webp)
+
+![cebu-7](/images/cebu-7.webp)
+
+![cebu-6](/images/cebu-6.webp)
+
+![cebu-5](/images/cebu-5.webp)
+
+![cebu-4](/images/cebu-4.webp)
+
+![cebu-3](/images/cebu-3.webp)
+
+![cebu-2](/images/cebu-2.webp)
 
 ## 一、誤打誤撞的獨旅
 

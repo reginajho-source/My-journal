@@ -9,62 +9,6 @@ image: "/images/egypt-12-days-1.webp"
 
 這趟 12 天的埃及自由行，我從開羅出發一路玩到黑白沙漠、盧克索、紅海度假村，最後再到邊境沙漠綠洲錫瓦，平均每天不到三千台幣，而且這還不是最省錢的方式，我沒有住背包客棧，每天都是搭 Uber 出入，中間也有搭埃及國內線航班，整趟旅程依舊三萬有找。
 
-![egypt-12-days-2](/images/egypt-12-days-2.webp)
-
-![egypt-12-days-3](/images/egypt-12-days-3.webp)
-
-![egypt-12-days-4](/images/egypt-12-days-4.webp)
-
-![egypt-12-days-5](/images/egypt-12-days-5.webp)
-
-![egypt-12-days-6](/images/egypt-12-days-6.webp)
-
-![egypt-12-days-7](/images/egypt-12-days-7.webp)
-
-![egypt-12-days-8](/images/egypt-12-days-8.webp)
-
-![egypt-12-days-9](/images/egypt-12-days-9.webp)
-
-![egypt-12-days-10](/images/egypt-12-days-10.webp)
-
-![egypt-12-days-11](/images/egypt-12-days-11.webp)
-
-![egypt-12-days-12](/images/egypt-12-days-12.webp)
-
-![egypt-12-days-13](/images/egypt-12-days-13.webp)
-
-![egypt-12-days-14](/images/egypt-12-days-14.webp)
-
-![egypt-12-days-15](/images/egypt-12-days-15.webp)
-
-![egypt-12-days-16](/images/egypt-12-days-16.webp)
-
-![egypt-12-days-17](/images/egypt-12-days-17.webp)
-
-![egypt-12-days-18](/images/egypt-12-days-18.webp)
-
-![egypt-12-days-19](/images/egypt-12-days-19.webp)
-
-![egypt-12-days-20](/images/egypt-12-days-20.webp)
-
-![egypt-12-days-21](/images/egypt-12-days-21.webp)
-
-![egypt-12-days-22](/images/egypt-12-days-22.webp)
-
-![egypt-12-days-23](/images/egypt-12-days-23.webp)
-
-![egypt-12-days-24](/images/egypt-12-days-24.webp)
-
-![egypt-12-days-25](/images/egypt-12-days-25.webp)
-
-![egypt-12-days-26](/images/egypt-12-days-26.webp)
-
-![egypt-12-days-27](/images/egypt-12-days-27.webp)
-
-![egypt-12-days-28](/images/egypt-12-days-28.webp)
-
-![egypt-12-days-29](/images/egypt-12-days-29.webp)
-
 以下將整理詳細行程、實際花費、交通方式，提供大家參考。
 
 ## 🏜 第一天｜5/13：飛抵開羅，金字塔前的豪華大餐
@@ -131,6 +75,62 @@ image: "/images/egypt-12-days-1.webp"
 一早到開羅機場辦好登機後，點了咖啡和可頌要價 NT$242（應該是整趟第二貴的一餐），接著飛往摩洛哥開啟下一段旅程。
 
 ---
+
+![egypt-12-days-29](/images/egypt-12-days-29.webp)
+
+![egypt-12-days-28](/images/egypt-12-days-28.webp)
+
+![egypt-12-days-27](/images/egypt-12-days-27.webp)
+
+![egypt-12-days-26](/images/egypt-12-days-26.webp)
+
+![egypt-12-days-25](/images/egypt-12-days-25.webp)
+
+![egypt-12-days-24](/images/egypt-12-days-24.webp)
+
+![egypt-12-days-23](/images/egypt-12-days-23.webp)
+
+![egypt-12-days-22](/images/egypt-12-days-22.webp)
+
+![egypt-12-days-21](/images/egypt-12-days-21.webp)
+
+![egypt-12-days-20](/images/egypt-12-days-20.webp)
+
+![egypt-12-days-19](/images/egypt-12-days-19.webp)
+
+![egypt-12-days-18](/images/egypt-12-days-18.webp)
+
+![egypt-12-days-17](/images/egypt-12-days-17.webp)
+
+![egypt-12-days-16](/images/egypt-12-days-16.webp)
+
+![egypt-12-days-15](/images/egypt-12-days-15.webp)
+
+![egypt-12-days-14](/images/egypt-12-days-14.webp)
+
+![egypt-12-days-13](/images/egypt-12-days-13.webp)
+
+![egypt-12-days-12](/images/egypt-12-days-12.webp)
+
+![egypt-12-days-11](/images/egypt-12-days-11.webp)
+
+![egypt-12-days-10](/images/egypt-12-days-10.webp)
+
+![egypt-12-days-9](/images/egypt-12-days-9.webp)
+
+![egypt-12-days-8](/images/egypt-12-days-8.webp)
+
+![egypt-12-days-7](/images/egypt-12-days-7.webp)
+
+![egypt-12-days-6](/images/egypt-12-days-6.webp)
+
+![egypt-12-days-5](/images/egypt-12-days-5.webp)
+
+![egypt-12-days-4](/images/egypt-12-days-4.webp)
+
+![egypt-12-days-3](/images/egypt-12-days-3.webp)
+
+![egypt-12-days-2](/images/egypt-12-days-2.webp)
 
 ## 💰 整體花費總覽（12 天總計 NT$29,821）
 
