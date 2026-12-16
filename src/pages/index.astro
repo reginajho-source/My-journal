@@ -141,11 +141,11 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
     <div class="head"><div><span class="tag">03 / UPCOMING JOURNEYS</span><h2 class="serif">下一站，正在醞釀</h2></div><p style="color:var(--sub);">規劃中的路線草案與行程靈感。</p></div>
     <div class="plan">
       {mainPlan ? (
-        <a href={`/posts/${mainPlan.id}`}><span class="tag">FEATURED ITINERARY</span><h3 class="serif" style="font-size:1.4rem; margin:8px 0;">{mainPlan.data.title}</h3><p style="color:var(--sub);">{mainPlan.data.summary}</p></a>
+        <a href={mainPlan.data.externalUrl || `/posts/${mainPlan.id}`}><span class="tag">FEATURED ITINERARY</span><h3 class="serif" style="font-size:1.4rem; margin:8px 0;">{mainPlan.data.title}</h3><p style="color:var(--sub);">{mainPlan.data.summary}</p></a>
       ) : (
         <div><span class="tag">FEATURED ITINERARY</span><h3 class="serif" style="font-size:1.4rem; margin:8px 0;">巴拿馬、基多、加拉巴哥與智利 30 日極致慢遊</h3><p style="color:var(--sub);">赤道山城、無人島生態遊艇與摩艾日出。</p></div>
       )}
-      {otherPlans.map(p => <a href={`/posts/${p.id}`} style="display:block; margin-top:16px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub);"><strong>{p.data.title}</strong> — {p.data.summary}</a>)}
+      {otherPlans.map(p => <a href={p.data.externalUrl || `/posts/${p.id}`} style="display:block; margin-top:16px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub);"><strong>{p.data.title}</strong> — {p.data.summary}</a>)}
     </div>
   </section>
 
