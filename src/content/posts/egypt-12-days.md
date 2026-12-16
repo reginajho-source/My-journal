@@ -15,11 +15,22 @@ image: "/images/egypt-12-days-1.webp"
 
 * **交通與導覽**：抵達開羅後搭計程車到飯店，中午參加 GuruWalk（免費導覽自由付小費，走路兩三個小時很累，我通常付 15 到 20 美金，約台幣 600 元）。
 * **晚餐**：在金字塔旁的【Rooftop 7000 餐廳】用餐，可和金字塔拍照，NT$590 的烤雞大餐應該是埃及吃過最豪華的一餐。
+
+![egypt-12-days-3](/images/egypt-12-days-3.webp)
+
 * **住宿**：入住 Pyramids Hotel（一晚 NT$570／兩人分攤）。
+
+![egypt-12-days-5](/images/egypt-12-days-5.webp)
+
+![egypt-12-days-4](/images/egypt-12-days-4.webp)
 
 導遊表示，圖坦卡門死時年僅 19 歲，真正讓他成為全球最知名法老王的原因，是陵墓直到 1922 年才被西方人發現且未遭盜墓，裡面的稀世珍品震撼全球——人要成名果然還是靠命運。
 
 這家飯店就在金字塔旁邊，頂樓吃早餐能和金字塔合照，但早餐等非常久。房間寬敞乾淨，飯店前小路風沙極多，不過以一晚五百多元的價格來說，CP 值很高。
+
+![egypt-12-days-7](/images/egypt-12-days-7.webp)
+
+![egypt-12-days-6](/images/egypt-12-days-6.webp)
 
 ## 🏛 第二天｜5/14：三座金字塔一次收集
 
@@ -35,6 +46,14 @@ image: "/images/egypt-12-days-1.webp"
 
 黑白沙漠是我這趟旅程中最棒的體驗！在這裡認識了同樣獨自旅行、正處於職涯轉捩點的韓國女生盧娜與日本女生裕子。那個夜晚沒有水、不能洗澡，上廁所自己找大石頭蹲在後面，四個亞洲女生一起睡在鋪了毯子的沙地上，在無垠星空下徹夜長談。
 
+![egypt-12-days-16](/images/egypt-12-days-16.webp)
+
+![egypt-12-days-15](/images/egypt-12-days-15.webp)
+
+![egypt-12-days-14](/images/egypt-12-days-14.webp)
+
+![egypt-12-days-13](/images/egypt-12-days-13.webp)
+
 我們的埃及車導雖然英語不靈光，卻是整趟遇到最純樸可靠的人——開車、切西瓜、煮飯、燒茶、烤雞、搭帳篷、早上煮咖啡一手包辦，在騙子很多的埃及帶給我們滿滿的安全感。
 
 ## 🛕 第五、六天｜5/17–5/18：盧克索東西岸全攻略
@@ -48,6 +67,10 @@ image: "/images/egypt-12-days-1.webp"
 因為天氣太熱又遇到小詐騙，我們決定提前搭巴士前往紅海度假村（五小時車資僅 NT$223，但冷氣完全不冷，建議還是搭最高級巴士）。
 
 > **實用 App 筆記**：在埃及除了 Uber，還可以用 **inDrive** 讓司機競標車資；天氣太熱不想出門找吃的，外賣 App **Talabat** 非常便宜又好用。
+
+![egypt-12-days-19](/images/egypt-12-days-19.webp)
+
+![egypt-12-days-18](/images/egypt-12-days-18.webp)
 
 ## 🌊 第七～八天｜5/19–5/20：紅海赫爾格達 Chill Day
 
@@ -72,65 +95,11 @@ image: "/images/egypt-12-days-1.webp"
 
 ## ✈️ 第十三天｜5/25：前往摩洛哥
 
+![egypt-12-days-28](/images/egypt-12-days-28.webp)
+
 一早到開羅機場辦好登機後，點了咖啡和可頌要價 NT$242（應該是整趟第二貴的一餐），接著飛往摩洛哥開啟下一段旅程。
 
 ---
-
-![egypt-12-days-29](/images/egypt-12-days-29.webp)
-
-![egypt-12-days-28](/images/egypt-12-days-28.webp)
-
-![egypt-12-days-27](/images/egypt-12-days-27.webp)
-
-![egypt-12-days-26](/images/egypt-12-days-26.webp)
-
-![egypt-12-days-25](/images/egypt-12-days-25.webp)
-
-![egypt-12-days-24](/images/egypt-12-days-24.webp)
-
-![egypt-12-days-23](/images/egypt-12-days-23.webp)
-
-![egypt-12-days-22](/images/egypt-12-days-22.webp)
-
-![egypt-12-days-21](/images/egypt-12-days-21.webp)
-
-![egypt-12-days-20](/images/egypt-12-days-20.webp)
-
-![egypt-12-days-19](/images/egypt-12-days-19.webp)
-
-![egypt-12-days-18](/images/egypt-12-days-18.webp)
-
-![egypt-12-days-17](/images/egypt-12-days-17.webp)
-
-![egypt-12-days-16](/images/egypt-12-days-16.webp)
-
-![egypt-12-days-15](/images/egypt-12-days-15.webp)
-
-![egypt-12-days-14](/images/egypt-12-days-14.webp)
-
-![egypt-12-days-13](/images/egypt-12-days-13.webp)
-
-![egypt-12-days-12](/images/egypt-12-days-12.webp)
-
-![egypt-12-days-11](/images/egypt-12-days-11.webp)
-
-![egypt-12-days-10](/images/egypt-12-days-10.webp)
-
-![egypt-12-days-9](/images/egypt-12-days-9.webp)
-
-![egypt-12-days-8](/images/egypt-12-days-8.webp)
-
-![egypt-12-days-7](/images/egypt-12-days-7.webp)
-
-![egypt-12-days-6](/images/egypt-12-days-6.webp)
-
-![egypt-12-days-5](/images/egypt-12-days-5.webp)
-
-![egypt-12-days-4](/images/egypt-12-days-4.webp)
-
-![egypt-12-days-3](/images/egypt-12-days-3.webp)
-
-![egypt-12-days-2](/images/egypt-12-days-2.webp)
 
 ## 💰 整體花費總覽（12 天總計 NT$29,821）
 
@@ -142,3 +111,35 @@ image: "/images/egypt-12-days-1.webp"
 * **總計**：**NT$29,821**（不含國際機票）
 
 這趟旅程兼顧冒險與休息，從千年神殿、沙漠星空到紅海浮潛與邊境綠洲，雖然部分行程很累，但每一段體驗都無可取代。
+
+![egypt-12-days-29](/images/egypt-12-days-29.webp)
+
+![egypt-12-days-2](/images/egypt-12-days-2.webp)
+
+![egypt-12-days-8](/images/egypt-12-days-8.webp)
+
+![egypt-12-days-9](/images/egypt-12-days-9.webp)
+
+![egypt-12-days-10](/images/egypt-12-days-10.webp)
+
+![egypt-12-days-11](/images/egypt-12-days-11.webp)
+
+![egypt-12-days-12](/images/egypt-12-days-12.webp)
+
+![egypt-12-days-17](/images/egypt-12-days-17.webp)
+
+![egypt-12-days-20](/images/egypt-12-days-20.webp)
+
+![egypt-12-days-21](/images/egypt-12-days-21.webp)
+
+![egypt-12-days-22](/images/egypt-12-days-22.webp)
+
+![egypt-12-days-23](/images/egypt-12-days-23.webp)
+
+![egypt-12-days-24](/images/egypt-12-days-24.webp)
+
+![egypt-12-days-25](/images/egypt-12-days-25.webp)
+
+![egypt-12-days-26](/images/egypt-12-days-26.webp)
+
+![egypt-12-days-27](/images/egypt-12-days-27.webp)

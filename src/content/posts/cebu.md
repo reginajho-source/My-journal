@@ -15,40 +15,6 @@ image: "/images/cebu-1.webp"
 
 ---
 
-![cebu-18](/images/cebu-18.webp)
-
-![cebu-17](/images/cebu-17.webp)
-
-![cebu-16](/images/cebu-16.webp)
-
-![cebu-15](/images/cebu-15.webp)
-
-![cebu-14](/images/cebu-14.webp)
-
-![cebu-13](/images/cebu-13.webp)
-
-![cebu-12](/images/cebu-12.webp)
-
-![cebu-11](/images/cebu-11.webp)
-
-![cebu-10](/images/cebu-10.webp)
-
-![cebu-9](/images/cebu-9.webp)
-
-![cebu-8](/images/cebu-8.webp)
-
-![cebu-7](/images/cebu-7.webp)
-
-![cebu-6](/images/cebu-6.webp)
-
-![cebu-5](/images/cebu-5.webp)
-
-![cebu-4](/images/cebu-4.webp)
-
-![cebu-3](/images/cebu-3.webp)
-
-![cebu-2](/images/cebu-2.webp)
-
 ## 一、誤打誤撞的獨旅
 
 一開始明明就是旅伴提議要去宿霧的，我只是一路配合而已，所以我實在沒有做什麼功課，當時正在忙一個考試。而我的旅伴一開始和大家雷同，是在 FB 的宿霧旅遊社團中發問，接著就有一堆菲律賓導遊聯絡他，每個都講得天花亂墜，開的價錢也是非常膨脹；但當時我們也不懂，旅伴還和導遊們討價還價，浪費很多時間，直到我的旅伴說他不要去……。
@@ -79,19 +45,38 @@ image: "/images/cebu-1.webp"
 ### Day 2｜奧斯陸鯨鯊一日遊（17 小時鐵人行程）
 凌晨兩點集合的團，司機會到飯店門口接你，直到當晚七點被送回旅館，是長達 17 小時的一日遊。行程是早上看完鯨鯊後，下午又去逛奧斯陸的其他景點，包括教堂、海邊等等，整趟行程的車資才台幣千元出頭。
 
+![cebu-10](/images/cebu-10.webp)
+
+![cebu-9](/images/cebu-9.webp)
+
+![cebu-8](/images/cebu-8.webp)
+
+![cebu-7](/images/cebu-7.webp)
+
 午餐和同車夥伴們一起點餐，其他六個人都是菲律賓人，當然由他們推薦和點菜。最後結算這餐烤乳豬大餐——有烤乳豬、青菜、湯、飯和甜品，竟然每個人只要付一百台幣左右。菲律賓人也太會點菜了！
 
 * **宿霧烤乳豬餐廳（價廉物美）：** Mayu Restaurant  
 * **地址：** 3JXR+QRF, Diversion Road, Carcar City, Cebu, 菲律賓（[Google 地圖詳情](https://g.co/kgs/Q3nXk4R)）
 
+![cebu-11](/images/cebu-11.webp)
+
 ### Day 3｜墨寶沙丁魚風暴 ＋ 瀑布
 凌晨三點半集合到墨寶看沙丁魚，拼團搭車是 920 元，午餐 170 元（沒得選，因為在深山裡僅此一家）。因為不敢去溪降從山巔跳瀑布，所以一行五人留在超美瀑布混時間還要多付 288 元，只好自得其樂打混三小時；等到兩名年輕人從溪降回來後，再一起去看沙丁魚群，沙丁魚果然黑壓壓的爆多，非常驚人。這天也是下午五點左右回到飯店、超過 14 小時的旅程，為何宿霧自由行都是鐵人行程？
+
+![cebu-13](/images/cebu-13.webp)
+
+![cebu-12](/images/cebu-12.webp)
 
 ### Day 4｜麥克坦跳島之旅
 四人包小船總共只要 1,438 元，同樣行程 KKday 一個人就要價 1,717 元！不過 KKday 是有包含車子接送到碼頭，而自行訂購的 Joiner Tour 則是要自己想辦法搭車到碼頭，叫 Grab 來回約台幣 250 元到 300 元之間。總之，只需在 FB 上搜尋 `Mactan island hopping joiner tour`，也會出現一堆船家的 Offer。
 
 ### Day 5｜薄荷島巧克力山一日遊
 第五天到第七天的薄荷島之旅更誇張，導遊報的三天價格也頗驚人，實際上巧克力山一整天的行程，當地旅行社湊團價格是一人 288 元。如果加上每個場館的門票：
+
+![cebu-15](/images/cebu-15.webp)
+
+![cebu-14](/images/cebu-14.webp)
+
 * 眼鏡猴園區：170 披索
 * 蟒蛇蝴蝶館：100 披索
 * 古老教堂：100 披索
@@ -108,6 +93,12 @@ image: "/images/cebu-1.webp"
 
 ### Day 7｜薄荷島洞穴探險 ＋ 蜜蜂農場
 薄荷島最後一天就是一直被大家吐槽的洞穴之旅，結果意外發現，蜜蜂農場（Bohol Bee Farm）的海景餐廳景色超美！這雖然也是當地旅行社湊團之旅，不過也許自己湊團包車可能會更便宜——我的問題就是準備的時間都太匆忙，太隨性也是有缺點的。下午搭船返回宿霧。
+
+![cebu-18](/images/cebu-18.webp)
+
+![cebu-17](/images/cebu-17.webp)
+
+![cebu-16](/images/cebu-16.webp)
 
 ### Day 8｜宿霧市區觀光（City Tour）
 最後一個全日行程是宿霧 City Tour，每家旅行社報價不同，但約新台幣六、七百元上下。萬朵玫瑰園非常好拍，網路上大家介紹的莉雅神殿（Temple of Leah）和小花園（Sirao Garden）也都包含其中，行程滿檔，回到市區飯店已經快七點了。
@@ -137,3 +128,13 @@ image: "/images/cebu-1.webp"
 * **其他支出參考：** 機票約 7,000～8,000 元之間；旅館從一晚 500 元到 5,000 元都有，視個人選擇而定，再加上吃飯、逛街等雜支即可算出整趟總預算。
 
 > **小結：** 幸好當初旅伴沒去，我們也沒和社團裡開高價的導遊達成協議，原來在宿霧與薄荷島自助旅行如此簡單又便宜——只要在 Facebook 搜尋 `Joiner Tour`，就能來一場說走就走的自由行！
+
+![cebu-2](/images/cebu-2.webp)
+
+![cebu-3](/images/cebu-3.webp)
+
+![cebu-4](/images/cebu-4.webp)
+
+![cebu-5](/images/cebu-5.webp)
+
+![cebu-6](/images/cebu-6.webp)
