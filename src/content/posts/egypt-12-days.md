@@ -9,6 +9,8 @@ image: "/images/egypt-12-days-1.webp"
 
 這趟 12 天的埃及自由行，我從開羅出發一路玩到黑白沙漠、盧克索、紅海度假村，最後再到邊境沙漠綠洲錫瓦，平均每天不到三千台幣，而且這還不是最省錢的方式，我沒有住背包客棧，每天都是搭 Uber 出入，中間也有搭埃及國內線航班，整趟旅程依舊三萬有找。
 
+![egypt-12-days-2](/images/egypt-12-days-2.webp)
+
 以下將整理詳細行程、實際花費、交通方式，提供大家參考。
 
 ## 🏜 第一天｜5/13：飛抵開羅，金字塔前的豪華大餐
@@ -20,22 +22,32 @@ image: "/images/egypt-12-days-1.webp"
 
 * **住宿**：入住 Pyramids Hotel（一晚 NT$570／兩人分攤）。
 
-![egypt-12-days-5](/images/egypt-12-days-5.webp)
-
 ![egypt-12-days-4](/images/egypt-12-days-4.webp)
 
 導遊表示，圖坦卡門死時年僅 19 歲，真正讓他成為全球最知名法老王的原因，是陵墓直到 1922 年才被西方人發現且未遭盜墓，裡面的稀世珍品震撼全球——人要成名果然還是靠命運。
 
 這家飯店就在金字塔旁邊，頂樓吃早餐能和金字塔合照，但早餐等非常久。房間寬敞乾淨，飯店前小路風沙極多，不過以一晚五百多元的價格來說，CP 值很高。
 
-![egypt-12-days-7](/images/egypt-12-days-7.webp)
-
-![egypt-12-days-6](/images/egypt-12-days-6.webp)
-
 ## 🏛 第二天｜5/14：三座金字塔一次收集
 
 * **行程**：包車遊吉薩金字塔群（胡夫、海夫拉、孟卡拉金字塔，含導遊、午餐與門票，Klook 行程 NT$1500；騎駱駝另付 NT$362）。
 * **住宿**：續住 Pyramids Hotel（NT$570）。
+
+![egypt-12-days-5](/images/egypt-12-days-5.webp)
+
+![egypt-12-days-6](/images/egypt-12-days-6.webp)
+
+![egypt-12-days-7](/images/egypt-12-days-7.webp)
+
+![egypt-12-days-8](/images/egypt-12-days-8.webp)
+
+![egypt-12-days-9](/images/egypt-12-days-9.webp)
+
+![egypt-12-days-10](/images/egypt-12-days-10.webp)
+
+![egypt-12-days-11](/images/egypt-12-days-11.webp)
+
+![egypt-12-days-12](/images/egypt-12-days-12.webp)
 
 兩天的古文化導覽中，最讓我著迷的是埃及「武則天」Hatshepsut。3500 年前身為女性無法直接繼承王位，她嫁給體弱多病的同父異母弟弟（圖特摩斯二世）後掌管朝政；丈夫過世後，又替年幼的庶子（圖特摩斯三世）垂簾聽政多年、擴張勢力並累積大量財富，堪稱真正的治國奇才。
 
@@ -46,15 +58,37 @@ image: "/images/egypt-12-days-1.webp"
 
 黑白沙漠是我這趟旅程中最棒的體驗！在這裡認識了同樣獨自旅行、正處於職涯轉捩點的韓國女生盧娜與日本女生裕子。那個夜晚沒有水、不能洗澡，上廁所自己找大石頭蹲在後面，四個亞洲女生一起睡在鋪了毯子的沙地上，在無垠星空下徹夜長談。
 
-![egypt-12-days-16](/images/egypt-12-days-16.webp)
-
-![egypt-12-days-15](/images/egypt-12-days-15.webp)
-
-![egypt-12-days-14](/images/egypt-12-days-14.webp)
-
 ![egypt-12-days-13](/images/egypt-12-days-13.webp)
 
 我們的埃及車導雖然英語不靈光，卻是整趟遇到最純樸可靠的人——開車、切西瓜、煮飯、燒茶、烤雞、搭帳篷、早上煮咖啡一手包辦，在騙子很多的埃及帶給我們滿滿的安全感。
+
+![egypt-12-days-14](/images/egypt-12-days-14.webp)
+
+![egypt-12-days-15](/images/egypt-12-days-15.webp)
+
+![egypt-12-days-16](/images/egypt-12-days-16.webp)
+
+![egypt-12-days-17](/images/egypt-12-days-17.webp)
+
+![egypt-12-days-18](/images/egypt-12-days-18.webp)
+
+![egypt-12-days-19](/images/egypt-12-days-19.webp)
+
+![egypt-12-days-20](/images/egypt-12-days-20.webp)
+
+![egypt-12-days-21](/images/egypt-12-days-21.webp)
+
+![egypt-12-days-22](/images/egypt-12-days-22.webp)
+
+![egypt-12-days-23](/images/egypt-12-days-23.webp)
+
+![egypt-12-days-24](/images/egypt-12-days-24.webp)
+
+![egypt-12-days-25](/images/egypt-12-days-25.webp)
+
+![egypt-12-days-26](/images/egypt-12-days-26.webp)
+
+![egypt-12-days-27](/images/egypt-12-days-27.webp)
 
 ## 🛕 第五、六天｜5/17–5/18：盧克索東西岸全攻略
 
@@ -67,10 +101,6 @@ image: "/images/egypt-12-days-1.webp"
 因為天氣太熱又遇到小詐騙，我們決定提前搭巴士前往紅海度假村（五小時車資僅 NT$223，但冷氣完全不冷，建議還是搭最高級巴士）。
 
 > **實用 App 筆記**：在埃及除了 Uber，還可以用 **inDrive** 讓司機競標車資；天氣太熱不想出門找吃的，外賣 App **Talabat** 非常便宜又好用。
-
-![egypt-12-days-19](/images/egypt-12-days-19.webp)
-
-![egypt-12-days-18](/images/egypt-12-days-18.webp)
 
 ## 🌊 第七～八天｜5/19–5/20：紅海赫爾格達 Chill Day
 
@@ -113,33 +143,3 @@ image: "/images/egypt-12-days-1.webp"
 這趟旅程兼顧冒險與休息，從千年神殿、沙漠星空到紅海浮潛與邊境綠洲，雖然部分行程很累，但每一段體驗都無可取代。
 
 ![egypt-12-days-29](/images/egypt-12-days-29.webp)
-
-![egypt-12-days-2](/images/egypt-12-days-2.webp)
-
-![egypt-12-days-8](/images/egypt-12-days-8.webp)
-
-![egypt-12-days-9](/images/egypt-12-days-9.webp)
-
-![egypt-12-days-10](/images/egypt-12-days-10.webp)
-
-![egypt-12-days-11](/images/egypt-12-days-11.webp)
-
-![egypt-12-days-12](/images/egypt-12-days-12.webp)
-
-![egypt-12-days-17](/images/egypt-12-days-17.webp)
-
-![egypt-12-days-20](/images/egypt-12-days-20.webp)
-
-![egypt-12-days-21](/images/egypt-12-days-21.webp)
-
-![egypt-12-days-22](/images/egypt-12-days-22.webp)
-
-![egypt-12-days-23](/images/egypt-12-days-23.webp)
-
-![egypt-12-days-24](/images/egypt-12-days-24.webp)
-
-![egypt-12-days-25](/images/egypt-12-days-25.webp)
-
-![egypt-12-days-26](/images/egypt-12-days-26.webp)
-
-![egypt-12-days-27](/images/egypt-12-days-27.webp)
