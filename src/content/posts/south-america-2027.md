@@ -7,6 +7,10 @@ featured: true
 summary: "向南，走進太平洋深處：從巴拿馬運河老城、赤道山城基多、加拉巴哥無人島生態遊艇，到復活節島摩艾日出與智利海岸線的 30 天中英雙語完整規劃。"
 ---
 
+> **🌍 互動式完整行程網頁版 / Interactive Itinerary Pages：**
+> - 🇹🇼 **[閱讀繁體中文版完整行程網頁（世界盡頭的雙島奇蹟）](/south-america-zh.html)**
+> - 🇦🇺 **[View English Version (Two Islands at the End of the World)](/south-america-en.html)**
+
 這是一趟不趕路的深度慢遊計畫。前半段先在巴拿馬適應時差並探索運河與殖民老城；接著飛往厄瓜多基多會合，展開加拉巴哥群島六天五夜的無人島遊艇與海島生態之旅；最後南下智利聖地牙哥與復活節島，在太平洋盡頭迎接摩艾石像日出，並走訪瓦爾帕萊索彩色山城與詩人聶魯達故居。
 
 *This is a 30-day, unhurried deep-dive itinerary. The journey begins in Panama to acclimatize and explore the canal and colonial old town; continues to Quito, Ecuador, for a 6-day/5-night Galápagos yacht and wildlife expedition; and concludes in Santiago and Easter Island, Chile, featuring Moai sunrises, Valparaíso’s colorful hills, and Pablo Neruda’s coastal home.*
