@@ -66,7 +66,7 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
 <body>
   <header>
     <a href="/"><strong class="serif" style="font-size:1.15rem;">影像與世界的足跡</strong><div class="tag" style="font-size:0.65rem;">REVIEWS &amp; TRAVEL JOURNAL</div></a>
-    <nav><a href="#reviews">光影評論</a><a href="#travel">旅遊日誌</a><a href="#upcoming">未來旅行</a><a href="#english">English</a><a href="#about">關於這裡</a></nav>
+    <nav><a href="#reviews">光影評論</a><a href="#travel">旅遊日誌</a><a href="#travel-plan">旅行地圖</a><a href="#english">English</a><a href="#about">關於這裡</a></nav>
   </header>
 
   <section class="hero">
@@ -81,7 +81,7 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
         <span class="tag" style="color:#DCDAD3;">NEXT JOURNEY · SOUTH AMERICA</span>
         <h2 class="serif">向南，走進太平洋深處</h2>
         <p style="margin-bottom:16px; opacity:0.9;">巴拿馬、加拉巴哥與復活節島：從運河老城，到海島生態與摩艾日出。</p>
-        <a href="#upcoming" style="border-bottom:1px solid #FFF; padding-bottom:2px;">看看旅行計畫 →</a>
+        <a href="#travel-plan" style="border-bottom:1px solid #FFF; padding-bottom:2px;">看看旅行地圖 →</a>
       </div>
     </div>
   </div>
@@ -137,25 +137,42 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
   </section>
 
 
-  <section id="upcoming" class="box sec">
-  <div class="head">
-    <div>
-      <span class="tag">03 / UPCOMING JOURNEYS</span>
-      <h2 class="serif">下一站，正在醞釀</h2>
+  <section id="travel-plan" class="box sec">
+    <div class="head">
+      <div>
+        <span class="tag">03 / TRAVEL PLAN</span>
+        <h2 class="serif">我的旅行地圖</h2>
+      </div>
+      <p style="color:var(--sub);">收錄正在醞釀中的遠行藍圖，以及親自走過的深度路線規劃（免費供同好參考）。</p>
     </div>
-    <p style="color:var(--sub);">2027 智利復活節島、厄瓜多加拉巴哥與巴拿馬慢遊計畫（中英文雙版本互動網頁）。</p>
-  </div>
-  <a href="/south-america-zh.html" target="_blank" style="display:block; padding:16px 0;">
-    <span class="tag">繁體中文版 · INTERACTIVE PAGE</span>
-    <h3 class="serif" style="font-size:1.4rem; margin:8px 0;">2027 南美與巴拿馬慢遊｜世界盡頭的雙島奇蹟 ↗</h3>
-    <p style="color:var(--sub);">點擊開啟繁體中文版完整互動式行程網頁（含路線地圖、分段同行總覽與住宿交通細節）。</p>
-  </a>
-  <a href="/south-america-en.html" target="_blank" style="display:block; margin-top:16px; padding-top:20px; border-top:1px solid var(--line); color:var(--sub);">
-    <span class="tag">ENGLISH VERSION · INTERACTIVE PAGE</span>
-    <h3 class="serif" style="font-size:1.25rem; margin:8px 0; color:var(--text);">2027 South America &amp; Panama｜Two Islands at the End of the World ↗</h3>
-    <p style="color:var(--sub);">Click to open the English interactive itinerary page (with route map, flexible join-in segments &amp; budget overview).</p>
-  </a>
-</section>
+
+    <a href="/south-america-zh.html" target="_blank" style="display:block; padding:16px 0;">
+      <span class="tag">UPCOMING 2027 · 繁體中文版</span>
+      <h3 class="serif" style="font-size:1.4rem; margin:8px 0;">2027 南美與巴拿馬慢遊｜世界盡頭的雙島奇蹟 ↗</h3>
+      <p style="color:var(--sub);">點擊開啟繁體中文版互動式行程網頁（含路線地圖、每日慢遊節奏與預算明細）。</p>
+    </a>
+
+    <a href="/south-america-en.html" target="_blank" style="display:block; margin-top:16px; padding-top:20px; border-top:1px solid var(--line); color:var(--sub);">
+      <span class="tag">UPCOMING 2027 · ENGLISH VERSION</span>
+      <h3 class="serif" style="font-size:1.25rem; margin:8px 0; color:var(--ink);">2027 South America &amp; Panama｜Two Islands at the End of the World ↗</h3>
+      <p style="color:var(--sub);">Click to open the English interactive itinerary page (with route map, slow-paced schedule &amp; budget overview).</p>
+    </a>
+
+    {otherPlans.length > 0 && (
+      <div class="cols" style="margin-top:28px; padding-top:28px; border-top:1px solid var(--line);">
+        {otherPlans.map(p => (
+          <a href={`/posts/${p.id}`} class="card">
+            <div class="card-meta">
+              <span>{p.data.date}</span>
+              <span class="badge">{p.data.badge || '實戰路線'}</span>
+            </div>
+            <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
+            <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
+          </a>
+        ))}
+      </div>
+    )}
+  </section>
 
   <section id="english" class="box sec">
     <div class="head"><div><span class="tag">04 / ENGLISH</span><h2 class="serif">Essays &amp; Travelogues</h2></div><p style="color:var(--sub);">Selected film reviews and travel notes written in English.</p></div>
@@ -184,3 +201,6 @@ const otherPlans = upcomings.filter(p => p.id !== mainPlan?.id);
 
 
 <style is:global>main img, article img, .prose img { max-width: 380px !important; width: 100% !important; height: auto !important; margin: 1.2rem auto !important; display: block !important; border-radius: 6px !important; }</style>
+
+
+
