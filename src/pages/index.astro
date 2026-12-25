@@ -13,6 +13,9 @@ try {
 const byDate = (a, b) => b.data.date.localeCompare(a.data.date);
 const reviews = allPosts.filter(p => p.data.category === 'reviews').sort(byDate);
 const travels = allPosts.filter(p => p.data.category === 'travel').sort(byDate);
+// 遊記的 badge 填「花費攻略」就歸到實用花費攻略，其餘歸到深度在地遊記
+const costPosts = travels.filter(p => p.data.badge === '花費攻略');
+const storyPosts = travels.filter(p => p.data.badge !== '花費攻略');
 const englishPosts = allPosts.filter(p => p.data.category === 'en-reviews' || p.data.category === 'en-travel').sort(byDate);
 // 高球場連載：category 設為 golf 的文章，日期最新者即為最新章回
 const latestGolf = allPosts.filter(p => p.data.category === 'golf').sort(byDate)[0];
@@ -66,7 +69,7 @@ const golfImg = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYF
 <body>
   <header>
     <a href="/"><strong class="serif" style="font-size:clamp(1.6rem, 3vw, 2.1rem);">影像與世界的足跡</strong><div class="tag" style="font-size:0.75rem;">REVIEWS &amp; TRAVEL JOURNAL</div></a>
-    <nav><a href="#travel">旅遊日誌</a><a href="#english">English</a><a href="#reviews">光影評論</a><a href="#about">關於這裡</a></nav>
+    <nav><a href="#travel">旅遊日誌</a><a href="#reviews">光影評論</a><a href="#english">English</a><a href="#about">關於這裡</a></nav>
   </header>
 
   <div class="box">
@@ -94,14 +97,25 @@ const golfImg = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYF
       <p style="color:var(--sub);">慢節奏獨旅與在地文化觀察。</p>
     </div>
 
+    <h3 class="serif sub-title">實用花費攻略</h3>
+    <div class="cols" style="margin-bottom:48px;">
+      {costPosts.length > 0 ? costPosts.map(p => (
+        <a href={`/posts/${p.id}`} class="card">
+          <div class="card-meta"><span class="tag">{p.data.date}</span><span class="badge">{p.data.badge}</span></div>
+          <h4 class="serif" style="margin-bottom:8px;">{p.data.title}</h4>
+          <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
+        </a>
+      )) : <div class="card"><p style="color:var(--sub);">即將刊出</p></div>}
+    </div>
+
     <div style="display:flex; justify-content:space-between; align-items:center;">
-      <h3 class="serif sub-title">各國深度遊記</h3>
-      {travels.length > 3 && (
-        <button onclick="toggleMore('travel', this)" style="background:none; border:none; border-bottom:1px solid var(--green); color:var(--green); cursor:pointer; font-weight:600;">查看全部（{travels.length} 篇）↓</button>
+      <h3 class="serif sub-title">深度在地遊記</h3>
+      {storyPosts.length > 3 && (
+        <button onclick="toggleMore('travel', this)" style="background:none; border:none; border-bottom:1px solid var(--green); color:var(--green); cursor:pointer; font-weight:600;">查看全部（{storyPosts.length} 篇）↓</button>
       )}
     </div>
     <div class="cols">
-      {travels.length > 0 ? travels.map((p, idx) => (
+      {storyPosts.length > 0 ? storyPosts.map((p, idx) => (
         <a href={`/posts/${p.id}`} class={`card ${idx >= 3 ? 'more-travel' : ''}`} style={idx >= 3 ? 'display:none;' : ''}>
           <div class="card-meta"><span class="tag">{p.data.date}</span>{p.data.badge && <span class="badge">{p.data.badge}</span>}</div>
           <h4 class="serif" style="margin-bottom:8px;">{p.data.title}</h4>
@@ -111,22 +125,9 @@ const golfImg = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYF
     </div>
   </section>
 
-  <section id="english" class="box sec">
-    <div class="head"><div><span class="tag">02 / ENGLISH</span><h2 class="serif">Essays &amp; Travelogues</h2></div><p style="color:var(--sub);">Selected film reviews and travel notes written in English.</p></div>
-    <div class="cols">
-      {englishPosts.length > 0 ? englishPosts.map(p => (
-        <a href={`/posts/${p.id}`} class="card">
-          <div class="card-meta"><span>{p.data.date}</span><span class="badge">{p.data.badge || (p.data.category === 'en-reviews' ? 'Film Review' : 'Travel Log')}</span></div>
-          <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
-          <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
-        </a>
-      )) : <div class="card"><h3 class="serif">English Archive</h3><p>New articles coming soon.</p></div>}
-    </div>
-  </section>
-
   <section id="reviews" class="box sec">
     <div class="head">
-      <div><span class="tag">03 / REVIEWS</span><h2 class="serif">光影評論與觀影筆記</h2></div>
+      <div><span class="tag">02 / REVIEWS</span><h2 class="serif">光影評論與觀影筆記</h2></div>
       <div style="display:flex; align-items:center; gap:16px;">
         <p style="color:var(--sub);">深度影評、影展觀察與私房片單。</p>
         {reviews.length > 3 && (
@@ -145,9 +146,22 @@ const golfImg = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYF
     </div>
   </section>
 
+  <section id="english" class="box sec">
+    <div class="head"><div><span class="tag">03 / ENGLISH</span><h2 class="serif">Essays &amp; Travelogues</h2></div><p style="color:var(--sub);">Selected film reviews and travel notes written in English.</p></div>
+    <div class="cols">
+      {englishPosts.length > 0 ? englishPosts.map(p => (
+        <a href={`/posts/${p.id}`} class="card">
+          <div class="card-meta"><span>{p.data.date}</span><span class="badge">{p.data.badge || (p.data.category === 'en-reviews' ? 'Film Review' : 'Travel Log')}</span></div>
+          <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
+          <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
+        </a>
+      )) : <div class="card"><h3 class="serif">English Archive</h3><p>New articles coming soon.</p></div>}
+    </div>
+  </section>
+
   <footer id="about">
     <div><strong class="serif">影像與世界的足跡</strong> · 在電影裡觀察世界，也在旅途中重新觀看生活。</div>
-    <div><a href="https://facebook.com" target="_blank">Facebook ↗</a> &nbsp; <a href="https://vocus.cc" target="_blank">Vocus ↗</a></div>
+    <div><a href="https://www.facebook.com/regina.j.ho/" target="_blank">Facebook ↗</a></div>
   </footer>
 </body>
 </html>
