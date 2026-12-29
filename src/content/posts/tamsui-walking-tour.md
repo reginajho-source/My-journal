@@ -4,11 +4,14 @@ category: "en-travel"
 date: "2026.12"
 badge: "Travel Log"
 summary: "After traveling across Egypt, Morocco, and Russia, I returned to my hometown of Tamsui to lead free walking tours—tracing four hundred years of Taiwanese history along the riverfront in two and a half hours."
+image: "/images/tamsui-1.webp"
 ---
 
 After quitting my job, I traveled to many countries—from Boracay and Cebu in the Philippines to Egypt and Morocco, and even Russia. However, my most recent travels have been confined to my hometown, Tamsui in New Taipei City.
 
 Having frequently joined free walking tours while traveling abroad, I'm happy to offer the same service to visitors interested in my hometown. I guide them along Tamsui's picturesque coastline, starting from the MRT station and walking toward Fort San Domingo.
+
+![Sunset over the Tamsui River and the Danjiang Bridge](/images/tamsui-1.webp)
 
 ## Four Centuries Inside a Single Fortress
 
