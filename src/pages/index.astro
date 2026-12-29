@@ -6,7 +6,7 @@ import { join } from 'node:path';
 // 文章的封面圖檔不存在時，改顯示色塊
 const hasCover = src => Boolean(src) && (src.startsWith('http') || existsSync(join(process.cwd(), 'public', src)));
 
-const bannerImg = ["https://i", "postimg", "cc/NMnYwYbd/jia-la-ba-ge-qun-dao-de-tu.png"].join(".");
+const bannerImg = "/images/banner-turtle.webp";
 
 let allPosts = [];
 try {
@@ -37,7 +37,7 @@ const golfPosts = allPosts.filter(p => p.data.category === 'golf').sort((a, b) =
   <meta property="og:url" content="https://reginas-journal.vercel.app/" />
   <meta property="og:title" content="影像與世界的足跡｜Reviews &amp; Travel Journal" />
   <meta property="og:description" content="資深媒體人與影評人的私人檔案庫：影評、旅遊日誌與淡水百年高球場連載。" />
-  <meta property="og:image" content={bannerImg} />
+  <meta property="og:image" content={new URL(bannerImg, "https://reginas-journal.vercel.app").href} />
   <title>影像與世界的足跡｜Reviews &amp; Travel Journal</title>
   <style>
     :root { --bg: #F9F8F6; --ink: #1C1C1A; --sub: #666560; --green: #1a3c34; --line: #E5E2DC; --white: #FFF; }
