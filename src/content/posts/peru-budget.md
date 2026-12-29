@@ -7,7 +7,9 @@ summary: "從利馬南下納斯卡線，再從庫斯科一路玩到普諾。Peru
 image: "/images/peru-10.webp"
 ---
 
-![坐在大石上遠眺馬丘比丘](/images/peru-11.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0 auto;max-width:65%"><img src="/images/peru-11.webp" alt="坐在大石上遠眺馬丘比丘" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">坐在大石上遠眺馬丘比丘</figcaption></figure>
+</div>
 
 > **本文摘要**
 >
@@ -21,25 +23,41 @@ image: "/images/peru-10.webp"
 
 ![秘魯行程路線圖](/images/peru-map.webp)
 
-## 一、Day 1–2｜抵達利馬
+<h2 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">一、Day 1–2｜抵達利馬</h2>
 
 抵達利馬，隔天閒晃一天，探索利馬。利馬海岸邊的商場蠻有趣的，閒晃也感到身心舒暢。
 
-![利馬 Inka Market](/images/peru-14.webp)
+<h3 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">臨海之城</h3>
 
-![Miraflores 地標噴水池](/images/peru-15.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0 auto;width:100%"><img src="/images/peru-17.webp" alt="沿著海岸的峭壁上高樓林立，下方是綠海岸（Costa Verde）的濱海公路與卵石海灘，遠處的 Morro Solar 山岬伸入太平洋。" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">沿著海岸的峭壁上高樓林立，下方是綠海岸（Costa Verde）的濱海公路與卵石海灘，遠處的 Morro Solar 山岬伸入太平洋。</figcaption></figure>
+</div>
 
-![在 Miraflores 閒晃](/images/peru-16.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-18.webp" alt="棕櫚與龍舌蘭的剪影，襯著薄霧中的陽光與一道道白浪。" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">棕櫚與龍舌蘭的剪影，襯著薄霧中的陽光與一道道白浪。</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-19.webp" alt="迎著海風抬頭，髮絲飛揚，海天一色。" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">迎著海風抬頭，髮絲飛揚，海天一色。</figcaption></figure>
+</div>
 
-![利馬海岸邊的商場與海景](/images/peru-17.webp)
+<h3 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">城中花園</h3>
 
-![利馬海岸的棕櫚樹](/images/peru-18.webp)
+離開海邊走進市中心，老樹成蔭、花圃與噴泉相伴。標語「Miraflores, se vive mejor」意思是「在米拉弗洛雷斯，生活更美好」。
 
-![在利馬海邊吹風](/images/peru-19.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-15.webp" alt="彩色地標字與蒲公英造型噴泉。" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">彩色地標字與蒲公英造型噴泉。</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-16.webp" alt="在花圃與綠蔭間回眸。" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">在花圃與綠蔭間回眸。</figcaption></figure>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:20px 0">
+<img src="/images/peru-14.webp" alt="Inka Market" style="flex:1 1 200px;max-width:300px;width:100%;height:auto;margin:0 auto">
+<div style="flex:2 1 260px">
+<h3 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">街角市集</h3>
+<p>看過海與花，不妨逛逛 Inka Market。紅色門楣與石砌立柱十分醒目，裡面是一攤攤織品、服飾與紀念品，把旅途的色彩帶回家。</p>
+</div>
+</div>
 
 ---
 
-## 二、Day 3–6｜Peru Hop 納斯卡線探秘
+<h2 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">二、Day 3–6｜Peru Hop 納斯卡線探秘</h2>
 
 凌晨六點搭上 Peru Hop，展開三天兩夜納斯卡線探秘行程，費用約 **275 美元**（內含小飛機 90 美元）。
 
@@ -51,9 +69,10 @@ image: "/images/peru-10.webp"
 
 原本以為搭小飛機看納斯卡線是重頭戲，不過風太大，小飛機停飛。瞭望台上看著底下沙漠上被畫滿了各種圖案，納斯卡人當真以為畫蜂鳥就能祈求到雨嗎？
 
-![從瞭望台看納斯卡線的樹形圖案](/images/peru-28.webp)
-
-![在納斯卡瞭望台上](/images/peru-29.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-28.webp" alt="從瞭望台看納斯卡線的樹形圖案" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">從瞭望台看納斯卡線的樹形圖案</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-29.webp" alt="在納斯卡瞭望台上" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">在納斯卡瞭望台上</figcaption></figure>
+</div>
 
 ### Paracas：窮人版加拉巴哥
 
@@ -61,15 +80,19 @@ image: "/images/peru-10.webp"
 
 Paracas 是個海邊小鎮，可以搭遊艇參觀鳥島（Islas Ballestas）。鳥島號稱窮人版加拉巴哥群島，島上的海鳥、海豹和小企鵝都很多，價格大概是加拉巴哥群島的零頭。
 
-![搭船前往鳥島](/images/peru-30.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0 auto;width:100%"><img src="/images/peru-30.webp" alt="搭船前往鳥島" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">搭船前往鳥島</figcaption></figure>
+</div>
 
-![礁岩上的海獅](/images/peru-31.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-31.webp" alt="礁岩上的海獅" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">礁岩上的海獅</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-32.webp" alt="鳥島上成群的海鳥" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">鳥島上成群的海鳥</figcaption></figure>
+</div>
 
-![鳥島上成群的海鳥](/images/peru-32.webp)
-
-![Paracas 海岸懸崖](/images/peru-20.webp)
-
-![沙漠與太平洋交界](/images/peru-21.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-20.webp" alt="Paracas 海岸懸崖" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Paracas 海岸懸崖</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-21.webp" alt="沙漠與太平洋交界" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">沙漠與太平洋交界</figcaption></figure>
+</div>
 
 ### Huacachina：沙丘衝浪
 
@@ -77,29 +100,35 @@ Huacachina 則可以玩沙丘衝浪。Paracas 一帶是個一半海洋、一半�
 
 Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅館，所以選了比較高級的泳池飯店。
 
-![泳池飯店](/images/peru-22.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0 auto;width:100%"><img src="/images/peru-22.webp" alt="泳池飯店" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">泳池飯店</figcaption></figure>
+</div>
 
 ---
 
-## 三、Day 6–8｜Ollantaytambo 適應高度
+<h2 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">三、Day 6–8｜Ollantaytambo 適應高度</h2>
 
 飛到庫斯科適應高度，因此先搭車到庫斯科周邊的衛星小鎮 Ollantaytambo，在此打混兩天，以免高山症。
 
 待在小鎮的隔天剛好是秘魯的選舉日，整座城鎮都熱鬧非凡，到底是在投票？還是開園遊會？
 
-![Ollantaytambo 的投票所](/images/peru-23.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0 auto;width:100%"><img src="/images/peru-23.webp" alt="Ollantaytambo 的投票所" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Ollantaytambo 的投票所</figcaption></figure>
+</div>
 
-![往投票所的路上](/images/peru-24.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-24.webp" alt="往投票所的路上" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">往投票所的路上</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-25.webp" alt="投票日的路邊攤" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">投票日的路邊攤</figcaption></figure>
+</div>
 
-![投票日的路邊攤](/images/peru-25.webp)
-
-![現煎肉排攤](/images/peru-26.webp)
-
-![廣場上的熱鬧人潮](/images/peru-27.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-26.webp" alt="現煎肉排攤" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">現煎肉排攤</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-27.webp" alt="廣場上的熱鬧人潮" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">廣場上的熱鬧人潮</figcaption></figure>
+</div>
 
 ---
 
-## 四、Day 8–13｜庫斯科到普諾六天五夜
+<h2 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">四、Day 8–13｜庫斯科到普諾六天五夜</h2>
 
 庫斯科海拔 3,400 公尺，普諾 3,800 公尺，所以這趟我都選四星級酒店，才能確保暖氣很強，因為我很怕冷。但六天五夜下來，約 1,350 美元，包早餐、部分午餐、所有飯店，以及所有的交通和導遊。如果你選比較差的酒店，根本一千美元有找。
 
@@ -107,21 +136,24 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 
 共有 15 人參加，其中 14 人是西語客，這天真的比較倒霉。因為只要導遊對我講英文，其他人就開始交頭接耳地聊天，所以導遊西語講解十五分鐘，對我講的英文大概只有兩分鐘。雖然我也沒有很想知道印加人做木乃伊的細節，和西班牙人怎麼摧毀印加人的教堂、把天主教堂蓋得滿城都是。總之，大概只得到西語客百分之二十的資訊。
 
-![Sacsayhuaman 巨石遺跡](/images/peru-1.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-1.webp" alt="Sacsayhuaman 巨石遺跡" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Sacsayhuaman 巨石遺跡</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-2.webp" alt="織品中心裡的駱馬" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">織品中心裡的駱馬</figcaption></figure>
+</div>
 
-![織品中心裡的駱馬](/images/peru-2.webp)
-
-![織品中心的黑色羊駝](/images/peru-3.webp)
-
-![探出頭來的小羊駝](/images/peru-4.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-3.webp" alt="織品中心的黑色羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">織品中心的黑色羊駝</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-4.webp" alt="探出頭來的小羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">探出頭來的小羊駝</figcaption></figure>
+</div>
 
 ### 第二天｜聖谷
 
 這天有八人，其中一個墨西哥女孩似乎英文還不錯，一直和我分享去中國和日本的見聞。而且只有八人，所以導遊對我講的英文就變多了。
 
-![Ollantaytambo 遺跡前與羊駝自拍](/images/peru-5.webp)
-
-![Ollantaytambo 草地上的羊駝](/images/peru-6.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-5.webp" alt="Ollantaytambo 遺跡前與羊駝自拍" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Ollantaytambo 遺跡前與羊駝自拍</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-6.webp" alt="Ollantaytambo 草地上的羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Ollantaytambo 草地上的羊駝</figcaption></figure>
+</div>
 
 ### 第三天｜馬丘比丘：一對一導遊
 
@@ -131,21 +163,27 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 
 反正就是馬丘比丘瘋狂亂拍，碰到駱馬或羊駝時，也是瘋狂搶拍。
 
-![張開雙手擁抱馬丘比丘](/images/peru-7.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0 auto;max-width:65%"><img src="/images/peru-7.webp" alt="張開雙手擁抱馬丘比丘" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">張開雙手擁抱馬丘比丘</figcaption></figure>
+</div>
 
-![馬丘比丘與梯田](/images/peru-8.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-8.webp" alt="馬丘比丘與梯田" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">馬丘比丘與梯田</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-9.webp" alt="馬丘比丘步道上" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">馬丘比丘步道上</figcaption></figure>
+</div>
 
-![馬丘比丘步道上](/images/peru-9.webp)
-
-![遠眺瓦納比丘](/images/peru-10.webp)
-
-![印加石牆的窗口](/images/peru-12.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-10.webp" alt="遠眺瓦納比丘" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">遠眺瓦納比丘</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-12.webp" alt="印加石牆的窗口" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">印加石牆的窗口</figcaption></figure>
+</div>
 
 ### 第四天｜Inka Express 前往普諾
 
 從庫斯科一路開車到普諾，Inka Express 沿途會停五、六站講解印加遺跡，還有各種小博物館和手作坊等等。雖然清晨五點半就集合，但旅行社會派車到飯店接我，送到巴士站門口，所以銜接都非常順暢。還有專屬客服，有問題隨時都能聯絡。
 
-![紅土牆前的羊駝](/images/peru-13.webp)
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0 auto;width:100%"><img src="/images/peru-13.webp" alt="紅土牆前的羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">紅土牆前的羊駝</figcaption></figure>
+</div>
 
 ### 第五天｜普諾蘆葦村一日遊
 
@@ -153,7 +191,7 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 
 ---
 
-## 五、行程與費用總覽
+<h2 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">五、行程與費用總覽</h2>
 
 之前的三天納斯卡線 Peru Hop 行程也同樣是個物超所值的戰鬥營。導遊本來西文、英文各講一遍，後來發現全車只有兩個巴西人聽得懂一點西語，其餘的人分別來自紐西蘭、英國、比利時、澳洲、美國，以及我，全都一句西語也聽不懂，因此他就改成全程講英文了。
 
@@ -169,7 +207,7 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 
 ---
 
-## 六、行前心得
+<h2 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">六、行前心得</h2>
 
 **多留放風時間。** 我有提前兩天到庫斯科適應高山，也在利馬晃了一兩天。因為半夜才回到利馬，叫我立刻搭飛機到庫斯科，我覺得體力上無法負荷，因此安排了很多放風的時間。比較可惜的是，沒有多安排幾天在利馬打混，利馬似乎還有很多可參觀的。
 
