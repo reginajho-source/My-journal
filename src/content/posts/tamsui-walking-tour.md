@@ -51,4 +51,4 @@ Tamsui is also home to Taiwan's first golf course. The celebrated Taiwanese pain
 
 ## A Glimpse of History in Two and a Half Hours
 
-Finally, we return to Tamsui Old Street to explore a traditional courtyard house and sample local snacks and drinks at the market. Though this walk spans only two and a half hours, it offers a living glimpse into four centuries of Taiwanese history. Special thanks to NomadHer for bringing us together to share this journey through history and landscape.
+Finally, we return to Tamsui Old Street to explore a traditional courtyard house and sample local snacks and drinks at the market. Though this walk spans only two and a half hours, it offers a living glimpse into four centuries of Taiwanese history.
