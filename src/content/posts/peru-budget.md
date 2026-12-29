@@ -7,6 +7,8 @@ summary: "從利馬南下納斯卡線，再從庫斯科一路玩到普諾。Peru
 image: "/images/peru-10.webp"
 ---
 
+![坐在大石上遠眺馬丘比丘](/images/peru-11.webp)
+
 > **本文摘要**
 >
 > * 利馬閒晃
@@ -134,8 +136,6 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 ![馬丘比丘步道上](/images/peru-9.webp)
 
 ![遠眺瓦納比丘](/images/peru-10.webp)
-
-![坐在大石上遠眺馬丘比丘](/images/peru-11.webp)
 
 ![印加石牆的窗口](/images/peru-12.webp)
 
