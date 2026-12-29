@@ -11,13 +11,27 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
+const site = 'https://reginas-journal.vercel.app';
+const canonical = new URL(Astro.url.pathname, site).href;
+const pageTitle = `${post.data.title}｜影像與世界的足跡`;
+const description = post.data.summary || post.data.title;
+const image = post.data.image ? new URL(post.data.image, site).href : null;
+const lang = post.data.category.startsWith('en-') ? 'en' : 'zh-Hant';
 ---
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang={lang}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{post.data.title}｜影像與世界的足跡</title>
+  <title>{pageTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  {image && <meta property="og:image" content={image} />}
+  <meta name="twitter:card" content="summary_large_image" />
   <style>
     :root { --bg: #F9F8F6; --text: #1C1C1A; --muted: #666560; --accent: #2B4C3F; --border: #E5E2DC; }
     body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; line-height: 1.95; margin: 0; }
@@ -49,6 +63,9 @@ const { Content } = await render(post);
 
 
 <style is:global>
+    .content table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; margin: 16px 0 32px; font-size: 0.95rem; line-height: 1.7; }
+    .content th, .content td { border: 1px solid #D8D4CC; padding: 10px 12px; vertical-align: top; }
+    .content th { background: #EFEDE8; }
   article img, .prose img, .post-content img, main article img, [class*="content"] img {
     max-width: 380px !important;
     width: 100% !important;
