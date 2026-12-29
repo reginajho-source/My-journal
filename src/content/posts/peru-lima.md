@@ -31,6 +31,8 @@ image: "/images/peru-fujimorism-1.webp"
 
 對我而言，旅行中最迷人的部分永遠是和當地人聊天，當然這很碰運氣。我習慣在 Couchsurfing 或 Servas 上約在地人碰面，這次在秘魯約到的 Jorge 已經在 Couchsurfing 接待過兩三百名旅人，加上他自稱是美食旅遊記者，應該熟知不少門道，我們便約了出來喝咖啡。
 
+![利馬街頭壁畫：畫畫的孩子與蜂鳥](/images/peru-lima-mural.webp)
+
 <!-- 圖片預留位：![peru-fujimorism-2](/images/peru-fujimorism-2.webp) -->
 
 ## 叫你「老中」，是種族歧視還是一種親暱？
