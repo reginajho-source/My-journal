@@ -7,6 +7,19 @@ summary: "從利馬南下納斯卡線，再從庫斯科一路玩到普諾。Peru
 image: "/images/peru-10.webp"
 ---
 
+## 秘魯九天自由行要花多少錢？行程速覽
+
+| 項目 | 內容 |
+| :--- | :--- |
+| 總天數 | 九天 Tour（Peru Hop 三天＋庫斯科到普諾六天五夜） |
+| 總花費 | 約 1,540 美元（約台幣 5 萬元），不含國際機票與個人雜支 |
+| Peru Hop 納斯卡線 | 190 美元（約 12%） |
+| 庫斯科到普諾當地團 | 約 1,350 美元（約 88%），含早餐、部分午餐、住宿、交通與導遊 |
+| 最適合季節 | 乾季 5 月到 10 月；10 月是肩季，避開 6–8 月旺季 |
+| 利馬推薦住宿區域 | Miraflores（高級住宅區，獨旅女性住起來安心） |
+| 主要路線 | 利馬 → Paracas → Huacachina → 納斯卡 → 庫斯科 → 聖谷 → 馬丘比丘 → 普諾 |
+| 住宿類型 | 庫斯科到普諾選四星級酒店（暖氣較足） |
+
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
 <figure style="margin:0 auto;max-width:65%"><img src="/images/peru-11.webp" alt="坐在大石上遠眺馬丘比丘" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">坐在大石上遠眺馬丘比丘</figcaption></figure>
 </div>
@@ -23,11 +36,11 @@ image: "/images/peru-10.webp"
 
 ![秘魯行程路線圖](/images/peru-map.webp)
 
-<h2 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">一、Day 1–2｜抵達利馬</h2>
+<h2 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">利馬可以怎麼玩？Day 1–2 海岸與市區閒晃</h2>
 
 抵達利馬，隔天閒晃一天，探索利馬。利馬海岸邊的商場蠻有趣的，閒晃也感到身心舒暢。
 
-<h3 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">臨海之城</h3>
+<h3 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">利馬海岸 Costa Verde 有什麼好看？</h3>
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
 <figure style="margin:0 auto;width:100%"><img src="/images/peru-17.webp" alt="沿著海岸的峭壁上高樓林立，下方是綠海岸（Costa Verde）的濱海公路與卵石海灘，遠處的 Morro Solar 山岬伸入太平洋。" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">沿著海岸的峭壁上高樓林立，下方是綠海岸（Costa Verde）的濱海公路與卵石海灘，遠處的 Morro Solar 山岬伸入太平洋。</figcaption></figure>
@@ -38,7 +51,7 @@ image: "/images/peru-10.webp"
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-19.webp" alt="迎著海風抬頭，髮絲飛揚，海天一色。" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">迎著海風抬頭，髮絲飛揚，海天一色。</figcaption></figure>
 </div>
 
-<h3 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">城中花園</h3>
+<h3 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">利馬 Miraflores 市區怎麼逛？</h3>
 
 離開海邊走進市中心，老樹成蔭、花圃與噴泉相伴。標語「Miraflores, se vive mejor」意思是「在米拉弗洛雷斯，生活更美好」。
 
@@ -48,16 +61,16 @@ image: "/images/peru-10.webp"
 </div>
 
 <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:20px 0">
-<img src="/images/peru-14.webp" alt="Inka Market" style="flex:1 1 200px;max-width:300px;width:100%;height:auto;margin:0 auto">
+<img src="/images/peru-14.webp" alt="秘魯利馬 Inka Market 入口的紅色門楣與石砌立柱" style="flex:1 1 200px;max-width:300px;width:100%;height:auto;margin:0 auto">
 <div style="flex:2 1 260px">
-<h3 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">街角市集</h3>
+<h3 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">利馬 Inka Market 可以買什麼？</h3>
 <p>看過海與花，不妨逛逛 Inka Market。紅色門楣與石砌立柱十分醒目，裡面是一攤攤織品、服飾與紀念品，把旅途的色彩帶回家。</p>
 </div>
 </div>
 
 ---
 
-<h2 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">二、Day 3–6｜Peru Hop 納斯卡線探秘</h2>
+<h2 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">Peru Hop 納斯卡線三天兩夜多少錢？Day 3–6 路線</h2>
 
 凌晨六點搭上 Peru Hop，展開三天兩夜納斯卡線探秘行程，費用約 **275 美元**（內含小飛機 90 美元）。
 
@@ -65,7 +78,7 @@ image: "/images/peru-10.webp"
 
 如果讓我再選一次，我應該會一路從利馬搭到阿雷基帕（Arequipa），再從阿雷基帕搭機飛到庫斯科，接著參加我在庫斯科訂的六日遊。但因為沒經驗，只看到納斯卡線，因此我是從利馬到 Paracas，再到 Huacachina，最後只到納斯卡。
 
-### 小飛機停飛，改上瞭望台
+### 納斯卡線小飛機停飛怎麼辦？改上瞭望台
 
 原本以為搭小飛機看納斯卡線是重頭戲，不過風太大，小飛機停飛。瞭望台上看著底下沙漠上被畫滿了各種圖案，納斯卡人當真以為畫蜂鳥就能祈求到雨嗎？
 
@@ -74,7 +87,7 @@ image: "/images/peru-10.webp"
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-29.webp" alt="在納斯卡瞭望台上" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">在納斯卡瞭望台上</figcaption></figure>
 </div>
 
-### Paracas：窮人版加拉巴哥
+### Paracas 鳥島（Islas Ballestas）好玩嗎？
 
 沿途的兩座小鎮都超美，讓這段南下之旅非常值得。
 
@@ -94,7 +107,7 @@ Paracas 是個海邊小鎮，可以搭遊艇參觀鳥島（Islas Ballestas）。
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-21.webp" alt="沙漠與太平洋交界" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">沙漠與太平洋交界</figcaption></figure>
 </div>
 
-### Huacachina：沙丘衝浪
+### Huacachina 沙丘衝浪與住宿怎麼選？
 
 Huacachina 則可以玩沙丘衝浪。Paracas 一帶是個一半海洋、一半沙漠的地方，非常神奇，沙漠就剛好在太平洋旁。
 
@@ -106,7 +119,7 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 
 ---
 
-<h2 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">三、Day 6–8｜Ollantaytambo 適應高度</h2>
+<h2 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">庫斯科高山症怎麼預防？Ollantaytambo 適應高度</h2>
 
 飛到庫斯科適應高度，因此先搭車到庫斯科周邊的衛星小鎮 Ollantaytambo，在此打混兩天，以免高山症。
 
@@ -128,11 +141,11 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 
 ---
 
-<h2 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">四、Day 8–13｜庫斯科到普諾六天五夜</h2>
+<h2 style="color:#1f6f7a;border-bottom:2px solid #1f6f7a;padding-bottom:6px">庫斯科到普諾怎麼玩？六天五夜行程與費用</h2>
 
 庫斯科海拔 3,400 公尺，普諾 3,800 公尺，所以這趟我都選四星級酒店，才能確保暖氣很強，因為我很怕冷。但六天五夜下來，約 1,350 美元，包早餐、部分午餐、所有飯店，以及所有的交通和導遊。如果你選比較差的酒店，根本一千美元有找。
 
-### 第一天｜庫斯科：西語團的考驗
+### 庫斯科一日遊參加西語團可以嗎？
 
 共有 15 人參加，其中 14 人是西語客，這天真的比較倒霉。因為只要導遊對我講英文，其他人就開始交頭接耳地聊天，所以導遊西語講解十五分鐘，對我講的英文大概只有兩分鐘。雖然我也沒有很想知道印加人做木乃伊的細節，和西班牙人怎麼摧毀印加人的教堂、把天主教堂蓋得滿城都是。總之，大概只得到西語客百分之二十的資訊。
 
@@ -146,7 +159,7 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-4.webp" alt="探出頭來的小羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">探出頭來的小羊駝</figcaption></figure>
 </div>
 
-### 第二天｜聖谷
+### 聖谷（Sacred Valley）一日遊體驗如何？
 
 這天有八人，其中一個墨西哥女孩似乎英文還不錯，一直和我分享去中國和日本的見聞。而且只有八人，所以導遊對我講的英文就變多了。
 
@@ -155,7 +168,7 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-6.webp" alt="Ollantaytambo 草地上的羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Ollantaytambo 草地上的羊駝</figcaption></figure>
 </div>
 
-### 第三天｜馬丘比丘：一對一導遊
+### 馬丘比丘需要請導遊嗎？一對一導覽體驗
 
 一對一的導遊，所以我就可以亂問問題。譬如：太陽這麼大，印加人怎麼防曬啊？導遊說他們沒有防曬，而且喜歡爬山。總之，她講解得鉅細靡遺。
 
@@ -177,7 +190,7 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-12.webp" alt="印加石牆的窗口" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">印加石牆的窗口</figcaption></figure>
 </div>
 
-### 第四天｜Inka Express 前往普諾
+### 庫斯科到普諾怎麼搭車？Inka Express 實際搭乘體驗
 
 從庫斯科一路開車到普諾，Inka Express 沿途會停五、六站講解印加遺跡，還有各種小博物館和手作坊等等。雖然清晨五點半就集合，但旅行社會派車到飯店接我，送到巴士站門口，所以銜接都非常順暢。還有專屬客服，有問題隨時都能聯絡。
 
@@ -185,13 +198,13 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 <figure style="margin:0 auto;width:100%"><img src="/images/peru-13.webp" alt="紅土牆前的羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">紅土牆前的羊駝</figcaption></figure>
 </div>
 
-### 第五天｜普諾蘆葦村一日遊
+### 普諾蘆葦島一日遊怎麼安排？
 
 從早上到飯店接人、送到碼頭、搭船、講解，到在島上吃午餐，下午再搭船、直接送回飯店，壓根就是保母級的 Tour。
 
 ---
 
-<h2 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">五、行程與費用總覽</h2>
+<h2 style="color:#4f7a2a;border-bottom:2px solid #4f7a2a;padding-bottom:6px">秘魯九天要花多少錢？費用明細</h2>
 
 之前的三天納斯卡線 Peru Hop 行程也同樣是個物超所值的戰鬥營。導遊本來西文、英文各講一遍，後來發現全車只有兩個巴西人聽得懂一點西語，其餘的人分別來自紐西蘭、英國、比利時、澳洲、美國，以及我，全都一句西語也聽不懂，因此他就改成全程講英文了。
 
@@ -207,7 +220,17 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 
 ---
 
-<h2 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">六、行前心得</h2>
+## 秘魯幾月去最好？
+
+秘魯的乾季是五到十月，但六月到八月是國際級的旺季，住宿和旅遊價格都會上漲。我選擇十月，可避開人潮，又還沒正式進入雨季，算是肩季（shoulder season），人不多，價格便宜，下雨機率又低。
+
+## 女生獨旅利馬住哪一區安全？
+
+我住的是 Miraflores。獨旅女性最重要的不是便宜，而是安全，這一區是利馬的高級住宅區，讓人感覺非常安全。
+
+---
+
+<h2 style="color:#b4452d;border-bottom:2px solid #b4452d;padding-bottom:6px">秘魯自由行要注意什麼？高山症、雨林與旅行社怎麼選</h2>
 
 **多留放風時間。** 我有提前兩天到庫斯科適應高山，也在利馬晃了一兩天。因為半夜才回到利馬，叫我立刻搭飛機到庫斯科，我覺得體力上無法負荷，因此安排了很多放風的時間。比較可惜的是，沒有多安排幾天在利馬打混，利馬似乎還有很多可參觀的。
 

@@ -17,7 +17,7 @@ image: "/images/ding-feng-po-1.webp"
 
 > **⚠️ 底下劇透警告（Spoiler Warning）**
 
-![ding-feng-po-2](/images/ding-feng-po-2.webp)
+![陸劇《定風波》開播海報](/images/ding-feng-po-2.webp)
 
 ---
 
@@ -29,7 +29,7 @@ image: "/images/ding-feng-po-1.webp"
 
 這樣的情節，讓人很難不聯想到現實。台灣的二二八事件，正是因為官方長期壓制，導致真相被掩蓋，留下的是一整代人的猜測與痛苦；對岸觀眾如果能僥倖逃過官方洗腦的，可能會想到六四天安門，或者是新疆的再教育營。歷史被抹去得越乾淨，留下的疑問和創傷反而越大。
 
-![ding-feng-po-3](/images/ding-feng-po-3.webp)
+![《定風波》黑衣角色海報](/images/ding-feng-po-3.webp)
 
 ## 從歷史到個人：仇恨如何養成
 
@@ -37,7 +37,7 @@ image: "/images/ding-feng-po-1.webp"
 
 這一點，其實比單純的「善惡二元對立」更深刻。它提醒我們：掩蓋真相、虐待兒童、蒙受不白之冤的創傷，只會逼得受害者一步步走向極端。只要有一個人掉落成「殺人魔」，整個社會都要付出巨大的代價。
 
-![ding-feng-po-4](/images/ding-feng-po-4.webp)
+![《定風波》兩位角色劇照](/images/ding-feng-po-4.webp)
 
 ## 屠城的「合理性」？
 
@@ -45,7 +45,7 @@ image: "/images/ding-feng-po-1.webp"
 
 這樣的設定，讓屠城從單純的「暴政」轉變成「兩難選擇」。相比動不動就有喪屍爆發的無腦喪屍劇情，《定風波》的安排更有邏輯，也更能讓觀眾理解，悲劇的發生或許並非罪大惡極，有時只是一連串的錯誤判斷。
 
-![ding-feng-po-5](/images/ding-feng-po-5.webp)
+![《定風波》群像海報](/images/ding-feng-po-5.webp)
 
 ## 借古喻今的力量
 
