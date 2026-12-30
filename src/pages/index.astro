@@ -23,8 +23,6 @@ const isCost = p => p.data.title.includes('花費') || p.data.badge === '花費�
 const costPosts = travels.filter(isCost);
 const storyPosts = travels.filter(p => !isCost(p));
 const englishPosts = allPosts.filter(p => p.data.category === 'en-reviews' || p.data.category === 'en-travel').sort(byDate);
-// 高球場連載：category 為 golf 的文章，依日期由舊到新排列
-const golfPosts = allPosts.filter(p => p.data.category === 'golf').sort((a, b) => -byDate(a, b));
 ---
 
 <!DOCTYPE html>
@@ -32,11 +30,11 @@ const golfPosts = allPosts.filter(p => p.data.category === 'golf').sort((a, b) =
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="資深媒體人與影評人的私人檔案庫：影評、旅遊日誌與淡水百年高球場連載。" />
+  <meta name="description" content="資深媒體人與影評人的私人檔案庫：影評與旅遊日誌。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://reginas-journal.vercel.app/" />
   <meta property="og:title" content="影像與世界的足跡｜Reviews &amp; Travel Journal" />
-  <meta property="og:description" content="資深媒體人與影評人的私人檔案庫：影評、旅遊日誌與淡水百年高球場連載。" />
+  <meta property="og:description" content="資深媒體人與影評人的私人檔案庫：影評與旅遊日誌。" />
   <meta property="og:image" content={new URL(bannerImg, "https://reginas-journal.vercel.app").href} />
   <title>影像與世界的足跡｜Reviews &amp; Travel Journal</title>
   <style>
@@ -50,10 +48,6 @@ const golfPosts = allPosts.filter(p => p.data.category === 'golf').sort((a, b) =
     header { display: flex; justify-content: space-between; align-items: center; padding: 28px 32px; max-width: 1180px; margin: 0 auto; }
     nav { display: flex; gap: 24px; font-size: 0.9rem; color: var(--sub); }
     .banner { position: relative; aspect-ratio: 21 / 9; overflow: hidden; display: flex; align-items: flex-end; margin-bottom: 32px; }
-    .golf-card { display: grid; grid-template-columns: 2fr 3fr; gap: 28px; align-items: center; background: var(--white); border: 1px solid var(--line); padding: 20px; margin-bottom: 28px; }
-    .golf-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-    .golf-card h2 { font-size: 1.5rem; color: var(--green); margin-bottom: 12px; }
-    .golf-card p { color: var(--sub); font-size: 0.95rem; }
     .overlay { position: relative; z-index: 2; width: 100%; padding: 44px; color: var(--white); background: linear-gradient(to top, rgba(0,0,0,0.82), rgba(0,0,0,0.35) 65%, transparent); text-shadow: 0 1px 4px rgba(0,0,0,0.6); }
     .overlay h1, .overlay h2 { font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.3; margin-bottom: 12px; }
     .banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -65,7 +59,7 @@ const golfPosts = allPosts.filter(p => p.data.category === 'golf').sort((a, b) =
     .card-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--sub); margin-bottom: 12px; }
     .badge { background: #EFECE6; color: var(--ink); padding: 2px 8px; font-size: 0.72rem; }
     footer { border-top: 1px solid var(--line); padding: 28px 32px 48px; max-width: 1180px; margin: 0 auto; color: var(--sub); font-size: 0.85rem; display: flex; justify-content: space-between; }
-    @media (max-width: 820px) { .banner { aspect-ratio: auto; display: block; margin-bottom: 16px; } .banner img { position: static; display: block; height: auto; } .banner .overlay { position: absolute; left: 0; bottom: 0; padding: 16px; } .banner .overlay h1 { font-size: 1.6rem; margin: 0; } .intro { display: none; } .intro-m { display: block !important; } .golf-card { grid-template-columns: 1fr; }  .cols, header, .head, footer { grid-template-columns: 1fr; flex-direction: column; align-items: flex-start; gap: 16px; } }
+    @media (max-width: 820px) { .banner { aspect-ratio: auto; display: block; margin-bottom: 16px; } .banner img { position: static; display: block; height: auto; } .banner .overlay { position: absolute; left: 0; bottom: 0; padding: 16px; } .banner .overlay h1 { font-size: 1.6rem; margin: 0; } .intro { display: none; } .intro-m { display: block !important; } .cols, header, .head, footer { grid-template-columns: 1fr; flex-direction: column; align-items: flex-start; gap: 16px; } }
     #travel .head, #english .head { border-top-color: var(--green); }
     #reviews .tag, #reviews .badge { color: #8b3a2b; }
     #travel { --accent: #1a3c34; }
@@ -99,7 +93,7 @@ const golfPosts = allPosts.filter(p => p.data.category === 'golf').sort((a, b) =
 <body>
   <header>
     <a href="/"><strong class="serif" style="font-size:clamp(1.6rem, 3vw, 2.1rem);">影像與世界的足跡</strong><div class="tag" style="font-size:0.75rem;">REVIEWS &amp; TRAVEL JOURNAL</div></a>
-    <nav><a href="#travel">旅遊日誌</a><a href="#reviews">光影評論</a><a href="#english">English</a><a href="#golf">高球場連載</a><a href="/about">關於這裡</a></nav>
+    <nav><a href="#travel">旅遊日誌</a><a href="#reviews">光影評論</a><a href="#english">English</a><a href="/about">關於這裡</a></nav>
   </header>
 
   <div class="box">
@@ -193,31 +187,6 @@ const golfPosts = allPosts.filter(p => p.data.category === 'golf').sort((a, b) =
         </a>
       )) : <div class="card"><h3 class="serif">English Archive</h3><p>New articles coming soon.</p></div>}
     </div>
-  </section>
-
-  <section id="golf" class="box sec">
-    <div class="head"><div><span class="tag">04 / GOLF</span><h2 class="serif">淡水高球場百年風雲</h2></div><p style="color:var(--sub);">淡水河畔百年球場的人與故事連載。</p></div>
-    <div id="featured" class="golf-card">
-      <img src="/tamsui-golf.jpg" alt="淡水高球場果嶺，遠方是淡水河口與觀音山" />
-      <div>
-        <h2 class="serif">淡水高球場百年風雲 · 即將刊出</h2>
-        <p>橫跨日治草創時的貧富對比，到退出聯合國時的台灣之光，一直到當代迷失，一個出身淡水河畔的貧苦家族，憑藉一支破舊球桿，在淡水高爾夫球場的百年歷史中，打磨出自己的名號，不過，果嶺看似一望無際，敞亮鮮綠，但小白球隨時在轉動，在揮桿的一瞬間，榮耀、財富和聲望都可能垂手可得又轉眼失去……</p>
-      </div>
-    </div>
-
-    <div class="cols" style="margin-bottom:24px;">
-      {golfPosts.length > 0 ? golfPosts.map((p, idx) => (
-        <a href={`/posts/${p.id}`} class={`card ${idx >= 3 ? 'more-golf' : ''}`} style={idx >= 3 ? 'display:none;' : ''}>
-          <div class="card-meta"><span class="tag">第 {idx + 1} 篇</span><span>{p.data.date}</span></div>
-          <h3 class="serif" style="margin-bottom:8px;">{p.data.title}</h3>
-          <p style="color:var(--sub); font-size:0.92rem;">{p.data.summary}</p>
-        </a>
-      )) : null}
-    </div>
-    {golfPosts.length > 3 && (
-      <button onclick="toggleMore('golf', this)" style="background:none; border:none; border-bottom:1px solid var(--green); color:var(--green); cursor:pointer; font-weight:600;">查看全部（{golfPosts.length} 篇）↓</button>
-    )}
-    
   </section>
 
   <footer>
