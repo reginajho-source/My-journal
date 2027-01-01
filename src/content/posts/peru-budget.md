@@ -169,7 +169,12 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 反正就是馬丘比丘瘋狂亂拍，碰到駱馬或羊駝時，也是瘋狂搶拍。
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
+<figure style="margin:0 auto;max-width:65%"><img src="/images/peru-7.webp" alt="張開雙手擁抱馬丘比丘" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">張開雙手擁抱馬丘比丘</figcaption></figure>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-8.webp" alt="馬丘比丘與梯田" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">馬丘比丘與梯田</figcaption></figure>
+<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-9.webp" alt="馬丘比丘步道上" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">馬丘比丘步道上</figcaption></figure>
 </div>
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
