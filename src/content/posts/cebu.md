@@ -4,7 +4,7 @@ date: "2025.04"
 category: "travel"
 badge: "亞洲 菲律賓 宿霧"
 summary: "旅伴臨時取消、出發前十天才開始找行程，卻意外發現宿霧與薄荷島當地旅行社的 Joiner Tour（湊團）便宜又充實！九天八夜 七個一日遊 總花費竟然只要台幣 6,086 元。"
-image: "/images/cebu-17.webp"
+image: "/images/cebu-cover.webp"
 ---
 
 ## 宿霧薄荷島九天自由行要花多少錢？行程速覽
