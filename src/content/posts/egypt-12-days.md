@@ -4,7 +4,7 @@ date: "2025.06"
 category: "travel"
 badge: "非洲 埃及"
 summary: "埃及 12 天自由行花費約台幣 29,821 元（不含國際機票）：開羅金字塔、黑白沙漠露營、盧克索神殿、紅海度假村到錫瓦綠洲，附每日行程、住宿、交通與門票明細。"
-image: "/images/egypt-12-days-1.webp"
+image: "/images/egypt-12-days-3.webp"
 ---
 
 ## 埃及 12 天自由行要花多少錢？行程速覽
@@ -49,10 +49,6 @@ image: "/images/egypt-12-days-1.webp"
 * **住宿**：續住 Pyramids Hotel（NT$570）。
 
 ![吉薩金字塔旁飯店的衛浴](/images/egypt-12-days-5.webp)
-
-![在吉薩金字塔前騎駱駝](/images/egypt-12-days-6.webp)
-
-![吉薩金字塔群前兩人騎駱駝合影](/images/egypt-12-days-7.webp)
 
 ![埃及女法老 Hatshepsut 頭像](/images/egypt-12-days-8.webp)
 
@@ -103,8 +99,6 @@ image: "/images/egypt-12-days-1.webp"
 
 ![錫瓦棕櫚樹下的泳池](/images/egypt-12-days-26.webp)
 
-![長途巴士上與同車旅客自拍](/images/egypt-12-days-27.webp)
-
 ## 盧克索自由行怎麼走？交通、門票與詐騙提醒（5/17–18）
 
 * **交通與門票**：搭 Air Cairo 早班機飛往盧克索（機票 NT$3800）；包車交通一人 NT$300；帝王谷門票約 NT$453。
@@ -141,8 +135,6 @@ image: "/images/egypt-12-days-1.webp"
 錫瓦距離開羅 560 公里、距離利比亞邊境僅 50 公里，當地居民大多是擁有獨立語言與文化的柏柏爾少數族裔，直到 1996 年通車前幾乎過著與世隔絕的自給自足生活。
 
 ![在錫瓦綠洲鹽湖中漂浮](/images/egypt-12-days-23.webp)
-
-![長途巴士上與同車旅客自拍](/images/egypt-12-days-27.webp)
 
 ## 從開羅怎麼前往摩洛哥？（5/25）
 

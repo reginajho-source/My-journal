@@ -4,7 +4,7 @@ date: "2026.09"
 category: "travel"
 badge: "南美洲 秘魯"
 summary: "秘魯兩個 Tour 共九天（Peru Hop 與庫斯科到普諾），加兩趟國內線機票約台幣 6.5 萬，不含其他住宿與晚餐。實際停留十五天十四晚。"
-image: "/images/peru-10.webp"
+image: "/images/peru-20.webp"
 ---
 
 ## 秘魯兩個 Tour＋國內線機票要花多少錢？行程速覽
@@ -89,7 +89,6 @@ image: "/images/peru-10.webp"
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-28.webp" alt="從瞭望台看納斯卡線的樹形圖案" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">從瞭望台看納斯卡線的樹形圖案</figcaption></figure>
-<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-29.webp" alt="在納斯卡瞭望台上" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">在納斯卡瞭望台上</figcaption></figure>
 </div>
 
 ### Paracas 鳥島（Islas Ballestas）好玩嗎？
@@ -97,10 +96,6 @@ image: "/images/peru-10.webp"
 沿途的兩座小鎮都超美，讓這段南下之旅非常值得。
 
 Paracas 是個海邊小鎮，可以搭遊艇參觀鳥島（Islas Ballestas）。鳥島號稱窮人版加拉巴哥群島，島上的海鳥、海豹和小企鵝都很多，價格大概是加拉巴哥群島的零頭。
-
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
-<figure style="margin:0 auto;width:100%"><img src="/images/peru-30.webp" alt="搭船前往鳥島" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">搭船前往鳥島</figcaption></figure>
-</div>
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-31.webp" alt="礁岩上的海獅" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">礁岩上的海獅</figcaption></figure>
@@ -135,7 +130,6 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 </div>
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
-<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-24.webp" alt="往投票所的路上" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">往投票所的路上</figcaption></figure>
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-25.webp" alt="投票日的路邊攤" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">投票日的路邊攤</figcaption></figure>
 </div>
 
@@ -155,12 +149,6 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 共有 15 人參加，其中 14 人是西語客，這天真的比較倒霉。因為只要導遊對我講英文，其他人就開始交頭接耳地聊天，所以導遊西語講解十五分鐘，對我講的英文大概只有兩分鐘。雖然我也沒有很想知道印加人做木乃伊的細節，和西班牙人怎麼摧毀印加人的教堂、把天主教堂蓋得滿城都是。總之，大概只得到西語客百分之二十的資訊。
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
-<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-1.webp" alt="Sacsayhuaman 巨石遺跡" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Sacsayhuaman 巨石遺跡</figcaption></figure>
-<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-2.webp" alt="織品中心裡的駱馬" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">織品中心裡的駱馬</figcaption></figure>
-</div>
-
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
-<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-3.webp" alt="織品中心的黑色羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">織品中心的黑色羊駝</figcaption></figure>
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-4.webp" alt="探出頭來的小羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">探出頭來的小羊駝</figcaption></figure>
 </div>
 
@@ -169,7 +157,6 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 這天有八人，其中一個墨西哥女孩似乎英文還不錯，一直和我分享去中國和日本的見聞。而且只有八人，所以導遊對我講的英文就變多了。
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
-<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-5.webp" alt="Ollantaytambo 遺跡前與羊駝自拍" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Ollantaytambo 遺跡前與羊駝自拍</figcaption></figure>
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-6.webp" alt="Ollantaytambo 草地上的羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">Ollantaytambo 草地上的羊駝</figcaption></figure>
 </div>
 
@@ -182,26 +169,16 @@ Peru Hop 是可以選住宿的，我當然不想選吵鬧嘈雜的背包客旅�
 反正就是馬丘比丘瘋狂亂拍，碰到駱馬或羊駝時，也是瘋狂搶拍。
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
-<figure style="margin:0 auto;max-width:65%"><img src="/images/peru-7.webp" alt="張開雙手擁抱馬丘比丘" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">張開雙手擁抱馬丘比丘</figcaption></figure>
-</div>
-
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-8.webp" alt="馬丘比丘與梯田" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">馬丘比丘與梯田</figcaption></figure>
-<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-9.webp" alt="馬丘比丘步道上" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">馬丘比丘步道上</figcaption></figure>
 </div>
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
 <figure style="margin:0;flex:1 1 280px"><img src="/images/peru-10.webp" alt="遠眺瓦納比丘" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">遠眺瓦納比丘</figcaption></figure>
-<figure style="margin:0;flex:1 1 280px"><img src="/images/peru-12.webp" alt="印加石牆的窗口" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">印加石牆的窗口</figcaption></figure>
 </div>
 
 ### 庫斯科到普諾怎麼搭車？Inka Express 實際搭乘體驗
 
 從庫斯科一路開車到普諾，Inka Express 沿途會停五、六站講解印加遺跡，還有各種小博物館和手作坊等等。雖然清晨五點半就集合，但旅行社會派車到飯店接我，送到巴士站門口，所以銜接都非常順暢。還有專屬客服，有問題隨時都能聯絡。
-
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0">
-<figure style="margin:0 auto;width:100%"><img src="/images/peru-13.webp" alt="紅土牆前的羊駝" style="width:100%;height:auto;display:block;margin:0"><figcaption style="font-size:.85em;opacity:.7;margin-top:6px">紅土牆前的羊駝</figcaption></figure>
-</div>
 
 ### 普諾蘆葦島一日遊怎麼安排？
 

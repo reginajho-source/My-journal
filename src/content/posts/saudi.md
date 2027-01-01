@@ -27,7 +27,7 @@ image: "/images/saudi-1.webp"
 
 景色的確一望無盡頭，實則現場堪稱人山人海。
 
-![夕陽下的世界盡頭懸崖](/images/saudi-1.webp)
+![沙烏地「世界盡頭」的層狀岩柱](/images/saudi-1.webp)
 
 ## 沙漠裡的跨國奇遇：從德州小鎮到柏林影展的喬治克隆尼
 
@@ -49,12 +49,11 @@ image: "/images/saudi-1.webp"
 
 ## AlUla：鏡面建築與古城
 
-![鏡面建築 Maraya 倒映著砂岩山壁](/images/saudi-3.webp)
+![鏡面建築 Maraya 倒映的砂岩山壁](/images/saudi-3.webp)
 
 ![沙地上望向 Maraya 鏡牆](/images/saudi-2.webp)
 
-![Maraya 入口前](/images/saudi-4.webp)
+![Maraya 鏡面建築入口](/images/saudi-4.webp)
 
 ![身穿刺繡長袍走在 AlUla 古城](/images/saudi-6.webp)
 
-![古城店家鏡中的自拍](/images/saudi-7.webp)
